@@ -1,4 +1,4 @@
-"""Serve the Falakus public assets behind the project reverse proxy."""
+"""Serve the E.N.V.I.S. public assets behind the project reverse proxy."""
 import argparse
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer

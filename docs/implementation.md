@@ -1,4 +1,4 @@
-# Falakus · Uzbekistan vegetation and forest monitoring
+# E.N.V.I.S. · Uzbekistan Land Observatory
 
 ## Submission scope
 
@@ -10,6 +10,8 @@
 6. Alert on new eligible evidence with event-level deduplication. Use a dry run until a specific recipient ID is configured.
 
 ## Execution
+
+The public dashboard runs from the versioned data in this repository. Regenerating the district composites and certain training inputs uses the earlier Falakus forest preprocessing package (`forest`) and its calibrated caches. The collector and publishing scripts document that dependency.
 
 The application and jobs live in `~/foruzspase` on the assigned Ubuntu host. Local source and lightweight artifacts are mirrored for testing. Use CPU for preprocessing, first training, and serving. GPU training is optional and uses the same data splits and checkpoint format. Modal's current RTX PRO 6000 price is approximately $3.03/hour for GPU time alone. Budget GPU, CPU, and memory together and use a single bounded invocation. The budget available for this work is at most $26 after the requested $4 reserve.
 

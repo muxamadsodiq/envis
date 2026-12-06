@@ -1064,7 +1064,7 @@ function renderForest(a, b) {
     ...(burnEvidence ? [['District burned-area evidence (JSON)', burnEvidence.url]] :
       data.burn ? [['Burned-area evidence (JSON)', 'data/forest/burn-evidence.json']] : []),
     ...(data.monitor ? [['Recent acquisition check (JSON)', 'data/monitor.json']] : [])]);
-  el('exports').children[1].download = `falakus-${before}-${after}.geojson`;
+  el('exports').children[1].download = `envis-${before}-${after}.geojson`;
   const chartCandidates = includeWater ? loss.features : loss.features.filter(feature => !dominatedByWater(feature));
   const totals = manifest.years.slice(1).map(year => [year, chartCandidates.reduce((total, feature) =>
     total + (feature.properties.year === year ? Number(feature.properties.area || 0) : 0), 0)]);

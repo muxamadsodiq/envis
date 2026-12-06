@@ -12,5 +12,5 @@ for attempt in {1..10}; do
   if curl -fsS -o /dev/null http://127.0.0.1:8765/; then exit 0; fi
   sleep 0.3
 done
-printf 'Falakus listener did not start. See logs/dashboard.log\n' >&2
+printf 'E.N.V.I.S. listener did not start. See logs/dashboard.log\n' >&2
 exit 1

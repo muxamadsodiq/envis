@@ -37,7 +37,7 @@ def eligible(event, now, days, minimum_area):
 
 def text_for(event):
     lon, lat = map(float, event['coordinates'])
-    return (f"Falakus | Candidate forest loss\n"
+    return (f"E.N.V.I.S. | Candidate forest loss\n"
             f"{event['id']} · {event['observed_at'][:10]} · {float(event['area_ha']):.2f} ha\n"
             f"{lat:.5f}, {lon:.5f}\n"
             f"https://www.openstreetmap.org/?mlat={lat:.5f}&mlon={lon:.5f}#map=15/{lat:.5f}/{lon:.5f}\n"
