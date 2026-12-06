@@ -58,6 +58,18 @@ The Bo‘stonliq release includes **1,702 dated** and **5,845 seasonal** cause e
 
 The data pipeline prepares quality-masked observations, publishes map overlays and download files, and stores release metadata alongside the data. The browser displays the layers in MapLibre. Sentinel‑2 acquisition and MODIS archive checks run every six hours on the deployed server. [Implementation scope](docs/implementation.md) · [Forecast evaluation](docs/ndvi-outlook-audit.md)
 
+## Team
+
+| Member | Role and contribution |
+| --- | --- |
+| Sherzod Raxmonov | UI/UX Designer and QA Tester |
+| Muxammadsodiq Maxammadov | ML and Geospatial Engineering. Processed satellite data, trained models and integrated the outputs into the dashboard. |
+| Asilbek G'ofurov | Project Manager |
+
+## AI assistance
+
+Codex assisted with implementation and documentation. Claude Code drafted the pitch presentation. The technical work covers the Sentinel-2 processing workflow, model training and evaluation, and dashboard integration. Evaluation uses the published satellite artifacts and reference checks.
+
 ## Run locally
 
 The dashboard serves the versioned data included in this repository. Python 3 starts the local server.
