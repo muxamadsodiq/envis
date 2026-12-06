@@ -136,3 +136,34 @@ The new model correctly classified 23 of 47 test events, up from 15 of 47 for th
 Training sources include the US [MTBS wildfire perimeters](https://mtbs.gov/product-descriptions), [completed US Forest Service timber harvests](https://services1.arcgis.com/gGHDlz6USftL5Pau/ArcGIS/rest/services/StaticSnapshotForMobile_PastTimberHarvestActivityUSFS/FeatureServer/0), and [US Forest Service forest-damage surveys](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InsectandDiseaseSurvey_01/MapServer/1). Australian records come from [NSW Fire History](https://portal.spatial.nsw.gov.au/server/rest/services/Hosted/NSWFireHistory/FeatureServer/0) and Victoria’s [Harvested Logging Coupes](https://discover.data.vic.gov.au/dataset/harvested-logging-coupes-one-layer-per-logging-season). The New Zealand points are mapped landslides from [Cyclone Gabrielle](https://doi.org/10.17605/OSF.IO/QBMD9).
 
 To refit the model, prepare the European seasonal table with `python -m ml.prepare_cause_data DISFOR_DIRECTORY`. Pair the outside-Europe source records with Sentinel‑2 Level-2A measurements from the local summers bracketing each event. Each input point needs at least two clear dates per window. Use `ml.cause_features.event_features` to build the nine values. Pass each collection as a JSON array of `ready` records carrying `site`, `features`, and `dates`. Run `python -m ml.fit_cross_continent --help` for inputs and output options. The published artifact used scikit-learn 1.9.1, joblib 1.6.0 and NumPy 2.5.5.
+
+## Near-event mountain cause classifier
+
+The CPU experiment uses an Extra Trees classifier with 96 trees, a maximum depth of 10 and class balancing. It compares near-event Sentinel‑2 NBR and NDMI values and changes with NASA FIRMS evidence. An external observation enters the comparison after at least two clear Sentinel‑2 acquisitions on each side of the event on the same tile and relative orbit. The FIRMS variant requires an archive check within 500 m and 10 days of the recorded interval.
+
+The two training variants were compared on the same 368 DISFOR events from 19 European countries. Each fold held out a country and excluded training observations within 50 km of the test points and from the same event. The augmented fit adds 25 observations representing nine logging and five natural-disturbance events. Samples within an event share one vote.
+
+| Class | Held-out events | Baseline F1 | Augmented precision | Augmented recall | Augmented F1 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Fire | 23 | 83.6% | 88.5% | 100.0% | 93.9% |
+| Logging | 133 | 38.6% | 38.5% | 48.9% | 43.0% |
+| Natural degradation | 212 | 52.3% | 62.4% | 50.9% | 56.1% |
+| Macro F1 | 368 | 58.2% | | | 64.3% |
+
+Accuracy increased from 48.9% to 53.3% on this test. The fit predicted fire on both documented Bo‘stonliq fire cases. The district still needs independent labels for all three classes to measure local accuracy. The existing web map serves its earlier Random Forest estimates.
+
+[Extra Trees with FIRMS](artifacts/forest-cause-mountain-firms.joblib) · [Spectral-only comparison model](artifacts/forest-cause-mountain-spectral.joblib) · [Full evaluation and augmentation data](artifacts/forest-cause-mountain-report.json)
+
+The additional observations draw on [British Columbia forest opening records](https://delivery.maps.gov.bc.ca/arcgis/rest/services/whse/bcgw_pub_whse_forest_vegetation/MapServer/26), [Victoria harvest records](https://maps.ffm.vic.gov.au/arcgis/rest/services/FPSP_Disturbance/MapServer/3), [GFZ landslide inventories](https://doi.org/10.5880/GFZ.1.4.2023.005), [Cyclone Gabrielle landslides](https://doi.org/10.17605/OSF.IO/QBMD9) and [Rio Grande do Sul landslide mapping](https://hsig.sema.rs.gov.br/arcgis/rest/services/1_RSAGUAS/Mapa_basico_SIGRSAGUA/MapServer/16).
+
+Run from the repository root with scikit-learn 1.9.1, NumPy 2.5.5 and joblib 1.6.0.
+
+```sh
+python -m ml.train_mountain_causes
+```
+
+The command uses the [prepared DISFOR/FIRMS table and fire checks](data/mountain-causes) plus the additional observations saved in the evaluation report. It writes the refitted models and metrics to `run/mountain-cause-reproduction/`.
+
+### Expanded seasonal cross-continent experiment
+
+The seasonal Random Forest was also evaluated on 62 independent events across North America, Oceania and South America. On this separate benchmark, macro F1 increased from **30.9% to 35.4%** and accuracy from **30.6% to 37.1%**. The two local fire checks were misclassified by the seasonal fit. [Expanded model](artifacts/forest-cause-cross-continent-expanded.joblib) · [Expanded report](artifacts/forest-cause-cross-continent-expanded-report.json)

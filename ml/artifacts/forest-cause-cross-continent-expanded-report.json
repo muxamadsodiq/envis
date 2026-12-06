@@ -1,0 +1,2552 @@
+{
+  "experiment": "seasonal Sentinel-2; same matched non-Europe observations held out from both comparisons",
+  "holdout": "Leave one complete outside-Europe region out and purge training events within 100 km of every test point. External sample weighting is selected in spatial inner folds using training regions only. Multiple samples of one event share the event training weight, and their class probabilities are averaged for one evaluation prediction.",
+  "labels_limit": "Inventory polygon representative points are proxy reference labels; no pixel-level field verification or global evaluation.",
+  "host": "macOS-26.5.2-arm64-arm-64bit",
+  "european_plots": 913,
+  "external_plots": 74,
+  "sources": {
+    "USGS/USFS Monitoring Trends in Burn Severity": "https://services.arcgis.com/HRPe58bUyBqyyiCt/ArcGIS/rest/services/TimberLogging_Wildfires/FeatureServer/1",
+    "USDA Forest Service FACTS completed timber harvest": "https://services1.arcgis.com/gGHDlz6USftL5Pau/ArcGIS/rest/services/StaticSnapshotForMobile_PastTimberHarvestActivityUSFS/FeatureServer/0",
+    "USDA Forest Service aerial Insect and Disease Survey": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InsectandDiseaseSurvey_01/MapServer/1",
+    "NSW National Parks & Wildlife Service": "https://portal.spatial.nsw.gov.au/server/rest/services/Hosted/NSWFireHistory/FeatureServer/0",
+    "State of Victoria DEECA": "https://maps.ffm.vic.gov.au/arcgis/rest/services/FPSP_Disturbance/MapServer/3",
+    "Earth Sciences NZ / Massey et al. (2025)": "https://doi.org/10.17605/OSF.IO/QBMD9",
+    "Brazil INPE DETER": "https://www.inpe.br/cra/projetos_pesquisas/deter.php",
+    "Rio Grande do Sul SPPG / SEMA": "https://hsig.sema.rs.gov.br/arcgis/rest/services/1_RSAGUAS/Mapa_basico_SIGRSAGUA/MapServer/16",
+    "Chile CONAF / IDE Minagri": "https://ide.minagri.gob.cl/descarga-de-capas-shp/desastres/"
+  },
+  "external_events": 62,
+  "external_reference_counts": {
+    "natural_degradation": 24,
+    "logging": 19,
+    "fire": 19
+  },
+  "per_continent": {
+    "North America": 38,
+    "Oceania": 9,
+    "South America": 15
+  },
+  "per_continent_plots": {
+    "North America": 38,
+    "Oceania": 15,
+    "South America": 21
+  },
+  "final_external_weight": 0.25,
+  "final_inner_scores": {
+    "0.25": 0.36923076923076925,
+    "1": 0.32925832934799937,
+    "4": 0.368554829339143,
+    "8": 0.3660038986354776
+  },
+  "folds": [
+    {
+      "held_out": [
+        "North America",
+        "Appalachia"
+      ],
+      "european_train": 913,
+      "external_train": 68,
+      "external_test_events": 6,
+      "external_test_plots": 6,
+      "selected_external_weight": 8,
+      "inner_macro_f1": {
+        "0.25": 0.3611111111111111,
+        "1": 0.36726998491704377,
+        "4": 0.37028322067254216,
+        "8": 0.40613026819923376
+      },
+      "added_training_event_counts": {
+        "natural_degradation": 24,
+        "logging": 16,
+        "fire": 16
+      }
+    },
+    {
+      "held_out": [
+        "North America",
+        "California"
+      ],
+      "european_train": 913,
+      "external_train": 68,
+      "external_test_events": 6,
+      "external_test_plots": 6,
+      "selected_external_weight": 0.25,
+      "inner_macro_f1": {
+        "0.25": 0.3584298584298584,
+        "1": 0.32249322493224936,
+        "4": 0.3135642135642136,
+        "8": 0.2804928989139515
+      },
+      "added_training_event_counts": {
+        "natural_degradation": 20,
+        "logging": 17,
+        "fire": 19
+      }
+    },
+    {
+      "held_out": [
+        "North America",
+        "Northern Rockies"
+      ],
+      "european_train": 913,
+      "external_train": 65,
+      "external_test_events": 9,
+      "external_test_plots": 9,
+      "selected_external_weight": 8,
+      "inner_macro_f1": {
+        "0.25": 0.21863553113553114,
+        "1": 0.20745007680491553,
+        "4": 0.20664414414414414,
+        "8": 0.2563949938949939
+      },
+      "added_training_event_counts": {
+        "natural_degradation": 18,
+        "logging": 17,
+        "fire": 18
+      }
+    },
+    {
+      "held_out": [
+        "North America",
+        "Pacific Northwest"
+      ],
+      "european_train": 913,
+      "external_train": 65,
+      "external_test_events": 9,
+      "external_test_plots": 9,
+      "selected_external_weight": 0.25,
+      "inner_macro_f1": {
+        "0.25": 0.3575779727095516,
+        "1": 0.34074074074074073,
+        "4": 0.30518018018018017,
+        "8": 0.3405936954324051
+      },
+      "added_training_event_counts": {
+        "natural_degradation": 18,
+        "logging": 18,
+        "fire": 17
+      }
+    },
+    {
+      "held_out": [
+        "North America",
+        "Southwest"
+      ],
+      "european_train": 913,
+      "external_train": 66,
+      "external_test_events": 8,
+      "external_test_plots": 8,
+      "selected_external_weight": 8,
+      "inner_macro_f1": {
+        "0.25": 0.3527777777777778,
+        "1": 0.3509259259259259,
+        "4": 0.38054388422035484,
+        "8": 0.38416181519629794
+      },
+      "added_training_event_counts": {
+        "fire": 18,
+        "natural_degradation": 18,
+        "logging": 18
+      }
+    },
+    {
+      "held_out": [
+        "Oceania",
+        "AUS-NSW"
+      ],
+      "european_train": 913,
+      "external_train": 70,
+      "external_test_events": 4,
+      "external_test_plots": 4,
+      "selected_external_weight": 4,
+      "inner_macro_f1": {
+        "0.25": 0.36915204678362573,
+        "1": 0.36750648244901124,
+        "4": 0.4140612473945808,
+        "8": 0.3716432571727455
+      },
+      "added_training_event_counts": {
+        "natural_degradation": 24,
+        "logging": 19,
+        "fire": 15
+      }
+    },
+    {
+      "held_out": [
+        "Oceania",
+        "AUS-VIC"
+      ],
+      "european_train": 913,
+      "external_train": 70,
+      "external_test_events": 4,
+      "external_test_plots": 4,
+      "selected_external_weight": 8,
+      "inner_macro_f1": {
+        "0.25": 0.32267389340560076,
+        "1": 0.36106750392464676,
+        "4": 0.3558928947923255,
+        "8": 0.3926282051282051
+      },
+      "added_training_event_counts": {
+        "natural_degradation": 24,
+        "logging": 15,
+        "fire": 19
+      }
+    },
+    {
+      "held_out": [
+        "Oceania",
+        "NZ-GIS-HKB"
+      ],
+      "european_train": 913,
+      "external_train": 67,
+      "external_test_events": 1,
+      "external_test_plots": 7,
+      "selected_external_weight": 8,
+      "inner_macro_f1": {
+        "0.25": 0.2951181864955661,
+        "1": 0.3139805515702216,
+        "4": 0.35909184726522186,
+        "8": 0.36442098206804086
+      },
+      "added_training_event_counts": {
+        "natural_degradation": 23,
+        "logging": 19,
+        "fire": 19
+      }
+    },
+    {
+      "held_out": [
+        "South America",
+        "Araucan\u00eda"
+      ],
+      "european_train": 913,
+      "external_train": 69,
+      "external_test_events": 4,
+      "external_test_plots": 4,
+      "selected_external_weight": 4,
+      "inner_macro_f1": {
+        "0.25": 0.3965985620964583,
+        "1": 0.38216000541015754,
+        "4": 0.45510275165447583,
+        "8": 0.40617944147355917
+      },
+      "added_training_event_counts": {
+        "natural_degradation": 24,
+        "logging": 19,
+        "fire": 14
+      }
+    },
+    {
+      "held_out": [
+        "South America",
+        "Biob\u00edo"
+      ],
+      "european_train": 913,
+      "external_train": 71,
+      "external_test_events": 1,
+      "external_test_plots": 1,
+      "selected_external_weight": 4,
+      "inner_macro_f1": {
+        "0.25": 0.313557010365521,
+        "1": 0.3480686281597147,
+        "4": 0.3749257278669044,
+        "8": 0.3425303454715219
+      },
+      "added_training_event_counts": {
+        "natural_degradation": 24,
+        "logging": 19,
+        "fire": 16
+      }
+    },
+    {
+      "held_out": [
+        "South America",
+        "MT"
+      ],
+      "european_train": 913,
+      "external_train": 68,
+      "external_test_events": 4,
+      "external_test_plots": 6,
+      "selected_external_weight": 4,
+      "inner_macro_f1": {
+        "0.25": 0.41183261183261183,
+        "1": 0.38114134542705974,
+        "4": 0.4153088291019326,
+        "8": 0.40528283385426245
+      },
+      "added_training_event_counts": {
+        "natural_degradation": 24,
+        "logging": 15,
+        "fire": 19
+      }
+    },
+    {
+      "held_out": [
+        "South America",
+        "Maule"
+      ],
+      "european_train": 913,
+      "external_train": 71,
+      "external_test_events": 1,
+      "external_test_plots": 1,
+      "selected_external_weight": 4,
+      "inner_macro_f1": {
+        "0.25": 0.29465797300388924,
+        "1": 0.3095537586103624,
+        "4": 0.3478632478632478,
+        "8": 0.33310084277826213
+      },
+      "added_training_event_counts": {
+        "natural_degradation": 24,
+        "logging": 19,
+        "fire": 16
+      }
+    },
+    {
+      "held_out": [
+        "South America",
+        "RO"
+      ],
+      "european_train": 913,
+      "external_train": 72,
+      "external_test_events": 2,
+      "external_test_plots": 2,
+      "selected_external_weight": 4,
+      "inner_macro_f1": {
+        "0.25": 0.3507122507122507,
+        "1": 0.30241153932837506,
+        "4": 0.36725067385444743,
+        "8": 0.35070028011204485
+      },
+      "added_training_event_counts": {
+        "natural_degradation": 24,
+        "logging": 17,
+        "fire": 19
+      }
+    },
+    {
+      "held_out": [
+        "South America",
+        "Rio Grande do Sul"
+      ],
+      "european_train": 913,
+      "external_train": 69,
+      "external_test_events": 1,
+      "external_test_plots": 5,
+      "selected_external_weight": 4,
+      "inner_macro_f1": {
+        "0.25": 0.31162333601357994,
+        "1": 0.30853174603174605,
+        "4": 0.3708372237784003,
+        "8": 0.3332710862122627
+      },
+      "added_training_event_counts": {
+        "natural_degradation": 23,
+        "logging": 19,
+        "fire": 19
+      }
+    },
+    {
+      "held_out": [
+        "South America",
+        "\u00d1uble"
+      ],
+      "european_train": 913,
+      "external_train": 70,
+      "external_test_events": 2,
+      "external_test_plots": 2,
+      "selected_external_weight": 4,
+      "inner_macro_f1": {
+        "0.25": 0.29965334792921,
+        "1": 0.3232780482856563,
+        "4": 0.36681372549019614,
+        "8": 0.3237037037037037
+      },
+      "added_training_event_counts": {
+        "natural_degradation": 24,
+        "logging": 19,
+        "fire": 15
+      }
+    }
+  ],
+  "results": [
+    {
+      "id": "KY3727108427720221106",
+      "authority": "USGS/USFS Monitoring Trends in Burn Severity",
+      "continent": "North America",
+      "region": "Appalachia",
+      "actual_date": "2022-11-06",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-fire-KY3727108427720221106",
+          "dates": [
+            [
+              "2021-07-23",
+              "2021-08-12"
+            ],
+            [
+              "2023-07-03",
+              "2023-07-18"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "natural_degradation",
+      "combined": "logging"
+    },
+    {
+      "id": "OH3877808259020221108",
+      "authority": "USGS/USFS Monitoring Trends in Burn Severity",
+      "continent": "North America",
+      "region": "Appalachia",
+      "actual_date": "2022-11-08",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-fire-OH3877808259020221108",
+          "dates": [
+            [
+              "2021-07-03",
+              "2021-07-28"
+            ],
+            [
+              "2023-07-25",
+              "2023-08-19"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "logging",
+      "combined": "logging"
+    },
+    {
+      "id": "WV3814508176620221107",
+      "authority": "USGS/USFS Monitoring Trends in Burn Severity",
+      "continent": "North America",
+      "region": "Appalachia",
+      "actual_date": "2022-11-07",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-fire-WV3814508176620221107",
+          "dates": [
+            [
+              "2021-07-20",
+              "2021-08-29"
+            ],
+            [
+              "2023-07-30",
+              "2023-08-04"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "logging",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "6073838010602",
+      "authority": "USDA Forest Service FACTS completed timber harvest",
+      "continent": "North America",
+      "region": "Appalachia",
+      "actual_date": "2022-12-01",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-logging-6073838010602",
+          "dates": [
+            [
+              "2021-07-05",
+              "2021-08-24"
+            ],
+            [
+              "2023-07-25",
+              "2023-08-24"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "logging",
+      "combined": "logging"
+    },
+    {
+      "id": "6216851010602",
+      "authority": "USDA Forest Service FACTS completed timber harvest",
+      "continent": "North America",
+      "region": "Appalachia",
+      "actual_date": "2022-04-29",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-logging-6216851010602",
+          "dates": [
+            [
+              "2021-07-05",
+              "2021-07-22"
+            ],
+            [
+              "2023-08-19",
+              "2023-08-31"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "natural_degradation",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "6328640010602",
+      "authority": "USDA Forest Service FACTS completed timber harvest",
+      "continent": "North America",
+      "region": "Appalachia",
+      "actual_date": "2022-10-12",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-logging-6328640010602",
+          "dates": [
+            [
+              "2021-07-25",
+              "2021-08-24"
+            ],
+            [
+              "2023-08-19",
+              "2023-08-24"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "logging",
+      "combined": "logging"
+    },
+    {
+      "id": "6527147010602",
+      "authority": "USDA Forest Service FACTS completed timber harvest",
+      "continent": "North America",
+      "region": "California",
+      "actual_date": "2022-04-15",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-logging-6527147010602",
+          "dates": [
+            [
+              "2021-07-15",
+              "2021-08-09"
+            ],
+            [
+              "2023-07-20",
+              "2023-08-07"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "fire",
+      "combined": "fire"
+    },
+    {
+      "id": "6637212010602",
+      "authority": "USDA Forest Service FACTS completed timber harvest",
+      "continent": "North America",
+      "region": "California",
+      "actual_date": "2022-12-13",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-logging-6637212010602",
+          "dates": [
+            [
+              "2021-07-13",
+              "2021-07-28"
+            ],
+            [
+              "2023-07-13",
+              "2023-07-18"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "logging",
+      "combined": "fire"
+    },
+    {
+      "id": "{20eddaad-24d9-430e-8d80-2fba7e06f6cf}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "California",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{20eddaad-24d9-430e-8d80-2fba7e06f6cf}",
+          "dates": [
+            [
+              "2021-08-06",
+              "2021-08-09"
+            ],
+            [
+              "2023-07-27",
+              "2023-08-31"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "fire"
+    },
+    {
+      "id": "{6a979acc-d544-4720-9a1c-05c54e505d62}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "California",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{6a979acc-d544-4720-9a1c-05c54e505d62}",
+          "dates": [
+            [
+              "2021-08-06",
+              "2021-08-09"
+            ],
+            [
+              "2023-07-27",
+              "2023-08-31"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "natural_degradation",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "{7a0920c6-eba2-4876-a639-70486e5df38f}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "California",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{7a0920c6-eba2-4876-a639-70486e5df38f}",
+          "dates": [
+            [
+              "2021-08-06",
+              "2021-08-09"
+            ],
+            [
+              "2023-07-15",
+              "2023-07-27"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "fire"
+    },
+    {
+      "id": "{8a67c4b6-661e-4d59-a307-a5e88420da17}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "California",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{8a67c4b6-661e-4d59-a307-a5e88420da17}",
+          "dates": [
+            [
+              "2021-08-09",
+              "2021-08-29"
+            ],
+            [
+              "2023-07-27",
+              "2023-08-31"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "fire"
+    },
+    {
+      "id": "ID4485411463220220714",
+      "authority": "USGS/USFS Monitoring Trends in Burn Severity",
+      "continent": "North America",
+      "region": "Northern Rockies",
+      "actual_date": "2022-07-14",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-fire-ID4485411463220220714",
+          "dates": [
+            [
+              "2021-08-11",
+              "2021-08-31"
+            ],
+            [
+              "2023-08-11",
+              "2023-08-16"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "logging",
+      "combined": "fire"
+    },
+    {
+      "id": "5860160010602",
+      "authority": "USDA Forest Service FACTS completed timber harvest",
+      "continent": "North America",
+      "region": "Northern Rockies",
+      "actual_date": "2022-10-12",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-logging-5860160010602",
+          "dates": [
+            [
+              "2021-08-15",
+              "2021-08-30"
+            ],
+            [
+              "2023-07-19",
+              "2023-08-15"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "logging",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "6083530010602",
+      "authority": "USDA Forest Service FACTS completed timber harvest",
+      "continent": "North America",
+      "region": "Northern Rockies",
+      "actual_date": "2022-03-01",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-logging-6083530010602",
+          "dates": [
+            [
+              "2021-07-10",
+              "2021-07-25"
+            ],
+            [
+              "2023-08-14",
+              "2023-08-16"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "logging",
+      "combined": "logging"
+    },
+    {
+      "id": "{3d031828-7d68-42ee-845c-d2e47efd842d}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Northern Rockies",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{3d031828-7d68-42ee-845c-d2e47efd842d}",
+          "dates": [
+            [
+              "2021-07-10",
+              "2021-07-22"
+            ],
+            [
+              "2023-08-14",
+              "2023-08-24"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "natural_degradation",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "{46492fa8-892f-4fd3-bc55-f41f029beeef}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Northern Rockies",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{46492fa8-892f-4fd3-bc55-f41f029beeef}",
+          "dates": [
+            [
+              "2021-07-10",
+              "2021-07-22"
+            ],
+            [
+              "2023-07-20",
+              "2023-08-14"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "{4662769b-06ac-467d-bf71-d56dfefc7853}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Northern Rockies",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{4662769b-06ac-467d-bf71-d56dfefc7853}",
+          "dates": [
+            [
+              "2021-07-12",
+              "2021-07-22"
+            ],
+            [
+              "2023-07-22",
+              "2023-08-26"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "{80faf8da-8f33-49ab-9693-e3263a7c0dfc}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Northern Rockies",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{80faf8da-8f33-49ab-9693-e3263a7c0dfc}",
+          "dates": [
+            [
+              "2021-07-10",
+              "2021-07-22"
+            ],
+            [
+              "2023-07-20",
+              "2023-08-14"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "{8a21f7f5-4bce-4641-bc5f-619f71d2ea77}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Northern Rockies",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{8a21f7f5-4bce-4641-bc5f-619f71d2ea77}",
+          "dates": [
+            [
+              "2021-07-12",
+              "2021-08-11"
+            ],
+            [
+              "2023-07-02",
+              "2023-08-11"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "natural_degradation",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "{b01eaed6-5d38-4c50-8366-2f4d94eca764}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Northern Rockies",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{b01eaed6-5d38-4c50-8366-2f4d94eca764}",
+          "dates": [
+            [
+              "2021-07-12",
+              "2021-08-11"
+            ],
+            [
+              "2023-07-02",
+              "2023-08-11"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "natural_degradation",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "OR4213212157920220907",
+      "authority": "USGS/USFS Monitoring Trends in Burn Severity",
+      "continent": "North America",
+      "region": "Pacific Northwest",
+      "actual_date": "2022-09-07",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-fire-OR4213212157920220907",
+          "dates": [
+            [
+              "2021-07-08",
+              "2021-08-30"
+            ],
+            [
+              "2023-07-18",
+              "2023-08-27"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "fire",
+      "combined": "fire"
+    },
+    {
+      "id": "WA4893512149220220826",
+      "authority": "USGS/USFS Monitoring Trends in Burn Severity",
+      "continent": "North America",
+      "region": "Pacific Northwest",
+      "actual_date": "2022-08-26",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-fire-WA4893512149220220826",
+          "dates": [
+            [
+              "2021-07-06",
+              "2021-07-19"
+            ],
+            [
+              "2023-07-01",
+              "2023-07-31"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "natural_degradation",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "5116522010602",
+      "authority": "USDA Forest Service FACTS completed timber harvest",
+      "continent": "North America",
+      "region": "Pacific Northwest",
+      "actual_date": "2022-11-15",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-logging-5116522010602",
+          "dates": [
+            [
+              "2021-08-04",
+              "2021-08-29"
+            ],
+            [
+              "2023-07-15",
+              "2023-07-30"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "natural_degradation",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "{0183c8fd-dcfb-4368-b2bb-74cd919a0d6f}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Pacific Northwest",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{0183c8fd-dcfb-4368-b2bb-74cd919a0d6f}",
+          "dates": [
+            [
+              "2021-07-19",
+              "2021-08-28"
+            ],
+            [
+              "2023-07-11",
+              "2023-08-13"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "natural_degradation",
+      "combined": "fire"
+    },
+    {
+      "id": "{14f1c643-21a6-4938-aaa3-331ab437913d}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Pacific Northwest",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{14f1c643-21a6-4938-aaa3-331ab437913d}",
+          "dates": [
+            [
+              "2021-07-11",
+              "2021-08-30"
+            ],
+            [
+              "2023-07-11",
+              "2023-07-21"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "fire"
+    },
+    {
+      "id": "{1fb5a9a6-8b09-4f83-b6fd-229bd99fd9af}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Pacific Northwest",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{1fb5a9a6-8b09-4f83-b6fd-229bd99fd9af}",
+          "dates": [
+            [
+              "2021-07-11",
+              "2021-07-16"
+            ],
+            [
+              "2023-07-01",
+              "2023-07-11"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "natural_degradation",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "{2b6125d6-5340-4c44-b1f2-11f22c09a321}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Pacific Northwest",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{2b6125d6-5340-4c44-b1f2-11f22c09a321}",
+          "dates": [
+            [
+              "2021-07-16",
+              "2021-08-10"
+            ],
+            [
+              "2023-08-15",
+              "2023-08-30"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "{a0746ac2-6c42-476c-a934-949a45446bd2}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Pacific Northwest",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{a0746ac2-6c42-476c-a934-949a45446bd2}",
+          "dates": [
+            [
+              "2021-07-06",
+              "2021-07-11"
+            ],
+            [
+              "2023-07-21",
+              "2023-08-15"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "logging"
+    },
+    {
+      "id": "{fd92cb1e-82bf-43e2-9759-deb29dc1efa5}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Pacific Northwest",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{fd92cb1e-82bf-43e2-9759-deb29dc1efa5}",
+          "dates": [
+            [
+              "2021-08-10",
+              "2021-08-30"
+            ],
+            [
+              "2023-07-11",
+              "2023-07-21"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "fire"
+    },
+    {
+      "id": "AZ3440311242620220418",
+      "authority": "USGS/USFS Monitoring Trends in Burn Severity",
+      "continent": "North America",
+      "region": "Southwest",
+      "actual_date": "2022-04-18",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-fire-AZ3440311242620220418",
+          "dates": [
+            [
+              "2021-08-05",
+              "2021-08-25"
+            ],
+            [
+              "2023-07-06",
+              "2023-08-05"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "logging",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "6240695010602",
+      "authority": "USDA Forest Service FACTS completed timber harvest",
+      "continent": "North America",
+      "region": "Southwest",
+      "actual_date": "2022-06-30",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-logging-6240695010602",
+          "dates": [
+            [
+              "2021-07-10",
+              "2021-08-24"
+            ],
+            [
+              "2023-07-15",
+              "2023-08-09"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "logging",
+      "combined": "fire"
+    },
+    {
+      "id": "{471bb7f7-dae8-446f-a637-83b94d8e2ca9}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Southwest",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{471bb7f7-dae8-446f-a637-83b94d8e2ca9}",
+          "dates": [
+            [
+              "2021-07-15",
+              "2021-08-09"
+            ],
+            [
+              "2023-08-06",
+              "2023-08-09"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "fire"
+    },
+    {
+      "id": "{5ac79374-906a-465c-8bb1-053beaf0b995}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Southwest",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{5ac79374-906a-465c-8bb1-053beaf0b995}",
+          "dates": [
+            [
+              "2021-08-09",
+              "2021-08-24"
+            ],
+            [
+              "2023-07-17",
+              "2023-08-31"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "{6fa2d0c4-54be-4291-a989-b1f0d6a40a06}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Southwest",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{6fa2d0c4-54be-4291-a989-b1f0d6a40a06}",
+          "dates": [
+            [
+              "2021-07-15",
+              "2021-08-09"
+            ],
+            [
+              "2023-08-06",
+              "2023-08-09"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "fire"
+    },
+    {
+      "id": "{86aeb7d7-b35a-4fe5-86b4-680c5c34f107}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Southwest",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{86aeb7d7-b35a-4fe5-86b4-680c5c34f107}",
+          "dates": [
+            [
+              "2021-07-22",
+              "2021-08-06"
+            ],
+            [
+              "2023-07-17",
+              "2023-08-31"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "{c7306571-5b80-440b-91aa-5eb7362d6bcd}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Southwest",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{c7306571-5b80-440b-91aa-5eb7362d6bcd}",
+          "dates": [
+            [
+              "2021-08-09",
+              "2021-08-24"
+            ],
+            [
+              "2023-07-30",
+              "2023-08-09"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "fire"
+    },
+    {
+      "id": "{f87f3fc0-2230-443d-8d82-55a86a8a288e}",
+      "authority": "USDA Forest Service aerial Insect and Disease Survey",
+      "continent": "North America",
+      "region": "Southwest",
+      "actual_date": null,
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "us-natural_degradation-{f87f3fc0-2230-443d-8d82-55a86a8a288e}",
+          "dates": [
+            [
+              "2021-08-09",
+              "2021-08-24"
+            ],
+            [
+              "2023-07-17",
+              "2023-08-31"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "AUS-NSW:527869",
+      "authority": "NSW National Parks & Wildlife Service",
+      "continent": "Oceania",
+      "region": "AUS-NSW",
+      "actual_date": "2023-12-09",
+      "event_year": 2023,
+      "samples": [
+        {
+          "id": "AUS-NSW-fire-527869",
+          "dates": [
+            [
+              "2023-01-09",
+              "2023-01-25",
+              "2023-02-03",
+              "2023-02-18"
+            ],
+            [
+              "2024-01-19",
+              "2024-01-20",
+              "2024-01-25",
+              "2024-02-18"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "natural_degradation",
+      "combined": "logging"
+    },
+    {
+      "id": "AUS-NSW:533320",
+      "authority": "NSW National Parks & Wildlife Service",
+      "continent": "Oceania",
+      "region": "AUS-NSW",
+      "actual_date": "2024-01-21",
+      "event_year": 2024,
+      "samples": [
+        {
+          "id": "AUS-NSW-fire-533320",
+          "dates": [
+            [
+              "2023-01-10",
+              "2023-01-15",
+              "2023-01-25",
+              "2023-02-09"
+            ],
+            [
+              "2025-01-24",
+              "2025-01-29",
+              "2025-02-08",
+              "2025-02-23"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "natural_degradation",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "AUS-NSW:57383.0",
+      "authority": "NSW National Parks & Wildlife Service",
+      "continent": "Oceania",
+      "region": "AUS-NSW",
+      "actual_date": "2023-11-25",
+      "event_year": 2023,
+      "samples": [
+        {
+          "id": "AUS-NSW-fire-57383.0",
+          "dates": [
+            [
+              "2023-01-25",
+              "2023-02-14",
+              "2023-02-19",
+              "2023-02-24"
+            ],
+            [
+              "2024-01-20",
+              "2024-01-30",
+              "2024-02-24",
+              "2024-02-29"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "fire",
+      "combined": "logging"
+    },
+    {
+      "id": "AUS-NSW:427833",
+      "authority": "NSW National Parks & Wildlife Service",
+      "continent": "Oceania",
+      "region": "AUS-NSW",
+      "actual_date": "2021-09-17",
+      "event_year": 2021,
+      "samples": [
+        {
+          "id": "AUS-NSW-fire-427833",
+          "dates": [
+            [
+              "2021-01-14",
+              "2021-01-24"
+            ],
+            [
+              "2022-01-29",
+              "2022-02-03",
+              "2022-02-13",
+              "2022-02-18"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "logging",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "AUS-VIC:08/320/503/0033/202122/00",
+      "authority": "State of Victoria DEECA",
+      "continent": "Oceania",
+      "region": "AUS-VIC",
+      "actual_date": "2021-11-25",
+      "event_year": 2021,
+      "samples": [
+        {
+          "id": "AUS-VIC-logging-08/320/503/0033/202122/00",
+          "dates": [
+            [
+              "2021-01-12",
+              "2021-01-27",
+              "2021-02-11",
+              "2021-02-21"
+            ],
+            [
+              "2023-01-07",
+              "2023-01-27",
+              "2023-02-01",
+              "2023-02-11"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "natural_degradation",
+      "combined": "fire"
+    },
+    {
+      "id": "AUS-VIC:11/522/502/0025/202122/00",
+      "authority": "State of Victoria DEECA",
+      "continent": "Oceania",
+      "region": "AUS-VIC",
+      "actual_date": "2022-01-06",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "AUS-VIC-logging-11/522/502/0025/202122/00",
+          "dates": [
+            [
+              "2021-01-12",
+              "2021-02-21",
+              "2021-02-26"
+            ],
+            [
+              "2023-01-07",
+              "2023-01-27",
+              "2023-02-01",
+              "2023-02-11"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "logging",
+      "combined": "logging"
+    },
+    {
+      "id": "AUS-VIC:14/765/510/0009/202122/00",
+      "authority": "State of Victoria DEECA",
+      "continent": "Oceania",
+      "region": "AUS-VIC",
+      "actual_date": "2022-02-17",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "AUS-VIC-logging-14/765/510/0009/202122/00",
+          "dates": [
+            [
+              "2021-01-09",
+              "2021-02-11",
+              "2021-02-18",
+              "2021-02-28"
+            ],
+            [
+              "2023-01-09",
+              "2023-01-14",
+              "2023-02-11",
+              "2023-02-23"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "natural_degradation",
+      "combined": "logging"
+    },
+    {
+      "id": "AUS-VIC:14/773/502/0009/202122/00",
+      "authority": "State of Victoria DEECA",
+      "continent": "Oceania",
+      "region": "AUS-VIC",
+      "actual_date": "2021-10-07",
+      "event_year": 2021,
+      "samples": [
+        {
+          "id": "AUS-VIC-logging-14/773/502/0009/202122/00",
+          "dates": [
+            [
+              "2021-01-09",
+              "2021-02-11",
+              "2021-02-18",
+              "2021-02-28"
+            ],
+            [
+              "2023-01-09",
+              "2023-01-14",
+              "2023-01-17",
+              "2023-02-11"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "fire",
+      "combined": "fire"
+    },
+    {
+      "id": "NZ:Gabrielle-2023",
+      "authority": "Earth Sciences NZ / Massey et al. (2025)",
+      "continent": "Oceania",
+      "region": "NZ-GIS-HKB",
+      "actual_date": "2023-02-11",
+      "event_year": 2023,
+      "samples": [
+        {
+          "id": "NZ-GABRIELLE-14952",
+          "dates": [
+            [
+              "2023-01-20",
+              "2023-02-04",
+              "2023-02-06",
+              "2023-02-09"
+            ],
+            [
+              "2024-01-10",
+              "2024-01-12",
+              "2024-02-04",
+              "2024-02-14"
+            ]
+          ]
+        },
+        {
+          "id": "NZ-GABRIELLE-19571",
+          "dates": [
+            [
+              "2023-01-20",
+              "2023-01-25",
+              "2023-02-04",
+              "2023-02-06"
+            ],
+            [
+              "2024-01-10",
+              "2024-01-12",
+              "2024-02-04",
+              "2024-02-14"
+            ]
+          ]
+        },
+        {
+          "id": "NZ-GABRIELLE-4777",
+          "dates": [
+            [
+              "2023-01-02",
+              "2023-01-25",
+              "2023-02-04",
+              "2023-02-06"
+            ],
+            [
+              "2024-01-07",
+              "2024-02-04",
+              "2024-02-06",
+              "2024-02-14"
+            ]
+          ]
+        },
+        {
+          "id": "NZ-GABRIELLE-5762",
+          "dates": [
+            [
+              "2023-01-25",
+              "2023-02-04",
+              "2023-02-06"
+            ],
+            [
+              "2024-01-12",
+              "2024-02-04",
+              "2024-02-11",
+              "2024-02-14"
+            ]
+          ]
+        },
+        {
+          "id": "NZ-GABRIELLE-5810",
+          "dates": [
+            [
+              "2023-01-15",
+              "2023-02-04"
+            ],
+            [
+              "2024-01-25",
+              "2024-02-04",
+              "2024-02-14",
+              "2024-02-29"
+            ]
+          ]
+        },
+        {
+          "id": "NZ-GABRIELLE-7874",
+          "dates": [
+            [
+              "2023-01-20",
+              "2023-01-25",
+              "2023-02-06",
+              "2023-02-09"
+            ],
+            [
+              "2024-01-07",
+              "2024-01-12",
+              "2024-02-04",
+              "2024-02-14"
+            ]
+          ]
+        },
+        {
+          "id": "NZ-GABRIELLE-8517",
+          "dates": [
+            [
+              "2023-01-05",
+              "2023-01-15",
+              "2023-01-20",
+              "2023-01-25"
+            ],
+            [
+              "2024-02-04",
+              "2024-02-14",
+              "2024-02-29"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "logging",
+      "combined": "logging"
+    },
+    {
+      "id": "CHL-CONAF-2022-2023-9-646",
+      "authority": "Chile CONAF / IDE Minagri",
+      "continent": "South America",
+      "region": "Araucan\u00eda",
+      "actual_date": "2023-02-03",
+      "event_year": 2023,
+      "samples": [
+        {
+          "id": "CHL-CONAF-2022-2023-9-646",
+          "dates": [
+            [
+              "2022-01-08",
+              "2022-01-18",
+              "2022-02-02",
+              "2022-02-17"
+            ],
+            [
+              "2024-01-13",
+              "2024-02-02",
+              "2024-02-12",
+              "2024-02-17"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "logging",
+      "combined": "logging"
+    },
+    {
+      "id": "CHL-CONAF-21",
+      "authority": "Chile CONAF / IDE Minagri",
+      "continent": "South America",
+      "region": "Araucan\u00eda",
+      "actual_date": "2025-02-06",
+      "event_year": 2025,
+      "samples": [
+        {
+          "id": "CHL-CONAF-21",
+          "dates": [
+            [
+              "2024-01-18",
+              "2024-02-12",
+              "2024-02-17",
+              "2024-02-27"
+            ],
+            [
+              "2026-01-07",
+              "2026-01-17",
+              "2026-02-01",
+              "2026-02-06"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "logging",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "CHL-CONAF-26",
+      "authority": "Chile CONAF / IDE Minagri",
+      "continent": "South America",
+      "region": "Araucan\u00eda",
+      "actual_date": "2025-02-10",
+      "event_year": 2025,
+      "samples": [
+        {
+          "id": "CHL-CONAF-26",
+          "dates": [
+            [
+              "2024-01-18",
+              "2024-02-12",
+              "2024-02-17",
+              "2024-02-27"
+            ],
+            [
+              "2026-01-02",
+              "2026-01-07",
+              "2026-01-17",
+              "2026-02-01"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "logging",
+      "combined": "logging"
+    },
+    {
+      "id": "CHL-CONAF-37",
+      "authority": "Chile CONAF / IDE Minagri",
+      "continent": "South America",
+      "region": "Araucan\u00eda",
+      "actual_date": "2025-03-23",
+      "event_year": 2025,
+      "samples": [
+        {
+          "id": "CHL-CONAF-37",
+          "dates": [
+            [
+              "2025-01-12",
+              "2025-02-06",
+              "2025-02-16",
+              "2025-02-21"
+            ],
+            [
+              "2026-01-02",
+              "2026-01-07",
+              "2026-02-06",
+              "2026-02-16"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "natural_degradation",
+      "combined": "logging"
+    },
+    {
+      "id": "CHL-CONAF-2022-2023-8-398",
+      "authority": "Chile CONAF / IDE Minagri",
+      "continent": "South America",
+      "region": "Biob\u00edo",
+      "actual_date": "2022-12-29",
+      "event_year": 2022,
+      "samples": [
+        {
+          "id": "CHL-CONAF-2022-2023-8-398",
+          "dates": [
+            [
+              "2022-01-18",
+              "2022-02-07",
+              "2022-02-12"
+            ],
+            [
+              "2024-01-18",
+              "2024-02-12",
+              "2024-02-17",
+              "2024-02-27"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "logging",
+      "combined": "logging"
+    },
+    {
+      "id": "BRA-INPE:MT:Juina:2023-09-12",
+      "authority": "Brazil INPE DETER",
+      "continent": "South America",
+      "region": "MT",
+      "actual_date": "2023-09-12",
+      "event_year": 2023,
+      "samples": [
+        {
+          "id": "BRA-INPE-125600_hist",
+          "dates": [
+            [
+              "2022-08-12",
+              "2022-08-22"
+            ],
+            [
+              "2024-07-07",
+              "2024-07-27"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "natural_degradation",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "BRA-INPE:MT:Juina:2023-08-17",
+      "authority": "Brazil INPE DETER",
+      "continent": "South America",
+      "region": "MT",
+      "actual_date": "2023-08-17",
+      "event_year": 2023,
+      "samples": [
+        {
+          "id": "BRA-INPE-1471_hist",
+          "dates": [
+            [
+              "2022-08-22",
+              "2022-08-30"
+            ],
+            [
+              "2024-07-07",
+              "2024-08-14"
+            ]
+          ]
+        },
+        {
+          "id": "BRA-INPE-1472_hist",
+          "dates": [
+            [
+              "2022-07-08",
+              "2022-07-23"
+            ],
+            [
+              "2024-07-07",
+              "2024-08-26"
+            ]
+          ]
+        },
+        {
+          "id": "BRA-INPE-1480_hist",
+          "dates": [
+            [
+              "2022-07-08",
+              "2022-07-23"
+            ],
+            [
+              "2024-07-07",
+              "2024-08-06"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "natural_degradation",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "BRA-INPE:MT:Colniza:2023-08-17",
+      "authority": "Brazil INPE DETER",
+      "continent": "South America",
+      "region": "MT",
+      "actual_date": "2023-08-17",
+      "event_year": 2023,
+      "samples": [
+        {
+          "id": "BRA-INPE-1478_hist",
+          "dates": [
+            [
+              "2022-07-21",
+              "2022-07-31"
+            ],
+            [
+              "2024-07-05",
+              "2024-08-09"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "natural_degradation",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "BRA-INPE:MT:Colniza:2024-09-28",
+      "authority": "Brazil INPE DETER",
+      "continent": "South America",
+      "region": "MT",
+      "actual_date": "2024-09-28",
+      "event_year": 2024,
+      "samples": [
+        {
+          "id": "BRA-INPE-25959_hist",
+          "dates": [
+            [
+              "2023-07-26",
+              "2023-08-10"
+            ],
+            [
+              "2025-07-25",
+              "2025-08-01"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "natural_degradation",
+      "combined": "fire"
+    },
+    {
+      "id": "CHL-CONAF-32",
+      "authority": "Chile CONAF / IDE Minagri",
+      "continent": "South America",
+      "region": "Maule",
+      "actual_date": "2024-12-24",
+      "event_year": 2024,
+      "samples": [
+        {
+          "id": "CHL-CONAF-32",
+          "dates": [
+            [
+              "2024-01-08",
+              "2024-02-02",
+              "2024-02-12",
+              "2024-02-27"
+            ],
+            [
+              "2025-02-01",
+              "2025-02-06",
+              "2025-02-16",
+              "2025-02-21"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "fire",
+      "combined": "fire"
+    },
+    {
+      "id": "BRA-INPE:RO:Candeias do Jamari:2023-08-30",
+      "authority": "Brazil INPE DETER",
+      "continent": "South America",
+      "region": "RO",
+      "actual_date": "2023-08-30",
+      "event_year": 2023,
+      "samples": [
+        {
+          "id": "BRA-INPE-142567_hist",
+          "dates": [
+            [
+              "2022-07-29",
+              "2022-08-23"
+            ],
+            [
+              "2024-07-03",
+              "2024-07-23"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "logging",
+      "combined": "logging"
+    },
+    {
+      "id": "BRA-INPE:RO:Porto Velho:2023-09-09",
+      "authority": "Brazil INPE DETER",
+      "continent": "South America",
+      "region": "RO",
+      "actual_date": "2023-09-09",
+      "event_year": 2023,
+      "samples": [
+        {
+          "id": "BRA-INPE-142613_hist",
+          "dates": [
+            [
+              "2022-07-29",
+              "2022-08-23"
+            ],
+            [
+              "2024-07-03",
+              "2024-07-23"
+            ]
+          ]
+        }
+      ],
+      "reference": "logging",
+      "europe_only": "natural_degradation",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "BRA-RS-APR-MAY-2024-RAIN",
+      "authority": "Rio Grande do Sul SPPG / SEMA",
+      "continent": "South America",
+      "region": "Rio Grande do Sul",
+      "actual_date": "2024-04-27",
+      "event_year": 2024,
+      "samples": [
+        {
+          "id": "BRA-SPPG-1",
+          "dates": [
+            [
+              "2024-02-01",
+              "2024-02-21",
+              "2024-03-02",
+              "2024-03-27"
+            ],
+            [
+              "2025-02-05",
+              "2025-02-10",
+              "2025-03-02",
+              "2025-03-07"
+            ]
+          ]
+        },
+        {
+          "id": "BRA-SPPG-1-component-2",
+          "dates": [
+            [
+              "2024-02-01",
+              "2024-02-11",
+              "2024-03-02"
+            ],
+            [
+              "2025-02-05",
+              "2025-02-15",
+              "2025-02-25",
+              "2025-03-22"
+            ]
+          ]
+        },
+        {
+          "id": "BRA-SPPG-1-component-3",
+          "dates": [
+            [
+              "2024-02-01",
+              "2024-02-21",
+              "2024-03-07",
+              "2024-03-12"
+            ],
+            [
+              "2025-02-25",
+              "2025-03-17",
+              "2025-03-19"
+            ]
+          ]
+        },
+        {
+          "id": "BRA-SPPG-1-component-5",
+          "dates": [
+            [
+              "2024-02-01",
+              "2024-02-21",
+              "2024-03-05",
+              "2024-03-27"
+            ],
+            [
+              "2025-02-03",
+              "2025-02-05",
+              "2025-03-05",
+              "2025-03-30"
+            ]
+          ]
+        },
+        {
+          "id": "BRA-SPPG-1-component-9",
+          "dates": [
+            [
+              "2024-02-03",
+              "2024-03-12",
+              "2024-03-14",
+              "2024-03-27"
+            ],
+            [
+              "2025-02-10",
+              "2025-03-02",
+              "2025-03-04",
+              "2025-03-07"
+            ]
+          ]
+        }
+      ],
+      "reference": "natural_degradation",
+      "europe_only": "natural_degradation",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "CHL-CONAF-2022-2023-16-344",
+      "authority": "Chile CONAF / IDE Minagri",
+      "continent": "South America",
+      "region": "\u00d1uble",
+      "actual_date": "2023-02-02",
+      "event_year": 2023,
+      "samples": [
+        {
+          "id": "CHL-CONAF-2022-2023-16-344",
+          "dates": [
+            [
+              "2022-01-08",
+              "2022-02-02",
+              "2022-02-07",
+              "2022-02-12"
+            ],
+            [
+              "2024-01-08",
+              "2024-02-02",
+              "2024-02-12",
+              "2024-02-27"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "logging",
+      "combined": "natural_degradation"
+    },
+    {
+      "id": "CHL-CONAF-2022-2023-16-349",
+      "authority": "Chile CONAF / IDE Minagri",
+      "continent": "South America",
+      "region": "\u00d1uble",
+      "actual_date": "2023-02-03",
+      "event_year": 2023,
+      "samples": [
+        {
+          "id": "CHL-CONAF-2022-2023-16-349",
+          "dates": [
+            [
+              "2022-01-03",
+              "2022-02-02",
+              "2022-02-07",
+              "2022-02-12"
+            ],
+            [
+              "2024-01-08",
+              "2024-02-02",
+              "2024-02-12",
+              "2024-02-27"
+            ]
+          ]
+        }
+      ],
+      "reference": "fire",
+      "europe_only": "fire",
+      "combined": "fire"
+    }
+  ],
+  "europe_only": {
+    "macro_f1": 0.3091358024691358,
+    "accuracy": 0.3064516129032258,
+    "class_metrics": {
+      "fire": {
+        "reference_count": 19,
+        "prediction_count": 6,
+        "true_positive": 4,
+        "precision": 0.6666666666666666,
+        "recall": 0.21052631578947367,
+        "f1": 0.32
+      },
+      "logging": {
+        "reference_count": 19,
+        "prediction_count": 35,
+        "true_positive": 8,
+        "precision": 0.22857142857142856,
+        "recall": 0.42105263157894735,
+        "f1": 0.2962962962962963
+      },
+      "natural_degradation": {
+        "reference_count": 24,
+        "prediction_count": 21,
+        "true_positive": 7,
+        "precision": 0.3333333333333333,
+        "recall": 0.2916666666666667,
+        "f1": 0.3111111111111111
+      }
+    }
+  },
+  "combined": {
+    "macro_f1": 0.35439579340508126,
+    "accuracy": 0.3709677419354839,
+    "class_metrics": {
+      "fire": {
+        "reference_count": 19,
+        "prediction_count": 19,
+        "true_positive": 4,
+        "precision": 0.21052631578947367,
+        "recall": 0.21052631578947367,
+        "f1": 0.21052631578947367
+      },
+      "logging": {
+        "reference_count": 19,
+        "prediction_count": 16,
+        "true_positive": 6,
+        "precision": 0.375,
+        "recall": 0.3157894736842105,
+        "f1": 0.34285714285714286
+      },
+      "natural_degradation": {
+        "reference_count": 24,
+        "prediction_count": 27,
+        "true_positive": 13,
+        "precision": 0.48148148148148145,
+        "recall": 0.5416666666666666,
+        "f1": 0.5098039215686274
+      }
+    }
+  },
+  "by_continent": {
+    "North America": {
+      "europe_only": {
+        "macro_f1": 0.31335978835978834,
+        "accuracy": 0.34210526315789475,
+        "class_metrics": {
+          "fire": {
+            "reference_count": 7,
+            "prediction_count": 2,
+            "true_positive": 1,
+            "precision": 0.5,
+            "recall": 0.14285714285714285,
+            "f1": 0.2222222222222222
+          },
+          "logging": {
+            "reference_count": 9,
+            "prediction_count": 26,
+            "true_positive": 6,
+            "precision": 0.23076923076923078,
+            "recall": 0.6666666666666666,
+            "f1": 0.34285714285714286
+          },
+          "natural_degradation": {
+            "reference_count": 22,
+            "prediction_count": 10,
+            "true_positive": 6,
+            "precision": 0.6,
+            "recall": 0.2727272727272727,
+            "f1": 0.375
+          }
+        }
+      },
+      "combined": {
+        "macro_f1": 0.3968253968253968,
+        "accuracy": 0.4473684210526316,
+        "class_metrics": {
+          "fire": {
+            "reference_count": 7,
+            "prediction_count": 14,
+            "true_positive": 2,
+            "precision": 0.14285714285714285,
+            "recall": 0.2857142857142857,
+            "f1": 0.19047619047619047
+          },
+          "logging": {
+            "reference_count": 9,
+            "prediction_count": 6,
+            "true_positive": 3,
+            "precision": 0.5,
+            "recall": 0.3333333333333333,
+            "f1": 0.4
+          },
+          "natural_degradation": {
+            "reference_count": 22,
+            "prediction_count": 18,
+            "true_positive": 12,
+            "precision": 0.6666666666666666,
+            "recall": 0.5454545454545454,
+            "f1": 0.6
+          }
+        }
+      }
+    },
+    "Oceania": {
+      "europe_only": {
+        "macro_f1": 0.20634920634920637,
+        "accuracy": 0.2222222222222222,
+        "class_metrics": {
+          "fire": {
+            "reference_count": 4,
+            "prediction_count": 2,
+            "true_positive": 1,
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333
+          },
+          "logging": {
+            "reference_count": 4,
+            "prediction_count": 3,
+            "true_positive": 1,
+            "precision": 0.3333333333333333,
+            "recall": 0.25,
+            "f1": 0.2857142857142857
+          },
+          "natural_degradation": {
+            "reference_count": 1,
+            "prediction_count": 4,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "combined": {
+        "macro_f1": 0.14814814814814814,
+        "accuracy": 0.2222222222222222,
+        "class_metrics": {
+          "fire": {
+            "reference_count": 4,
+            "prediction_count": 2,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "logging": {
+            "reference_count": 4,
+            "prediction_count": 5,
+            "true_positive": 2,
+            "precision": 0.4,
+            "recall": 0.5,
+            "f1": 0.4444444444444444
+          },
+          "natural_degradation": {
+            "reference_count": 1,
+            "prediction_count": 2,
+            "true_positive": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      }
+    },
+    "South America": {
+      "europe_only": {
+        "macro_f1": 0.2722222222222222,
+        "accuracy": 0.26666666666666666,
+        "class_metrics": {
+          "fire": {
+            "reference_count": 8,
+            "prediction_count": 2,
+            "true_positive": 2,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4
+          },
+          "logging": {
+            "reference_count": 6,
+            "prediction_count": 6,
+            "true_positive": 1,
+            "precision": 0.16666666666666666,
+            "recall": 0.16666666666666666,
+            "f1": 0.16666666666666666
+          },
+          "natural_degradation": {
+            "reference_count": 1,
+            "prediction_count": 7,
+            "true_positive": 1,
+            "precision": 0.14285714285714285,
+            "recall": 1.0,
+            "f1": 0.25
+          }
+        }
+      },
+      "combined": {
+        "macro_f1": 0.26515151515151514,
+        "accuracy": 0.26666666666666666,
+        "class_metrics": {
+          "fire": {
+            "reference_count": 8,
+            "prediction_count": 3,
+            "true_positive": 2,
+            "precision": 0.6666666666666666,
+            "recall": 0.25,
+            "f1": 0.36363636363636365
+          },
+          "logging": {
+            "reference_count": 6,
+            "prediction_count": 5,
+            "true_positive": 1,
+            "precision": 0.2,
+            "recall": 0.16666666666666666,
+            "f1": 0.18181818181818182
+          },
+          "natural_degradation": {
+            "reference_count": 1,
+            "prediction_count": 7,
+            "true_positive": 1,
+            "precision": 0.14285714285714285,
+            "recall": 1.0,
+            "f1": 0.25
+          }
+        }
+      }
+    }
+  },
+  "bostanliq_smoke_test": [
+    {
+      "id": "chotqol-fire-2025",
+      "reference": "fire",
+      "europe_only": "logging",
+      "combined": "natural_degradation",
+      "dates": [
+        [
+          "2024-07-04",
+          "2024-07-24",
+          "2024-07-29",
+          "2024-08-03",
+          "2024-08-08"
+        ],
+        [
+          "2026-07-06",
+          "2026-07-09",
+          "2026-07-19",
+          "2026-07-26",
+          "2026-07-29",
+          "2026-08-13",
+          "2026-08-18",
+          "2026-08-28"
+        ]
+      ]
+    },
+    {
+      "id": "burchmulla-fire-2019",
+      "reference": "fire",
+      "europe_only": "logging",
+      "combined": "logging",
+      "dates": [
+        [
+          "2018-07-16",
+          "2018-08-13",
+          "2018-08-15",
+          "2018-08-18",
+          "2018-08-23",
+          "2018-08-25",
+          "2018-08-28",
+          "2018-08-30"
+        ],
+        [
+          "2020-07-03",
+          "2020-07-05",
+          "2020-08-04",
+          "2020-08-07",
+          "2020-08-14",
+          "2020-08-19",
+          "2020-08-22",
+          "2020-08-29"
+        ]
+      ]
+    }
+  ],
+  "bostanliq_limit": "Existing dated local references with matched seasonal features cover fire only. This check does not estimate local precision or performance for all three classes.",
+  "elapsed_seconds": 83.93,
+  "deployment": "None. Mac-only training and validation. This is an experimental seasonal model."
+}

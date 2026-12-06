@@ -1,0 +1,2497 @@
+{
+  "host": "macOS-26.5.2-arm64-arm-64bit",
+  "seconds": 5.79,
+  "countries": 19,
+  "method": "Same fixed ExtraTrees model, country holdouts, original fitted features and event weights. 50 km and event purge. Addition only changes training rows.",
+  "preprocessing": "At least two cloud-screened Sentinel-2 dates before and after the recorded interval, same tile and relative orbit. No radiometric offset applied twice.",
+  "qualification": "European holdouts compare training variants. The two Bo‘stonliq fire checks cover one reference class.",
+  "added_rows": [
+    {
+      "id": "BC-RESULTS-1767739",
+      "label": "logging",
+      "country": "Canada",
+      "continent": "North America",
+      "region": "East Kootenay and southern Canadian Rockies",
+      "event_start": "2022-06-24",
+      "event_end": "2022-07-14",
+      "source_event": "BC-RESULTS-permit-A19042-207",
+      "authority": "Government of British Columbia, RESULTS",
+      "source_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP&count=5&srsName=EPSG%3A4326&outputFormat=application%2Fjson&cql_filter=OPENING_ID+%3D+1767739+AND+VCCB_SYSID+%3D+546120",
+      "primary_methodology_url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/stewardship/forest-analysis-inventory/data-management/standards/about_consolidated_cut_blocks_2024.pdf",
+      "date_precision": "reported harvest interval",
+      "source_record": {
+        "feature_id": "WHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP.546120",
+        "VCCB_SYSID": 546120,
+        "OPENING_ID": 1767739,
+        "HARVEST_START_DATE": "2022-06-24Z",
+        "HARVEST_END_DATE": "2022-07-14Z",
+        "HARVEST_START_YEAR_CALENDAR": 2022,
+        "HARVEST_MID_YEAR_CALENDAR": 2022,
+        "HARVEST_START_YEAR_FISCAL": "2022-2023",
+        "HARVEST_MID_YEAR_FISCAL": "2022-2023",
+        "PERCENT_CLEARCUT": 100,
+        "PERCENT_PARTIAL_CUT": 0,
+        "DATA_SOURCE": "RESULTS",
+        "DATA_SOURCE_DATE": "2026-10-26Z",
+        "PUBLISHED_DATE": "2026-10-30Z",
+        "AREA_HA": 11,
+        "FEATURE_AREA_SQM": 113287.2259,
+        "FEATURE_LENGTH_M": 1642.1901,
+        "OBJECTID": 223351196,
+        "SE_ANNO_CAD_DATA": null
+      },
+      "longitude": -115.53751723742188,
+      "latitude": 49.30938173960938,
+      "treecover2000_pct": 85,
+      "first_mapped_forest_loss_year": 2022,
+      "verification": "Point inside provincial RESULTS logging boundary, with start and end dates derived from licensee forest treatment reports. Source polygon is 100% clearcut. Selected point has ≥25% Hansen Landsat tree cover in 2000 and no mapped earlier stand-replacement loss. Matching start and end dates in the provincial opening registry, which codes the polygon as a logging disturbance. Shared cutting permits are grouped as one independent event for evaluation.",
+      "corroboration_record": {
+        "feature_id": "WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW.fid-4a150bc8_1a24b5bcc1b_-32a2",
+        "OPENING_ID": 1767739,
+        "OPENING_CATEGORY_CODE": "FTML",
+        "OPENING_STATUS_CODE": "APP",
+        "REGION_CODE": "RKB",
+        "REGION_NAME": "Kootenay-Boundary Natural Resource Region",
+        "DISTRICT_CODE": "DRM",
+        "DISTRICT_NAME": "Rocky Mountain Natural Resource District",
+        "FOREST_FILE_ID": "A19042",
+        "CUTTING_PERMIT_ID": "207",
+        "DISTURBANCE_START_DATE": "2022-06-24Z",
+        "DISTURBANCE_END_DATE": "2022-07-14Z",
+        "DENUDATION_1_DISTURBANCE_CODE": "L",
+        "DENUDATION_1_SILV_SYSTEM_CODE": "CLEAR",
+        "SLOPE": 14,
+        "AVERAGE_ELEVATION": 1419,
+        "OPENING_WHO_CREATED": "BCEID\\BYUILL",
+        "OPENING_WHEN_CREATED": "2022-10-06Z",
+        "OPENING_WHO_UPDATED": "BCEID\\BYUILL",
+        "OPENING_WHEN_UPDATED": "2022-10-11Z",
+        "OBJECTID": 4630245
+      },
+      "corroboration_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_FOREST_VEGETATION.RSLT_OPENING_SVW&outputFormat=application%2Fjson&count=5&cql_filter=OPENING_ID+%3D+1767739&propertyName=OPENING_ID%2COPENING_CATEGORY_CODE%2COPENING_STATUS_CODE%2CREGION_CODE%2CREGION_NAME%2CDISTRICT_CODE%2CDISTRICT_NAME%2CFOREST_FILE_ID%2CCUTTING_PERMIT_ID%2CDISTURBANCE_START_DATE%2CDISTURBANCE_END_DATE%2CDENUDATION_1_DISTURBANCE_CODE%2CDENUDATION_1_SILV_SYSTEM_CODE%2CSLOPE%2CAVERAGE_ELEVATION%2COPENING_WHO_CREATED%2COPENING_WHEN_CREATED%2COPENING_WHO_UPDATED%2COPENING_WHEN_UPDATED%2COBJECTID",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-snpp_2022_Canada.csv",
+        "viirs-jpss1_2022_Canada.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.6706387035271688,
+        "before_ndmi": 0.21008113240117388,
+        "before_nbr": 0.45647205485144404,
+        "after_ndvi": 0.5048183839881393,
+        "after_ndmi": -0.054934823091247656,
+        "after_nbr": 0.1655502392344497,
+        "drop_ndvi": 0.16582031953902954,
+        "drop_ndmi": 0.2650159554924215,
+        "drop_nbr": 0.2909218156169944
+      },
+      "dates": [
+        [
+          "2022-06-10",
+          "2022-06-15"
+        ],
+        [
+          "2022-08-09",
+          "2022-08-14"
+        ]
+      ],
+      "scenes": {
+        "2022-06-10": {
+          "id": "S2A_11UPQ_20220610_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-06-15": {
+          "id": "S2B_11UPQ_20220615_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-08-14": {
+          "id": "S2B_11UPQ_20220814_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-08-09": {
+          "id": "S2A_11UPQ_20220809_0_L2A",
+          "collection": "sentinel-2-l2a"
+        }
+      },
+      "tile": "11UPQ",
+      "orbit": 70
+    },
+    {
+      "id": "BC-RESULTS-1767741",
+      "label": "logging",
+      "country": "Canada",
+      "continent": "North America",
+      "region": "East Kootenay and southern Canadian Rockies",
+      "event_start": "2022-07-04",
+      "event_end": "2022-07-25",
+      "source_event": "BC-RESULTS-permit-A19042-207",
+      "authority": "Government of British Columbia, RESULTS",
+      "source_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP&count=5&srsName=EPSG%3A4326&outputFormat=application%2Fjson&cql_filter=OPENING_ID+%3D+1767741+AND+VCCB_SYSID+%3D+546122",
+      "primary_methodology_url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/stewardship/forest-analysis-inventory/data-management/standards/about_consolidated_cut_blocks_2024.pdf",
+      "date_precision": "reported harvest interval",
+      "source_record": {
+        "feature_id": "WHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP.546122",
+        "VCCB_SYSID": 546122,
+        "OPENING_ID": 1767741,
+        "HARVEST_START_DATE": "2022-07-04Z",
+        "HARVEST_END_DATE": "2022-07-25Z",
+        "HARVEST_START_YEAR_CALENDAR": 2022,
+        "HARVEST_MID_YEAR_CALENDAR": 2022,
+        "HARVEST_START_YEAR_FISCAL": "2022-2023",
+        "HARVEST_MID_YEAR_FISCAL": "2022-2023",
+        "PERCENT_CLEARCUT": 100,
+        "PERCENT_PARTIAL_CUT": 0,
+        "DATA_SOURCE": "RESULTS",
+        "DATA_SOURCE_DATE": "2026-10-26Z",
+        "PUBLISHED_DATE": "2026-10-30Z",
+        "AREA_HA": 16,
+        "FEATURE_AREA_SQM": 164036.9008,
+        "FEATURE_LENGTH_M": 1920.6313,
+        "OBJECTID": 223351198,
+        "SE_ANNO_CAD_DATA": null
+      },
+      "longitude": -115.55325533003905,
+      "latitude": 49.311865463632806,
+      "treecover2000_pct": 94,
+      "first_mapped_forest_loss_year": 2022,
+      "verification": "Point inside provincial RESULTS logging boundary, with start and end dates derived from licensee forest treatment reports. Source polygon is 100% clearcut. Selected point has ≥25% Hansen Landsat tree cover in 2000 and no mapped earlier stand-replacement loss. Matching start and end dates in the provincial opening registry, which codes the polygon as a logging disturbance. Shared cutting permits are grouped as one independent event for evaluation.",
+      "corroboration_record": {
+        "feature_id": "WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW.fid-4a150bc8_1a24b5bcc1b_-32a1",
+        "OPENING_ID": 1767741,
+        "OPENING_CATEGORY_CODE": "FTML",
+        "OPENING_STATUS_CODE": "APP",
+        "REGION_CODE": "RKB",
+        "REGION_NAME": "Kootenay-Boundary Natural Resource Region",
+        "DISTRICT_CODE": "DRM",
+        "DISTRICT_NAME": "Rocky Mountain Natural Resource District",
+        "FOREST_FILE_ID": "A19042",
+        "CUTTING_PERMIT_ID": "207",
+        "DISTURBANCE_START_DATE": "2022-07-04Z",
+        "DISTURBANCE_END_DATE": "2022-07-25Z",
+        "DENUDATION_1_DISTURBANCE_CODE": "L",
+        "DENUDATION_1_SILV_SYSTEM_CODE": "CCRES",
+        "SLOPE": 35.6,
+        "AVERAGE_ELEVATION": 1495.6,
+        "OPENING_WHO_CREATED": "BCEID\\BYUILL",
+        "OPENING_WHEN_CREATED": "2022-10-06Z",
+        "OPENING_WHO_UPDATED": "BCEID\\BYUILL",
+        "OPENING_WHEN_UPDATED": "2022-10-11Z",
+        "OBJECTID": 4630247
+      },
+      "corroboration_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_FOREST_VEGETATION.RSLT_OPENING_SVW&outputFormat=application%2Fjson&count=5&cql_filter=OPENING_ID+%3D+1767741&propertyName=OPENING_ID%2COPENING_CATEGORY_CODE%2COPENING_STATUS_CODE%2CREGION_CODE%2CREGION_NAME%2CDISTRICT_CODE%2CDISTRICT_NAME%2CFOREST_FILE_ID%2CCUTTING_PERMIT_ID%2CDISTURBANCE_START_DATE%2CDISTURBANCE_END_DATE%2CDENUDATION_1_DISTURBANCE_CODE%2CDENUDATION_1_SILV_SYSTEM_CODE%2CSLOPE%2CAVERAGE_ELEVATION%2COPENING_WHO_CREATED%2COPENING_WHEN_CREATED%2COPENING_WHO_UPDATED%2COPENING_WHEN_UPDATED%2COBJECTID",
+      "firms_available": true,
+      "firms_match": {
+        "distance_m": 194.17584194424987,
+        "date": "2022-08-04",
+        "source": "viirs-jpss1_2022_Canada.csv"
+      },
+      "files": [
+        "viirs-snpp_2022_Canada.csv",
+        "viirs-jpss1_2022_Canada.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.7634042553191488,
+        "before_ndmi": 0.2761239991788133,
+        "before_nbr": 0.5378525482434438,
+        "after_ndvi": 0.1543707377557346,
+        "after_ndmi": -0.41648386085866507,
+        "after_nbr": -0.46324589218795037,
+        "drop_ndvi": 0.6090335175634142,
+        "drop_ndmi": 0.6926078600374783,
+        "drop_nbr": 1.001098440431394
+      },
+      "dates": [
+        [
+          "2022-06-23",
+          "2022-06-28"
+        ],
+        [
+          "2022-08-07",
+          "2022-09-06"
+        ]
+      ],
+      "scenes": {
+        "2022-06-23": {
+          "id": "S2A_11UPQ_20220623_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-06-28": {
+          "id": "S2B_11UPQ_20220628_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-09-06": {
+          "id": "S2B_11UPQ_20220906_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-08-07": {
+          "id": "S2B_11UPQ_20220807_0_L2A",
+          "collection": "sentinel-2-l2a"
+        }
+      },
+      "tile": "11UPQ",
+      "orbit": 113
+    },
+    {
+      "id": "BC-RESULTS-1780387",
+      "label": "logging",
+      "country": "Canada",
+      "continent": "North America",
+      "region": "East Kootenay and southern Canadian Rockies",
+      "event_start": "2023-07-11",
+      "event_end": "2023-07-24",
+      "source_event": "BC-RESULTS-permit-A19042-215",
+      "authority": "Government of British Columbia, RESULTS",
+      "source_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP&count=5&srsName=EPSG%3A4326&outputFormat=application%2Fjson&cql_filter=OPENING_ID+%3D+1780387+AND+VCCB_SYSID+%3D+566569",
+      "primary_methodology_url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/stewardship/forest-analysis-inventory/data-management/standards/about_consolidated_cut_blocks_2024.pdf",
+      "date_precision": "reported harvest interval",
+      "source_record": {
+        "feature_id": "WHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP.566569",
+        "VCCB_SYSID": 566569,
+        "OPENING_ID": 1780387,
+        "HARVEST_START_DATE": "2023-07-11Z",
+        "HARVEST_END_DATE": "2023-07-24Z",
+        "HARVEST_START_YEAR_CALENDAR": 2023,
+        "HARVEST_MID_YEAR_CALENDAR": 2023,
+        "HARVEST_START_YEAR_FISCAL": "2023-2024",
+        "HARVEST_MID_YEAR_FISCAL": "2023-2024",
+        "PERCENT_CLEARCUT": 100,
+        "PERCENT_PARTIAL_CUT": 0,
+        "DATA_SOURCE": "RESULTS",
+        "DATA_SOURCE_DATE": "2026-10-26Z",
+        "PUBLISHED_DATE": "2026-10-30Z",
+        "AREA_HA": 21,
+        "FEATURE_AREA_SQM": 208473.5055,
+        "FEATURE_LENGTH_M": 2559.1791,
+        "OBJECTID": 223371645,
+        "SE_ANNO_CAD_DATA": null
+      },
+      "longitude": -115.58860188375,
+      "latitude": 49.43542166625001,
+      "treecover2000_pct": 95,
+      "first_mapped_forest_loss_year": 2023,
+      "verification": "Point inside provincial RESULTS logging boundary, with start and end dates derived from licensee forest treatment reports. Source polygon is 100% clearcut. Selected point has ≥25% Hansen Landsat tree cover in 2000 and no mapped earlier stand-replacement loss. Matching start and end dates in the provincial opening registry, which codes the polygon as a logging disturbance. Shared cutting permits are grouped as one independent event for evaluation.",
+      "corroboration_record": {
+        "feature_id": "WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW.fid-4a150bc8_1a24b5bcc1b_-329e",
+        "OPENING_ID": 1780387,
+        "OPENING_CATEGORY_CODE": "FTML",
+        "OPENING_STATUS_CODE": "APP",
+        "REGION_CODE": "RKB",
+        "REGION_NAME": "Kootenay-Boundary Natural Resource Region",
+        "DISTRICT_CODE": "DRM",
+        "DISTRICT_NAME": "Rocky Mountain Natural Resource District",
+        "FOREST_FILE_ID": "A19042",
+        "CUTTING_PERMIT_ID": "215",
+        "DISTURBANCE_START_DATE": "2023-07-11Z",
+        "DISTURBANCE_END_DATE": "2023-07-24Z",
+        "DENUDATION_1_DISTURBANCE_CODE": "L",
+        "DENUDATION_1_SILV_SYSTEM_CODE": "CLEAR",
+        "SLOPE": 19.6,
+        "AVERAGE_ELEVATION": 1235.2,
+        "OPENING_WHO_CREATED": "BCEID\\BYUILL",
+        "OPENING_WHEN_CREATED": "2023-10-23Z",
+        "OPENING_WHO_UPDATED": "BCEID\\BYUILL",
+        "OPENING_WHEN_UPDATED": "2023-10-23Z",
+        "OBJECTID": 4636851
+      },
+      "corroboration_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_FOREST_VEGETATION.RSLT_OPENING_SVW&outputFormat=application%2Fjson&count=5&cql_filter=OPENING_ID+%3D+1780387&propertyName=OPENING_ID%2COPENING_CATEGORY_CODE%2COPENING_STATUS_CODE%2CREGION_CODE%2CREGION_NAME%2CDISTRICT_CODE%2CDISTRICT_NAME%2CFOREST_FILE_ID%2CCUTTING_PERMIT_ID%2CDISTURBANCE_START_DATE%2CDISTURBANCE_END_DATE%2CDENUDATION_1_DISTURBANCE_CODE%2CDENUDATION_1_SILV_SYSTEM_CODE%2CSLOPE%2CAVERAGE_ELEVATION%2COPENING_WHO_CREATED%2COPENING_WHEN_CREATED%2COPENING_WHO_UPDATED%2COPENING_WHEN_UPDATED%2COBJECTID",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-jpss1_2023_Canada.csv",
+        "viirs-snpp_2023_Canada.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.1582293959403277,
+        "before_ndmi": 0.020249892287807023,
+        "before_nbr": 0.15105116052983347,
+        "after_ndvi": 0.3019211324570273,
+        "after_ndmi": -0.04593953764078249,
+        "after_nbr": 0.12848378615249786,
+        "drop_ndvi": -0.1436917365166996,
+        "drop_ndmi": 0.06618942992858952,
+        "drop_nbr": 0.02256737437733561
+      },
+      "dates": [
+        [
+          "2023-07-03",
+          "2023-07-08"
+        ],
+        [
+          "2023-08-02",
+          "2023-08-27"
+        ]
+      ],
+      "scenes": {
+        "2023-07-08": {
+          "id": "S2A_T11UPQ_20230708T185910_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-07-03": {
+          "id": "S2B_T11UPQ_20230703T185649_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-08-02": {
+          "id": "S2B_T11UPQ_20230802T185529_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-08-27": {
+          "id": "S2A_T11UPQ_20230827T185813_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "11UPQ",
+      "orbit": 113
+    },
+    {
+      "id": "BC-RESULTS-1780389",
+      "label": "logging",
+      "country": "Canada",
+      "continent": "North America",
+      "region": "East Kootenay and southern Canadian Rockies",
+      "event_start": "2023-06-27",
+      "event_end": "2023-07-06",
+      "source_event": "BC-RESULTS-permit-A19042-215",
+      "authority": "Government of British Columbia, RESULTS",
+      "source_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP&count=5&srsName=EPSG%3A4326&outputFormat=application%2Fjson&cql_filter=OPENING_ID+%3D+1780389+AND+VCCB_SYSID+%3D+566571",
+      "primary_methodology_url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/stewardship/forest-analysis-inventory/data-management/standards/about_consolidated_cut_blocks_2024.pdf",
+      "date_precision": "reported harvest interval",
+      "source_record": {
+        "feature_id": "WHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP.566571",
+        "VCCB_SYSID": 566571,
+        "OPENING_ID": 1780389,
+        "HARVEST_START_DATE": "2023-06-27Z",
+        "HARVEST_END_DATE": "2023-07-06Z",
+        "HARVEST_START_YEAR_CALENDAR": 2023,
+        "HARVEST_MID_YEAR_CALENDAR": 2023,
+        "HARVEST_START_YEAR_FISCAL": "2023-2024",
+        "HARVEST_MID_YEAR_FISCAL": "2023-2024",
+        "PERCENT_CLEARCUT": 100,
+        "PERCENT_PARTIAL_CUT": 0,
+        "DATA_SOURCE": "RESULTS",
+        "DATA_SOURCE_DATE": "2026-10-26Z",
+        "PUBLISHED_DATE": "2026-10-30Z",
+        "AREA_HA": 10,
+        "FEATURE_AREA_SQM": 102349.1019,
+        "FEATURE_LENGTH_M": 1431.0031,
+        "OBJECTID": 223371647,
+        "SE_ANNO_CAD_DATA": null
+      },
+      "longitude": -115.61866229898435,
+      "latitude": 49.410446110859375,
+      "treecover2000_pct": 89,
+      "first_mapped_forest_loss_year": 2023,
+      "verification": "Point inside provincial RESULTS logging boundary, with start and end dates derived from licensee forest treatment reports. Source polygon is 100% clearcut. Selected point has ≥25% Hansen Landsat tree cover in 2000 and no mapped earlier stand-replacement loss. Matching start and end dates in the provincial opening registry, which codes the polygon as a logging disturbance. Shared cutting permits are grouped as one independent event for evaluation.",
+      "corroboration_record": {
+        "feature_id": "WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW.fid-4a150bc8_1a24b5bcc1b_-329d",
+        "OPENING_ID": 1780389,
+        "OPENING_CATEGORY_CODE": "FTML",
+        "OPENING_STATUS_CODE": "APP",
+        "REGION_CODE": "RKB",
+        "REGION_NAME": "Kootenay-Boundary Natural Resource Region",
+        "DISTRICT_CODE": "DRM",
+        "DISTRICT_NAME": "Rocky Mountain Natural Resource District",
+        "FOREST_FILE_ID": "A19042",
+        "CUTTING_PERMIT_ID": "215",
+        "DISTURBANCE_START_DATE": "2023-06-27Z",
+        "DISTURBANCE_END_DATE": "2023-07-06Z",
+        "DENUDATION_1_DISTURBANCE_CODE": "L",
+        "DENUDATION_1_SILV_SYSTEM_CODE": "CLEAR",
+        "SLOPE": 21.9,
+        "AVERAGE_ELEVATION": 1339.2,
+        "OPENING_WHO_CREATED": "BCEID\\BYUILL",
+        "OPENING_WHEN_CREATED": "2023-10-23Z",
+        "OPENING_WHO_UPDATED": "BCEID\\BYUILL",
+        "OPENING_WHEN_UPDATED": "2023-10-23Z",
+        "OBJECTID": 4636853
+      },
+      "corroboration_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_FOREST_VEGETATION.RSLT_OPENING_SVW&outputFormat=application%2Fjson&count=5&cql_filter=OPENING_ID+%3D+1780389&propertyName=OPENING_ID%2COPENING_CATEGORY_CODE%2COPENING_STATUS_CODE%2CREGION_CODE%2CREGION_NAME%2CDISTRICT_CODE%2CDISTRICT_NAME%2CFOREST_FILE_ID%2CCUTTING_PERMIT_ID%2CDISTURBANCE_START_DATE%2CDISTURBANCE_END_DATE%2CDENUDATION_1_DISTURBANCE_CODE%2CDENUDATION_1_SILV_SYSTEM_CODE%2CSLOPE%2CAVERAGE_ELEVATION%2COPENING_WHO_CREATED%2COPENING_WHEN_CREATED%2COPENING_WHO_UPDATED%2COPENING_WHEN_UPDATED%2COBJECTID",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-jpss1_2023_Canada.csv",
+        "viirs-snpp_2023_Canada.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.64149855907781,
+        "before_ndmi": 0.06706631697264892,
+        "before_nbr": 0.32897806812879143,
+        "after_ndvi": 0.28458737864077677,
+        "after_ndmi": -0.2082281439925198,
+        "after_nbr": -0.025770823745973278,
+        "drop_ndvi": 0.3569111804370332,
+        "drop_ndmi": 0.27529446096516874,
+        "drop_nbr": 0.3547488918747647
+      },
+      "dates": [
+        [
+          "2023-05-14",
+          "2023-06-08",
+          "2023-06-23"
+        ],
+        [
+          "2023-07-23",
+          "2023-08-02"
+        ]
+      ],
+      "scenes": {
+        "2023-05-14": {
+          "id": "S2B_T11UPQ_20230514T185609_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-06-23": {
+          "id": "S2B_T11UPQ_20230623T184921_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-06-08": {
+          "id": "S2A_T11UPQ_20230608T185626_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-08-02": {
+          "id": "S2B_T11UPQ_20230802T185529_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-07-23": {
+          "id": "S2B_T11UPQ_20230723T185535_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "11UPQ",
+      "orbit": 113
+    },
+    {
+      "id": "BC-RESULTS-1780390",
+      "label": "logging",
+      "country": "Canada",
+      "continent": "North America",
+      "region": "East Kootenay and southern Canadian Rockies",
+      "event_start": "2023-06-06",
+      "event_end": "2023-06-23",
+      "source_event": "BC-RESULTS-permit-A19042-215",
+      "authority": "Government of British Columbia, RESULTS",
+      "source_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP&count=5&srsName=EPSG%3A4326&outputFormat=application%2Fjson&cql_filter=OPENING_ID+%3D+1780390+AND+VCCB_SYSID+%3D+566572",
+      "primary_methodology_url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/stewardship/forest-analysis-inventory/data-management/standards/about_consolidated_cut_blocks_2024.pdf",
+      "date_precision": "reported harvest interval",
+      "source_record": {
+        "feature_id": "WHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP.566572",
+        "VCCB_SYSID": 566572,
+        "OPENING_ID": 1780390,
+        "HARVEST_START_DATE": "2023-06-06Z",
+        "HARVEST_END_DATE": "2023-06-23Z",
+        "HARVEST_START_YEAR_CALENDAR": 2023,
+        "HARVEST_MID_YEAR_CALENDAR": 2023,
+        "HARVEST_START_YEAR_FISCAL": "2023-2024",
+        "HARVEST_MID_YEAR_FISCAL": "2023-2024",
+        "PERCENT_CLEARCUT": 100,
+        "PERCENT_PARTIAL_CUT": 0,
+        "DATA_SOURCE": "RESULTS",
+        "DATA_SOURCE_DATE": "2026-10-26Z",
+        "PUBLISHED_DATE": "2026-10-30Z",
+        "AREA_HA": 23,
+        "FEATURE_AREA_SQM": 226450.7894,
+        "FEATURE_LENGTH_M": 2712.1092,
+        "OBJECTID": 223371648,
+        "SE_ANNO_CAD_DATA": null
+      },
+      "longitude": -115.61236307500002,
+      "latitude": 49.430962085000004,
+      "treecover2000_pct": 90,
+      "first_mapped_forest_loss_year": 2023,
+      "verification": "Point inside provincial RESULTS logging boundary, with start and end dates derived from licensee forest treatment reports. Source polygon is 100% clearcut. Selected point has ≥25% Hansen Landsat tree cover in 2000 and no mapped earlier stand-replacement loss. Matching start and end dates in the provincial opening registry, which codes the polygon as a logging disturbance. Shared cutting permits are grouped as one independent event for evaluation.",
+      "corroboration_record": {
+        "feature_id": "WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW.fid-4a150bc8_1a24b5bcc1b_-329c",
+        "OPENING_ID": 1780390,
+        "OPENING_CATEGORY_CODE": "FTML",
+        "OPENING_STATUS_CODE": "APP",
+        "REGION_CODE": "RKB",
+        "REGION_NAME": "Kootenay-Boundary Natural Resource Region",
+        "DISTRICT_CODE": "DRM",
+        "DISTRICT_NAME": "Rocky Mountain Natural Resource District",
+        "FOREST_FILE_ID": "A19042",
+        "CUTTING_PERMIT_ID": "215",
+        "DISTURBANCE_START_DATE": "2023-06-06Z",
+        "DISTURBANCE_END_DATE": "2023-06-23Z",
+        "DENUDATION_1_DISTURBANCE_CODE": "L",
+        "DENUDATION_1_SILV_SYSTEM_CODE": "CLEAR",
+        "SLOPE": 22.7,
+        "AVERAGE_ELEVATION": 1468.6,
+        "OPENING_WHO_CREATED": "BCEID\\BYUILL",
+        "OPENING_WHEN_CREATED": "2023-10-23Z",
+        "OPENING_WHO_UPDATED": "BCEID\\BYUILL",
+        "OPENING_WHEN_UPDATED": "2023-10-23Z",
+        "OBJECTID": 4636854
+      },
+      "corroboration_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_FOREST_VEGETATION.RSLT_OPENING_SVW&outputFormat=application%2Fjson&count=5&cql_filter=OPENING_ID+%3D+1780390&propertyName=OPENING_ID%2COPENING_CATEGORY_CODE%2COPENING_STATUS_CODE%2CREGION_CODE%2CREGION_NAME%2CDISTRICT_CODE%2CDISTRICT_NAME%2CFOREST_FILE_ID%2CCUTTING_PERMIT_ID%2CDISTURBANCE_START_DATE%2CDISTURBANCE_END_DATE%2CDENUDATION_1_DISTURBANCE_CODE%2CDENUDATION_1_SILV_SYSTEM_CODE%2CSLOPE%2CAVERAGE_ELEVATION%2COPENING_WHO_CREATED%2COPENING_WHEN_CREATED%2COPENING_WHO_UPDATED%2COPENING_WHEN_UPDATED%2COBJECTID",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-jpss1_2023_Canada.csv",
+        "viirs-snpp_2023_Canada.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.6772521062864549,
+        "before_ndmi": 0.08329845123482628,
+        "before_nbr": 0.30050251256281413,
+        "after_ndvi": 0.24202334630350192,
+        "after_ndmi": -0.105130361648444,
+        "after_nbr": 0.0803249097472924,
+        "drop_ndvi": 0.435228759982953,
+        "drop_ndmi": 0.1884288128832703,
+        "drop_nbr": 0.22017760281552173
+      },
+      "dates": [
+        [
+          "2023-04-29",
+          "2023-05-04",
+          "2023-05-14"
+        ],
+        [
+          "2023-07-23",
+          "2023-08-02"
+        ]
+      ],
+      "scenes": {
+        "2023-05-14": {
+          "id": "S2B_T11UPQ_20230514T185609_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-05-04": {
+          "id": "S2B_T11UPQ_20230504T185723_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-04-29": {
+          "id": "S2A_T11UPQ_20230429T185235_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-08-02": {
+          "id": "S2B_T11UPQ_20230802T185529_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-07-23": {
+          "id": "S2B_T11UPQ_20230723T185535_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "11UPQ",
+      "orbit": 113
+    },
+    {
+      "id": "BC-RESULTS-1780406",
+      "label": "logging",
+      "country": "Canada",
+      "continent": "North America",
+      "region": "East Kootenay and southern Canadian Rockies",
+      "event_start": "2023-06-27",
+      "event_end": "2023-07-03",
+      "source_event": "BC-RESULTS-permit-A19042-905",
+      "authority": "Government of British Columbia, RESULTS",
+      "source_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP&count=5&srsName=EPSG%3A4326&outputFormat=application%2Fjson&cql_filter=OPENING_ID+%3D+1780406+AND+VCCB_SYSID+%3D+566619",
+      "primary_methodology_url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/stewardship/forest-analysis-inventory/data-management/standards/about_consolidated_cut_blocks_2024.pdf",
+      "date_precision": "reported harvest interval",
+      "source_record": {
+        "feature_id": "WHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP.566619",
+        "VCCB_SYSID": 566619,
+        "OPENING_ID": 1780406,
+        "HARVEST_START_DATE": "2023-06-27Z",
+        "HARVEST_END_DATE": "2023-07-03Z",
+        "HARVEST_START_YEAR_CALENDAR": 2023,
+        "HARVEST_MID_YEAR_CALENDAR": 2023,
+        "HARVEST_START_YEAR_FISCAL": "2023-2024",
+        "HARVEST_MID_YEAR_FISCAL": "2023-2024",
+        "PERCENT_CLEARCUT": 100,
+        "PERCENT_PARTIAL_CUT": 0,
+        "DATA_SOURCE": "RESULTS",
+        "DATA_SOURCE_DATE": "2026-10-26Z",
+        "PUBLISHED_DATE": "2026-10-30Z",
+        "AREA_HA": 11,
+        "FEATURE_AREA_SQM": 105574.6044,
+        "FEATURE_LENGTH_M": 2111.4477,
+        "OBJECTID": 223371695,
+        "SE_ANNO_CAD_DATA": null
+      },
+      "longitude": -115.6119545663867,
+      "latitude": 49.4218450406836,
+      "treecover2000_pct": 93,
+      "first_mapped_forest_loss_year": 2023,
+      "verification": "Point inside provincial RESULTS logging boundary, with start and end dates derived from licensee forest treatment reports. Source polygon is 100% clearcut. Selected point has ≥25% Hansen Landsat tree cover in 2000 and no mapped earlier stand-replacement loss. Matching start and end dates in the provincial opening registry, which codes the polygon as a logging disturbance. Shared cutting permits are grouped as one independent event for evaluation.",
+      "corroboration_record": {
+        "feature_id": "WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW.fid-4a150bc8_1a24b5bcc1b_-329b",
+        "OPENING_ID": 1780406,
+        "OPENING_CATEGORY_CODE": "FTML",
+        "OPENING_STATUS_CODE": "APP",
+        "REGION_CODE": "RKB",
+        "REGION_NAME": "Kootenay-Boundary Natural Resource Region",
+        "DISTRICT_CODE": "DRM",
+        "DISTRICT_NAME": "Rocky Mountain Natural Resource District",
+        "FOREST_FILE_ID": "A19042",
+        "CUTTING_PERMIT_ID": "905",
+        "DISTURBANCE_START_DATE": "2023-06-27Z",
+        "DISTURBANCE_END_DATE": "2023-07-03Z",
+        "DENUDATION_1_DISTURBANCE_CODE": "L",
+        "DENUDATION_1_SILV_SYSTEM_CODE": "CLEAR",
+        "SLOPE": 5.1,
+        "AVERAGE_ELEVATION": 1333.2,
+        "OPENING_WHO_CREATED": "BCEID\\BYUILL",
+        "OPENING_WHEN_CREATED": "2023-10-24Z",
+        "OPENING_WHO_UPDATED": "BCEID\\BYUILL",
+        "OPENING_WHEN_UPDATED": "2023-10-24Z",
+        "OBJECTID": 4639274
+      },
+      "corroboration_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_FOREST_VEGETATION.RSLT_OPENING_SVW&outputFormat=application%2Fjson&count=5&cql_filter=OPENING_ID+%3D+1780406&propertyName=OPENING_ID%2COPENING_CATEGORY_CODE%2COPENING_STATUS_CODE%2CREGION_CODE%2CREGION_NAME%2CDISTRICT_CODE%2CDISTRICT_NAME%2CFOREST_FILE_ID%2CCUTTING_PERMIT_ID%2CDISTURBANCE_START_DATE%2CDISTURBANCE_END_DATE%2CDENUDATION_1_DISTURBANCE_CODE%2CDENUDATION_1_SILV_SYSTEM_CODE%2CSLOPE%2CAVERAGE_ELEVATION%2COPENING_WHO_CREATED%2COPENING_WHEN_CREATED%2COPENING_WHO_UPDATED%2COPENING_WHEN_UPDATED%2COBJECTID",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-jpss1_2023_Canada.csv",
+        "viirs-snpp_2023_Canada.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.6824445775913721,
+        "before_ndmi": 0.07668711656441712,
+        "before_nbr": 0.33396674584323044,
+        "after_ndvi": 0.27538829151732375,
+        "after_ndmi": -0.15654320987654324,
+        "after_nbr": 0.04978488014751073,
+        "drop_ndvi": 0.40705628607404837,
+        "drop_ndmi": 0.23323032644096037,
+        "drop_nbr": 0.2841818656957197
+      },
+      "dates": [
+        [
+          "2023-05-14",
+          "2023-06-08",
+          "2023-06-23"
+        ],
+        [
+          "2023-07-23",
+          "2023-08-02"
+        ]
+      ],
+      "scenes": {
+        "2023-05-14": {
+          "id": "S2B_T11UPQ_20230514T185609_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-06-23": {
+          "id": "S2B_T11UPQ_20230623T184921_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-06-08": {
+          "id": "S2A_T11UPQ_20230608T185626_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-08-02": {
+          "id": "S2B_T11UPQ_20230802T185529_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-07-23": {
+          "id": "S2B_T11UPQ_20230723T185535_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "11UPQ",
+      "orbit": 113
+    },
+    {
+      "id": "BC-RESULTS-1792319",
+      "label": "logging",
+      "country": "Canada",
+      "continent": "North America",
+      "region": "East Kootenay and southern Canadian Rockies",
+      "event_start": "2024-08-16",
+      "event_end": "2024-09-06",
+      "source_event": "BC-RESULTS-permit-A19042-213",
+      "authority": "Government of British Columbia, RESULTS",
+      "source_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP&count=5&srsName=EPSG%3A4326&outputFormat=application%2Fjson&cql_filter=OPENING_ID+%3D+1792319+AND+VCCB_SYSID+%3D+578221",
+      "primary_methodology_url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/stewardship/forest-analysis-inventory/data-management/standards/about_consolidated_cut_blocks_2024.pdf",
+      "date_precision": "reported harvest interval",
+      "source_record": {
+        "feature_id": "WHSE_FOREST_VEGETATION.VEG_CONSOLIDATED_CUT_BLOCKS_SP.578221",
+        "VCCB_SYSID": 578221,
+        "OPENING_ID": 1792319,
+        "HARVEST_START_DATE": "2024-08-16Z",
+        "HARVEST_END_DATE": "2024-09-06Z",
+        "HARVEST_START_YEAR_CALENDAR": 2024,
+        "HARVEST_MID_YEAR_CALENDAR": 2024,
+        "HARVEST_START_YEAR_FISCAL": "2024-2025",
+        "HARVEST_MID_YEAR_FISCAL": "2024-2025",
+        "PERCENT_CLEARCUT": 100,
+        "PERCENT_PARTIAL_CUT": 0,
+        "DATA_SOURCE": "RESULTS",
+        "DATA_SOURCE_DATE": "2026-10-26Z",
+        "PUBLISHED_DATE": "2026-10-30Z",
+        "AREA_HA": 8,
+        "FEATURE_AREA_SQM": 78185.5626,
+        "FEATURE_LENGTH_M": 1174.99,
+        "OBJECTID": 223383297,
+        "SE_ANNO_CAD_DATA": null
+      },
+      "longitude": -115.36249065492188,
+      "latitude": 49.66253861695313,
+      "treecover2000_pct": 98,
+      "first_mapped_forest_loss_year": null,
+      "verification": "Point inside provincial RESULTS logging boundary, with start and end dates derived from licensee forest treatment reports. Source polygon is 100% clearcut. Selected point has ≥25% Hansen Landsat tree cover in 2000 and no mapped earlier stand-replacement loss. Matching start and end dates in the provincial opening registry, which codes the polygon as a logging disturbance. Shared cutting permits are grouped as one independent event for evaluation.",
+      "corroboration_record": {
+        "feature_id": "WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW.fid-4a150bc8_1a24b5bcc1b_-3297",
+        "OPENING_ID": 1792319,
+        "OPENING_CATEGORY_CODE": "FTML",
+        "OPENING_STATUS_CODE": "APP",
+        "REGION_CODE": "RKB",
+        "REGION_NAME": "Kootenay-Boundary Natural Resource Region",
+        "DISTRICT_CODE": "DRM",
+        "DISTRICT_NAME": "Rocky Mountain Natural Resource District",
+        "FOREST_FILE_ID": "A19042",
+        "CUTTING_PERMIT_ID": "213",
+        "DISTURBANCE_START_DATE": "2024-08-16Z",
+        "DISTURBANCE_END_DATE": "2024-09-06Z",
+        "DENUDATION_1_DISTURBANCE_CODE": "L",
+        "DENUDATION_1_SILV_SYSTEM_CODE": "CCRES",
+        "SLOPE": 21.6,
+        "AVERAGE_ELEVATION": 1305.3,
+        "OPENING_WHO_CREATED": "BCEID\\BYUILL",
+        "OPENING_WHEN_CREATED": "2024-11-27Z",
+        "OPENING_WHO_UPDATED": "BCEID\\BYUILL",
+        "OPENING_WHEN_UPDATED": "2024-11-27Z",
+        "OBJECTID": 4646555
+      },
+      "corroboration_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_FOREST_VEGETATION.RSLT_OPENING_SVW&outputFormat=application%2Fjson&count=5&cql_filter=OPENING_ID+%3D+1792319&propertyName=OPENING_ID%2COPENING_CATEGORY_CODE%2COPENING_STATUS_CODE%2CREGION_CODE%2CREGION_NAME%2CDISTRICT_CODE%2CDISTRICT_NAME%2CFOREST_FILE_ID%2CCUTTING_PERMIT_ID%2CDISTURBANCE_START_DATE%2CDISTURBANCE_END_DATE%2CDENUDATION_1_DISTURBANCE_CODE%2CDENUDATION_1_SILV_SYSTEM_CODE%2CSLOPE%2CAVERAGE_ELEVATION%2COPENING_WHO_CREATED%2COPENING_WHEN_CREATED%2COPENING_WHO_UPDATED%2COPENING_WHEN_UPDATED%2COBJECTID",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-jpss1_2024_Canada.csv",
+        "viirs-snpp_2024_Canada.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.7668067226890757,
+        "before_ndmi": 0.27617602427921084,
+        "before_nbr": 0.5318761384335154,
+        "after_ndvi": 0.39691347320964115,
+        "after_ndmi": -0.16500829187396351,
+        "after_nbr": 0.055970638353650556,
+        "drop_ndvi": 0.3698932494794345,
+        "drop_ndmi": 0.4411843161531743,
+        "drop_nbr": 0.4759055000798649
+      },
+      "dates": [
+        [
+          "2024-07-19",
+          "2024-07-24",
+          "2024-08-13"
+        ],
+        [
+          "2024-09-07",
+          "2024-10-07"
+        ]
+      ],
+      "scenes": {
+        "2024-07-24": {
+          "id": "S2B_T11UPR_20240724T184156_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-07-19": {
+          "id": "S2A_T11UPR_20240719T184230_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-08-13": {
+          "id": "S2B_T11UPR_20240813T183951_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-09-07": {
+          "id": "S2A_T11UPR_20240907T184859_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-10-07": {
+          "id": "S2A_T11UPR_20241007T184428_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "11UPR",
+      "orbit": 70
+    },
+    {
+      "id": "BRA-SPPG-1-component-2",
+      "label": "natural_degradation",
+      "source_event": "BRA-RS-APR-MAY-2024-RAIN",
+      "authority": "Rio Grande do Sul SPPG / SEMA",
+      "source_url": "https://hsig.sema.rs.gov.br/arcgis/rest/services/1_RSAGUAS/Mapa_basico_SIGRSAGUA/MapServer/16",
+      "verification": "State rain-induced landslide inventory. Mapped polygons validated against terrain/hydrology and some field checks.",
+      "country": "Brazil",
+      "region": "Rio Grande do Sul",
+      "longitude": -52.239752677734366,
+      "latitude": -29.027629294921876,
+      "event_start": "2024-04-27",
+      "event_end": "2024-05-26",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-jpss1_2024_Brazil.csv",
+        "viirs-snpp_2024_Brazil.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.9116293341515804,
+        "before_ndmi": 0.3647316538882803,
+        "before_nbr": 0.6833288300459336,
+        "after_ndvi": 0.8672449556854611,
+        "after_ndmi": 0.2940407736539467,
+        "after_nbr": 0.5909383033419022,
+        "drop_ndvi": 0.04438437846611931,
+        "drop_ndmi": 0.07069088023433362,
+        "drop_nbr": 0.09239052670403136
+      },
+      "dates": [
+        [
+          "2024-03-27",
+          "2024-04-06",
+          "2024-04-21"
+        ],
+        [
+          "2024-06-05",
+          "2024-06-30"
+        ]
+      ],
+      "scenes": {
+        "2024-04-21": {
+          "id": "S2A_T22JCN_20240421T133148_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-04-06": {
+          "id": "S2B_T22JCN_20240406T133143_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-03-27": {
+          "id": "S2B_T22JCN_20240327T133952_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-06-30": {
+          "id": "S2A_T22JCN_20240630T133441_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-06-05": {
+          "id": "S2B_T22JCN_20240605T133147_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "22JCN",
+      "orbit": 81
+    },
+    {
+      "id": "BRA-SPPG-1-component-3",
+      "label": "natural_degradation",
+      "source_event": "BRA-RS-APR-MAY-2024-RAIN",
+      "authority": "Rio Grande do Sul SPPG / SEMA",
+      "source_url": "https://hsig.sema.rs.gov.br/arcgis/rest/services/1_RSAGUAS/Mapa_basico_SIGRSAGUA/MapServer/16",
+      "verification": "State rain-induced landslide inventory. Mapped polygons validated against terrain/hydrology and some field checks.",
+      "country": "Brazil",
+      "region": "Rio Grande do Sul",
+      "longitude": -51.52803058691406,
+      "latitude": -29.038319079101562,
+      "event_start": "2024-04-27",
+      "event_end": "2024-05-26",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-jpss1_2024_Brazil.csv",
+        "viirs-snpp_2024_Brazil.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.9009661835748793,
+        "before_ndmi": 0.36277056277056274,
+        "before_nbr": 0.6664902064584436,
+        "after_ndvi": 0.548206053317298,
+        "after_ndmi": 0.17243472981177896,
+        "after_nbr": 0.4245665805975654,
+        "drop_ndvi": 0.35276013025758135,
+        "drop_ndmi": 0.19033583295878378,
+        "drop_nbr": 0.24192362586087818
+      },
+      "dates": [
+        [
+          "2024-03-27",
+          "2024-04-06",
+          "2024-04-21"
+        ],
+        [
+          "2024-05-31",
+          "2024-06-30"
+        ]
+      ],
+      "scenes": {
+        "2024-04-21": {
+          "id": "S2A_T22JDN_20240421T133148_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-03-27": {
+          "id": "S2B_T22JDN_20240327T133952_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-04-06": {
+          "id": "S2B_T22JDN_20240406T133143_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-06-30": {
+          "id": "S2A_T22JDN_20240630T133441_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-05-31": {
+          "id": "S2A_T22JDN_20240531T134006_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "22JDN",
+      "orbit": 81
+    },
+    {
+      "id": "BRA-SPPG-1-component-5",
+      "label": "natural_degradation",
+      "source_event": "BRA-RS-APR-MAY-2024-RAIN",
+      "authority": "Rio Grande do Sul SPPG / SEMA",
+      "source_url": "https://hsig.sema.rs.gov.br/arcgis/rest/services/1_RSAGUAS/Mapa_basico_SIGRSAGUA/MapServer/16",
+      "verification": "State rain-induced landslide inventory. Mapped polygons validated against terrain/hydrology and some field checks.",
+      "country": "Brazil",
+      "region": "Rio Grande do Sul",
+      "longitude": -53.53142154101563,
+      "latitude": -29.61306993554688,
+      "event_start": "2024-04-27",
+      "event_end": "2024-05-26",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-jpss1_2024_Brazil.csv",
+        "viirs-snpp_2024_Brazil.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.8994734322642411,
+        "before_ndmi": 0.3749133749133749,
+        "before_nbr": 0.6735554618304512,
+        "after_ndvi": 0.7340553549939831,
+        "after_ndmi": 0.307177684544733,
+        "after_nbr": 0.5523835173713978,
+        "drop_ndvi": 0.16541807727025803,
+        "drop_ndmi": 0.06773569036864191,
+        "drop_nbr": 0.12117194445905344
+      },
+      "dates": [
+        [
+          "2024-03-27",
+          "2024-04-06",
+          "2024-04-21"
+        ],
+        [
+          "2024-05-31",
+          "2024-06-25"
+        ]
+      ],
+      "scenes": {
+        "2024-04-06": {
+          "id": "S2B_T22JBN_20240406T133143_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-03-27": {
+          "id": "S2B_T22JBN_20240327T133952_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-04-21": {
+          "id": "S2A_T22JBN_20240421T133148_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-05-31": {
+          "id": "S2A_T22JBN_20240531T134006_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-06-25": {
+          "id": "S2B_T22JBN_20240625T133148_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "22JBN",
+      "orbit": 81
+    },
+    {
+      "id": "BRA-SPPG-1-component-9",
+      "label": "natural_degradation",
+      "source_event": "BRA-RS-APR-MAY-2024-RAIN",
+      "authority": "Rio Grande do Sul SPPG / SEMA",
+      "source_url": "https://hsig.sema.rs.gov.br/arcgis/rest/services/1_RSAGUAS/Mapa_basico_SIGRSAGUA/MapServer/16",
+      "verification": "State rain-induced landslide inventory. Mapped polygons validated against terrain/hydrology and some field checks.",
+      "country": "Brazil",
+      "region": "Rio Grande do Sul",
+      "longitude": -51.272912726562495,
+      "latitude": -28.964084976562496,
+      "event_start": "2024-04-27",
+      "event_end": "2024-05-26",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-jpss1_2024_Brazil.csv",
+        "viirs-snpp_2024_Brazil.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.8995765275257108,
+        "before_ndmi": 0.33503401360544227,
+        "before_nbr": 0.6662244627222075,
+        "after_ndvi": 0.8967284193929838,
+        "after_ndmi": 0.3149337341166826,
+        "after_nbr": 0.6331240454776853,
+        "drop_ndvi": 0.0028481081327270674,
+        "drop_ndmi": 0.020100279488759698,
+        "drop_nbr": 0.03310041724452217
+      },
+      "dates": [
+        [
+          "2024-03-14",
+          "2024-04-03",
+          "2024-04-18"
+        ],
+        [
+          "2024-06-02",
+          "2024-06-22"
+        ]
+      ],
+      "scenes": {
+        "2024-03-14": {
+          "id": "S2B_T22JDP_20240314T132230_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-04-03": {
+          "id": "S2B_T22JDP_20240403T132845_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-04-18": {
+          "id": "S2A_T22JDP_20240418T132235_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-06-22": {
+          "id": "S2B_T22JDP_20240622T132235_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2024-06-02": {
+          "id": "S2B_T22JDP_20240602T132233_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "22JDP",
+      "orbit": 38
+    },
+    {
+      "id": "GFZ-Hokkaido-2188",
+      "label": "natural_degradation",
+      "event_start": "2018-09-06",
+      "event_end": "2018-09-06",
+      "country": "Japan",
+      "region": "Eastern Iburi, Hokkaido",
+      "source_event": "GFZ-Japan-2018-09-06_2018-09-06",
+      "authority": "GFZ German Research Centre for Geosciences, Hanke and Behling",
+      "source_url": "https://doi.org/10.5880/GFZ.1.4.2023.005",
+      "date_precision": "source event",
+      "pre_observation": "2018-09-05",
+      "post_observation": "2018-09-11",
+      "source_record": {
+        "pre_date": "2018-09-05",
+        "post_date": "2018-09-11",
+        "sensor_pre": "Sentinel-2",
+        "sensor_pos": "PlanetScope",
+        "source_pre": "Sentinel-Hub_EO-Browser",
+        "source_pos": "planet.com",
+        "conf_post": "1",
+        "conf_pre": "1",
+        "notes": "",
+        "event_type": "Earthquake",
+        "start_ev": "2018-09-06",
+        "end_ev": "2018-09-06",
+        "peak_ev": "2018-09-06",
+        "author": "GSI_2018",
+        "id": 2188
+      },
+      "longitude": 141.91395040625002,
+      "latitude": 42.78450696875,
+      "treecover2000_pct": 100,
+      "first_mapped_forest_loss_year": 2019,
+      "verification": "Point inside manually reviewed GFZ landslide polygon, with short documented date interval. Hansen Landsat tree-cover baseline ≥25% and no mapped earlier stand-replacement loss. No exact day is inferred where only pre/post bounds exist.",
+      "primary_inventory_url": "https://www.gsi.go.jp/BOUSAI/H30-hokkaidoiburi-east-earthquake-index.html",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-jpss1_2018_Japan.csv",
+        "viirs-snpp_2018_Japan.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.7891256429096253,
+        "before_ndmi": 0.27587110296044015,
+        "before_nbr": 0.5938471608574701,
+        "after_ndvi": 0.49527896995708154,
+        "after_ndmi": 0.06625860749808715,
+        "after_nbr": 0.2875092387287509,
+        "drop_ndvi": 0.29384667295254374,
+        "drop_ndmi": 0.209612495462353,
+        "drop_nbr": 0.30633792212871924
+      },
+      "dates": [
+        [
+          "2018-08-01",
+          "2018-09-05"
+        ],
+        [
+          "2018-10-05",
+          "2018-10-20"
+        ]
+      ],
+      "scenes": {
+        "2018-08-01": {
+          "id": "S2A_54TWN_20180801_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2018-09-05": {
+          "id": "S2B_54TWN_20180905_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2018-10-20": {
+          "id": "S2A_T54TWN_20181020T012652_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2018-10-05": {
+          "id": "S2B_T54TWN_20181005T012650_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "54TWN",
+      "orbit": 74
+    },
+    {
+      "id": "GFZ-Hokkaido-2985",
+      "label": "natural_degradation",
+      "event_start": "2018-09-06",
+      "event_end": "2018-09-06",
+      "country": "Japan",
+      "region": "Eastern Iburi, Hokkaido",
+      "source_event": "GFZ-Japan-2018-09-06_2018-09-06",
+      "authority": "GFZ German Research Centre for Geosciences, Hanke and Behling",
+      "source_url": "https://doi.org/10.5880/GFZ.1.4.2023.005",
+      "date_precision": "source event",
+      "pre_observation": "2018-09-05",
+      "post_observation": "2018-09-11",
+      "source_record": {
+        "pre_date": "2018-09-05",
+        "post_date": "2018-09-11",
+        "sensor_pre": "Sentinel-2",
+        "sensor_pos": "PlanetScope",
+        "source_pre": "Sentinel-Hub_EO-Browser",
+        "source_pos": "planet.com",
+        "conf_post": "1",
+        "conf_pre": "1",
+        "notes": "LS partly covered by trees",
+        "event_type": "Earthquake",
+        "start_ev": "2018-09-06",
+        "end_ev": "2018-09-06",
+        "peak_ev": "2018-09-06",
+        "author": "GSI_2018",
+        "id": 2985
+      },
+      "longitude": 141.9455983547809,
+      "latitude": 42.6944645695827,
+      "treecover2000_pct": 100,
+      "first_mapped_forest_loss_year": null,
+      "verification": "Point inside manually reviewed GFZ landslide polygon, with short documented date interval. Hansen Landsat tree-cover baseline ≥25% and no mapped earlier stand-replacement loss. No exact day is inferred where only pre/post bounds exist.",
+      "primary_inventory_url": "https://www.gsi.go.jp/BOUSAI/H30-hokkaidoiburi-east-earthquake-index.html",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-jpss1_2018_Japan.csv",
+        "viirs-snpp_2018_Japan.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.8483988650182408,
+        "before_ndmi": 0.3380281690140845,
+        "before_nbr": 0.6408780136739834,
+        "after_ndvi": 0.6729246776747341,
+        "after_ndmi": 0.022111663902708696,
+        "after_nbr": 0.3190654538969146,
+        "drop_ndvi": 0.17547418734350673,
+        "drop_ndmi": 0.3159165051113758,
+        "drop_nbr": 0.32181255977706885
+      },
+      "dates": [
+        [
+          "2018-07-27",
+          "2018-08-01",
+          "2018-08-06"
+        ],
+        [
+          "2018-10-15",
+          "2018-10-20"
+        ]
+      ],
+      "scenes": {
+        "2018-07-27": {
+          "id": "S2B_54TWN_20180727_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2018-08-06": {
+          "id": "S2B_54TWN_20180806_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2018-08-01": {
+          "id": "S2A_54TWN_20180801_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2018-10-20": {
+          "id": "S2A_54TWN_20181020_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2018-10-15": {
+          "id": "S2B_54TWN_20181015_0_L2A",
+          "collection": "sentinel-2-l2a"
+        }
+      },
+      "tile": "54TWN",
+      "orbit": 74
+    },
+    {
+      "id": "GFZ-Italy-5511",
+      "label": "natural_degradation",
+      "event_start": "2023-05-14",
+      "event_end": "2023-05-22",
+      "country": "Italy",
+      "region": "Emilia-Romagna and conterminous northern Apennines",
+      "source_event": "GFZ-Italy-EmiliaRomagna-May2023",
+      "authority": "GFZ German Research Centre for Geosciences, Hanke and Behling",
+      "source_url": "https://doi.org/10.5880/GFZ.1.4.2023.005",
+      "date_precision": "imagery bracket",
+      "pre_observation": "2023-05-13",
+      "post_observation": "2023-05-22",
+      "source_record": {
+        "id": "5511",
+        "pre_date": "2023-05-13",
+        "post_date": "2023-05-22",
+        "source_pre": "planet.com",
+        "source_pos": "planet.com",
+        "conf_pre": "1",
+        "conf_post": "1",
+        "notes": "",
+        "event_type": "Rainfall",
+        "start_ev": "",
+        "end_ev": "",
+        "peak_ev": "",
+        "author": "Ferrario, M. F. (2023):Inventory of landslides triggered by heavy rainfall in the Emilia-Romagna reg",
+        "sensor_pre": "PlanetScope",
+        "sensor_pos": "PlanetScope"
+      },
+      "longitude": 12.435569787378832,
+      "latitude": 43.966686626511105,
+      "treecover2000_pct": 72,
+      "first_mapped_forest_loss_year": 2023,
+      "verification": "Point inside manually reviewed GFZ landslide polygon, with short documented date interval. Hansen Landsat tree-cover baseline ≥25% and no mapped earlier stand-replacement loss. No exact day is inferred where only pre/post bounds exist.",
+      "primary_inventory_url": "https://doi.org/10.5281/zenodo.8102429",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-snpp_2023_Italy.csv",
+        "viirs-jpss1_2023_Italy.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.7734714333444702,
+        "before_ndmi": 0.1976534296028881,
+        "before_nbr": 0.4695459579180509,
+        "after_ndvi": 0.3838104926609504,
+        "after_ndmi": 0.027406128614587865,
+        "after_nbr": 0.16164450408686104,
+        "drop_ndvi": 0.3896609406835198,
+        "drop_ndmi": 0.17024730098830024,
+        "drop_nbr": 0.3079014538311899
+      },
+      "dates": [
+        [
+          "2023-04-03",
+          "2023-04-23",
+          "2023-04-28"
+        ],
+        [
+          "2023-06-17",
+          "2023-06-27"
+        ]
+      ],
+      "scenes": {
+        "2023-04-03": {
+          "id": "S2A_T32TQP_20230403T100912_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-04-28": {
+          "id": "S2B_T32TQP_20230428T101606_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-04-23": {
+          "id": "S2A_T32TQP_20230423T101552_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-06-17": {
+          "id": "S2B_T32TQP_20230617T101430_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-06-27": {
+          "id": "S2B_T32TQP_20230627T101430_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "32TQP",
+      "orbit": 22
+    },
+    {
+      "id": "GFZ-Italy-9594",
+      "label": "natural_degradation",
+      "event_start": "2023-05-13",
+      "event_end": "2023-05-22",
+      "country": "Italy",
+      "region": "Emilia-Romagna and conterminous northern Apennines",
+      "source_event": "GFZ-Italy-EmiliaRomagna-May2023",
+      "authority": "GFZ German Research Centre for Geosciences, Hanke and Behling",
+      "source_url": "https://doi.org/10.5880/GFZ.1.4.2023.005",
+      "date_precision": "imagery bracket",
+      "pre_observation": "2023-05-12",
+      "post_observation": "2023-05-22",
+      "source_record": {
+        "id": "9594",
+        "pre_date": "2023-05-12",
+        "post_date": "2023-05-22",
+        "source_pre": "planet.com",
+        "source_pos": "planet.com",
+        "conf_pre": "1",
+        "conf_post": "1",
+        "notes": "",
+        "event_type": "Rainfall",
+        "start_ev": "",
+        "end_ev": "",
+        "peak_ev": "",
+        "author": "Ferrario, M. F. (2023):Inventory of landslides triggered by heavy rainfall in the Emilia-Romagna reg",
+        "sensor_pre": "PlanetScope",
+        "sensor_pos": "PlanetScope"
+      },
+      "longitude": 11.649617004778811,
+      "latitude": 44.27888196668721,
+      "treecover2000_pct": 45,
+      "first_mapped_forest_loss_year": null,
+      "verification": "Point inside manually reviewed GFZ landslide polygon, with short documented date interval. Hansen Landsat tree-cover baseline ≥25% and no mapped earlier stand-replacement loss. No exact day is inferred where only pre/post bounds exist.",
+      "primary_inventory_url": "https://doi.org/10.5281/zenodo.8102429",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-snpp_2023_Italy.csv",
+        "viirs-jpss1_2023_Italy.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.7298311444652908,
+        "before_ndmi": 0.19954464140510658,
+        "before_nbr": 0.46291154303847687,
+        "after_ndvi": 0.24202370100273476,
+        "after_ndmi": -0.015178894109143507,
+        "after_nbr": 0.1535612234098847,
+        "drop_ndvi": 0.4878074434625561,
+        "drop_ndmi": 0.21472353551425008,
+        "drop_nbr": 0.30935031962859216
+      },
+      "dates": [
+        [
+          "2023-04-08",
+          "2023-04-28"
+        ],
+        [
+          "2023-06-02",
+          "2023-06-17"
+        ]
+      ],
+      "scenes": {
+        "2023-04-08": {
+          "id": "S2B_T32TQQ_20230408T101408_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-04-28": {
+          "id": "S2B_T32TQQ_20230428T101606_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-06-17": {
+          "id": "S2B_T32TQQ_20230617T101430_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-06-02": {
+          "id": "S2A_T32TQQ_20230602T100832_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "32TQQ",
+      "orbit": 22
+    },
+    {
+      "id": "GFZ-Kyrgyzstan-1-39",
+      "label": "natural_degradation",
+      "event_start": "2018-04-16",
+      "event_end": "2018-04-20",
+      "country": "Kyrgyzstan",
+      "region": "Southern Kyrgyzstan, western Tien Shan",
+      "source_event": "GFZ-Kyrgyzstan-2018-04",
+      "authority": "GFZ German Research Centre for Geosciences, Hanke and Behling",
+      "source_url": "https://doi.org/10.5880/GFZ.1.4.2023.005",
+      "date_precision": "imagery bracket",
+      "pre_observation": "2018-04-15",
+      "post_observation": "2018-04-20",
+      "source_record": {
+        "pre_date": "2018-04-15",
+        "post_date": "2018-04-20",
+        "Sensor_pre": "PlanetScope",
+        "sensor_pos": "PlanetScope",
+        "source_pre": "planet.com",
+        "source_pos": "planet.com",
+        "conf_pre": "1",
+        "conf_post": "1",
+        "notes": "",
+        "event_type": "",
+        "start_ev": "2018-04-15",
+        "end_ev": "2018-04-20",
+        "peak_ev": "",
+        "author": "Robert_Behling",
+        "id": 39
+      },
+      "longitude": 73.0942877752488,
+      "latitude": 41.23990818222679,
+      "treecover2000_pct": 76,
+      "first_mapped_forest_loss_year": null,
+      "verification": "Point inside manually reviewed GFZ landslide polygon, with short documented date interval. Hansen Landsat tree-cover baseline ≥25% and no mapped earlier stand-replacement loss. No exact day is inferred where only pre/post bounds exist.",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-snpp_2018_Kyrgyzstan.csv",
+        "viirs-jpss1_2018_Kyrgyzstan.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.42688465031789286,
+        "before_ndmi": -0.015355687872140355,
+        "before_nbr": 0.1357310681366348,
+        "after_ndvi": 0.16116690578670495,
+        "after_ndmi": 0.05462047996525139,
+        "after_nbr": 0.17678419968496306,
+        "drop_ndvi": 0.2657177445311879,
+        "drop_ndmi": -0.06997616783739175,
+        "drop_nbr": -0.041053131548328264
+      },
+      "dates": [
+        [
+          "2018-04-04",
+          "2018-04-14"
+        ],
+        [
+          "2018-04-29",
+          "2018-05-29"
+        ]
+      ],
+      "scenes": {
+        "2018-04-04": {
+          "id": "S2A_43TCF_20180404_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2018-04-14": {
+          "id": "S2A_43TCF_20180414_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2018-05-29": {
+          "id": "S2B_T43TCF_20180529T060045_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2018-04-29": {
+          "id": "S2B_43TCF_20180429_0_L2A",
+          "collection": "sentinel-2-l2a"
+        }
+      },
+      "tile": "43TCF",
+      "orbit": 91
+    },
+    {
+      "id": "NZ-GABRIELLE-4777",
+      "label": "natural_degradation",
+      "source_event": "NZ:Gabrielle-2023",
+      "authority": "GNS Science and partners",
+      "source_url": "https://doi.org/10.17605/OSF.IO/QBMD9",
+      "verification": "GNS human-mapped landslide source rasterized to 16m in forest and WorldCover 2020 tree class",
+      "country": "New Zealand",
+      "region": "NZ-GIS-HKB",
+      "longitude": 177.402156477,
+      "latitude": -38.9481242621,
+      "event_start": "2023-02-11",
+      "event_end": "2023-02-17",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-snpp_2023_New_Zealand.csv",
+        "viirs-jpss1_2023_New_Zealand.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.7322007722007722,
+        "before_ndmi": 0.2736770383829206,
+        "before_nbr": 0.5171107804680103,
+        "after_ndvi": 0.7906458797327395,
+        "after_ndmi": 0.3013218235770165,
+        "after_nbr": 0.5759555700751388,
+        "drop_ndvi": -0.0584451075319673,
+        "drop_ndmi": -0.027644785194095856,
+        "drop_nbr": -0.05884478960712847
+      },
+      "dates": [
+        [
+          "2023-01-25",
+          "2023-02-04"
+        ],
+        [
+          "2023-02-19",
+          "2023-03-01"
+        ]
+      ],
+      "scenes": {
+        "2023-02-04": {
+          "id": "S2B_T60HWB_20230204T221601_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-01-25": {
+          "id": "S2B_T60HWB_20230125T221602_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-03-01": {
+          "id": "S2A_T60HWB_20230301T221601_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-02-19": {
+          "id": "S2A_T60HWB_20230219T221601_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "60HWB",
+      "orbit": 129
+    },
+    {
+      "id": "NZ-GABRIELLE-4943",
+      "label": "natural_degradation",
+      "source_event": "NZ:Gabrielle-2023",
+      "authority": "GNS Science and partners",
+      "source_url": "https://doi.org/10.17605/OSF.IO/QBMD9",
+      "verification": "GNS human-mapped landslide source rasterized to 16m in forest and WorldCover 2020 tree class",
+      "country": "New Zealand",
+      "region": "NZ-GIS-HKB",
+      "longitude": 178.495115833,
+      "latitude": -37.7537823715,
+      "event_start": "2023-02-11",
+      "event_end": "2023-02-17",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-snpp_2023_New_Zealand.csv",
+        "viirs-jpss1_2023_New_Zealand.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.8051191914753378,
+        "before_ndmi": 0.3508714238737258,
+        "before_nbr": 0.6221125370187562,
+        "after_ndvi": 0.8200676437429538,
+        "after_ndmi": 0.4105723023154215,
+        "after_nbr": 0.663472436888202,
+        "drop_ndvi": -0.014948452267615986,
+        "drop_ndmi": -0.05970087844169575,
+        "drop_nbr": -0.04135989986944577
+      },
+      "dates": [
+        [
+          "2022-12-28",
+          "2023-02-06"
+        ],
+        [
+          "2023-03-08",
+          "2023-03-13"
+        ]
+      ],
+      "scenes": {
+        "2022-12-28": {
+          "id": "S2A_T60HXD_20221228T220619_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-02-06": {
+          "id": "S2A_T60HXD_20230206T220620_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-03-08": {
+          "id": "S2A_T60HXD_20230308T220616_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-03-13": {
+          "id": "S2B_T60HXD_20230313T220625_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "60HXD",
+      "orbit": 86
+    },
+    {
+      "id": "NZ-GABRIELLE-5762",
+      "label": "natural_degradation",
+      "source_event": "NZ:Gabrielle-2023",
+      "authority": "GNS Science and partners",
+      "source_url": "https://doi.org/10.17605/OSF.IO/QBMD9",
+      "verification": "GNS human-mapped landslide source rasterized to 16m in forest and WorldCover 2020 tree class",
+      "country": "New Zealand",
+      "region": "NZ-GIS-HKB",
+      "longitude": 177.620894241,
+      "latitude": -38.6249691689,
+      "event_start": "2023-02-11",
+      "event_end": "2023-02-17",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-snpp_2023_New_Zealand.csv",
+        "viirs-jpss1_2023_New_Zealand.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.8642848857441132,
+        "before_ndmi": 0.41205412054120544,
+        "before_nbr": 0.6575907590759076,
+        "after_ndvi": 0.6685572001659981,
+        "after_ndmi": 0.3291460055096419,
+        "after_nbr": 0.5881500987491771,
+        "drop_ndvi": 0.19572768557811515,
+        "drop_ndmi": 0.08290811503156353,
+        "drop_nbr": 0.06944066032673046
+      },
+      "dates": [
+        [
+          "2023-01-25",
+          "2023-02-04"
+        ],
+        [
+          "2023-03-01",
+          "2023-03-06"
+        ]
+      ],
+      "scenes": {
+        "2023-01-25": {
+          "id": "S2B_T60HWC_20230125T221602_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-02-04": {
+          "id": "S2B_T60HWC_20230204T221601_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-03-01": {
+          "id": "S2A_T60HWC_20230301T221601_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-03-06": {
+          "id": "S2B_T60HWC_20230306T221607_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "60HWC",
+      "orbit": 129
+    },
+    {
+      "id": "NZ-GABRIELLE-5810",
+      "label": "natural_degradation",
+      "source_event": "NZ:Gabrielle-2023",
+      "authority": "GNS Science and partners",
+      "source_url": "https://doi.org/10.17605/OSF.IO/QBMD9",
+      "verification": "GNS human-mapped landslide source rasterized to 16m in forest and WorldCover 2020 tree class",
+      "country": "New Zealand",
+      "region": "NZ-GIS-HKB",
+      "longitude": 176.909796435,
+      "latitude": -39.1687392992,
+      "event_start": "2023-02-11",
+      "event_end": "2023-02-17",
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-snpp_2023_New_Zealand.csv",
+        "viirs-jpss1_2023_New_Zealand.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.9018311843103262,
+        "before_ndmi": 0.4415243101182655,
+        "before_nbr": 0.7087227414330217,
+        "after_ndvi": 0.7543986939960095,
+        "after_ndmi": 0.30104923325262306,
+        "after_nbr": 0.5734504636408004,
+        "drop_ndvi": 0.1474324903143167,
+        "drop_ndmi": 0.14047507686564242,
+        "drop_nbr": 0.13527227779222128
+      },
+      "dates": [
+        [
+          "2023-01-15",
+          "2023-02-04"
+        ],
+        [
+          "2023-02-19",
+          "2023-03-06"
+        ]
+      ],
+      "scenes": {
+        "2023-01-15": {
+          "id": "S2B_T60HVB_20230115T221600_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-02-04": {
+          "id": "S2B_T60HVB_20230204T221601_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-03-06": {
+          "id": "S2B_T60HVB_20230306T221607_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2023-02-19": {
+          "id": "S2A_T60HVB_20230219T221601_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "60HVB",
+      "orbit": 129
+    },
+    {
+      "id": "VIC-14/765/509/0002/202122/00",
+      "label": "logging",
+      "source_event": "14/765/509/0002",
+      "authority": "Victoria DEECA harvested coupe records",
+      "source_url": "https://maps.ffm.vic.gov.au/arcgis/rest/services/FPSP_Disturbance/MapServer/3",
+      "verification": "Commercial harvesting polygon with recorded actual start/end and independently mapped 2020 tree cover",
+      "country": "Australia",
+      "region": "Victorian Highlands",
+      "longitude": 147.945178890625,
+      "latitude": -37.209420609374995,
+      "event_start": "2022-05-03",
+      "event_end": "2022-05-26",
+      "source_record": {
+        "OBJECTID": 20727,
+        "LOGHISTID": "14/765/509/0002/202122/00",
+        "COUPEADD": "14/765/509/0002",
+        "STARTDATE": 1651536000000,
+        "ENDDATE": 1653523200000,
+        "SILVSYS": "CFE",
+        "HECTARES": 16.47447932
+      },
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-snpp_2022_Australia.csv",
+        "viirs-jpss1_2022_Australia.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.7690677966101693,
+        "before_ndmi": 0.2723809523809524,
+        "before_nbr": 0.5477293790546802,
+        "after_ndvi": 0.4618436406067678,
+        "after_ndmi": 0.13273056057866187,
+        "after_nbr": 0.3736842105263158,
+        "drop_ndvi": 0.3072241560034015,
+        "drop_ndmi": 0.13965039180229052,
+        "drop_nbr": 0.17404516852836444
+      },
+      "dates": [
+        [
+          "2022-04-14",
+          "2022-04-24",
+          "2022-04-29"
+        ],
+        [
+          "2022-06-13",
+          "2022-06-23"
+        ]
+      ],
+      "scenes": {
+        "2022-04-14": {
+          "id": "S2B_55HEU_20220414_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-04-24": {
+          "id": "S2B_55HEU_20220424_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-04-29": {
+          "id": "S2A_55HEU_20220429_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-06-23": {
+          "id": "S2B_55HEU_20220623_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-06-13": {
+          "id": "S2B_55HEU_20220613_0_L2A",
+          "collection": "sentinel-2-l2a"
+        }
+      },
+      "tile": "55HEU",
+      "orbit": 30
+    },
+    {
+      "id": "VIC-14/765/510/0003/202122/00",
+      "label": "logging",
+      "source_event": "14/765/510/0003",
+      "authority": "Victoria DEECA harvested coupe records",
+      "source_url": "https://maps.ffm.vic.gov.au/arcgis/rest/services/FPSP_Disturbance/MapServer/3",
+      "verification": "Commercial harvesting polygon with recorded actual start/end and independently mapped 2020 tree cover",
+      "country": "Australia",
+      "region": "Victorian Highlands",
+      "longitude": 147.926513609375,
+      "latitude": -37.199054953125,
+      "event_start": "2021-11-08",
+      "event_end": "2021-12-15",
+      "source_record": {
+        "OBJECTID": 31146,
+        "LOGHISTID": "14/765/510/0003/202122/00",
+        "COUPEADD": "14/765/510/0003",
+        "STARTDATE": 1636329600000,
+        "ENDDATE": 1639526400000,
+        "SILVSYS": "CFE",
+        "HECTARES": 14.96973482
+      },
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-snpp_2021_Australia.csv",
+        "viirs-jpss1_2021_Australia.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.7775974025974025,
+        "before_ndmi": 0.460486828942981,
+        "before_nbr": 0.6996507566938299,
+        "after_ndvi": 0.3281553398058252,
+        "after_ndmi": -0.1209638554216867,
+        "after_nbr": 0.12917870408584403,
+        "drop_ndvi": 0.44944206279157733,
+        "drop_ndmi": 0.5814506843646676,
+        "drop_nbr": 0.5704720526079858
+      },
+      "dates": [
+        [
+          "2021-10-06",
+          "2021-10-26",
+          "2021-10-31"
+        ],
+        [
+          "2021-12-20",
+          "2021-12-30"
+        ]
+      ],
+      "scenes": {
+        "2021-10-06": {
+          "id": "S2B_T55HEU_20211006T000240_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2021-10-31": {
+          "id": "S2A_T55HEU_20211031T000245_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2021-10-26": {
+          "id": "S2B_T55HEU_20211026T000241_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2021-12-20": {
+          "id": "S2A_T55HEU_20211220T000241_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2021-12-30": {
+          "id": "S2A_T55HEU_20211230T000242_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        }
+      },
+      "tile": "55HEU",
+      "orbit": 30
+    },
+    {
+      "id": "VIC-14/765/510/0009/202122/00",
+      "label": "logging",
+      "source_event": "14/765/510/0009",
+      "authority": "Victoria DEECA harvested coupe records",
+      "source_url": "https://maps.ffm.vic.gov.au/arcgis/rest/services/FPSP_Disturbance/MapServer/3",
+      "verification": "Commercial harvesting polygon with recorded actual start/end and independently mapped 2020 tree cover",
+      "country": "Australia",
+      "region": "Victorian Highlands",
+      "longitude": 147.9254717734375,
+      "latitude": -37.2077478046875,
+      "event_start": "2022-02-17",
+      "event_end": "2022-04-04",
+      "source_record": {
+        "OBJECTID": 4293,
+        "LOGHISTID": "14/765/510/0009/202122/00",
+        "COUPEADD": "14/765/510/0009",
+        "STARTDATE": 1645056000000,
+        "ENDDATE": 1649030400000,
+        "SILVSYS": "CFE",
+        "HECTARES": 31.39704584
+      },
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-snpp_2022_Australia.csv",
+        "viirs-jpss1_2022_Australia.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.8420318169132013,
+        "before_ndmi": 0.32238028451212186,
+        "before_nbr": 0.6268178456987923,
+        "after_ndvi": 0.3782608695652174,
+        "after_ndmi": -0.2073761525238319,
+        "after_nbr": 0.03068482015850432,
+        "drop_ndvi": 0.4637709473479839,
+        "drop_ndmi": 0.5297564370359538,
+        "drop_nbr": 0.596133025540288
+      },
+      "dates": [
+        [
+          "2022-01-09",
+          "2022-02-13"
+        ],
+        [
+          "2022-04-14",
+          "2022-05-04"
+        ]
+      ],
+      "scenes": {
+        "2022-02-13": {
+          "id": "S2B_55HEU_20220213_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-01-09": {
+          "id": "S2A_55HEU_20220109_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-05-04": {
+          "id": "S2B_55HEU_20220504_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-04-14": {
+          "id": "S2B_55HEU_20220414_0_L2A",
+          "collection": "sentinel-2-l2a"
+        }
+      },
+      "tile": "55HEU",
+      "orbit": 30
+    },
+    {
+      "id": "VIC-14/770/507/0013/202122/00",
+      "label": "logging",
+      "source_event": "14/770/507/0013",
+      "authority": "Victoria DEECA harvested coupe records",
+      "source_url": "https://maps.ffm.vic.gov.au/arcgis/rest/services/FPSP_Disturbance/MapServer/3",
+      "verification": "Commercial harvesting polygon with recorded actual start/end and independently mapped 2020 tree cover",
+      "country": "Australia",
+      "region": "Victorian Highlands",
+      "longitude": 147.540134390625,
+      "latitude": -37.316558234375,
+      "event_start": "2022-04-01",
+      "event_end": "2022-05-23",
+      "source_record": {
+        "OBJECTID": 16053,
+        "LOGHISTID": "14/770/507/0013/202122/00",
+        "COUPEADD": "14/770/507/0013",
+        "STARTDATE": 1648771200000,
+        "ENDDATE": 1653264000000,
+        "SILVSYS": "CFE",
+        "HECTARES": 22.67144819
+      },
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-snpp_2022_Australia.csv",
+        "viirs-jpss1_2022_Australia.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.8103574033552152,
+        "before_ndmi": 0.5010583610523133,
+        "before_nbr": 0.7435897435897436,
+        "after_ndvi": 0.3795379537953796,
+        "after_ndmi": -0.2446351931330472,
+        "after_nbr": -0.03908045977011494,
+        "drop_ndvi": 0.43081944955983564,
+        "drop_ndmi": 0.7456935541853604,
+        "drop_nbr": 0.7826702033598586
+      },
+      "dates": [
+        [
+          "2022-02-18",
+          "2022-02-23",
+          "2022-03-25"
+        ],
+        [
+          "2022-05-24",
+          "2022-05-29"
+        ]
+      ],
+      "scenes": {
+        "2022-02-23": {
+          "id": "S2B_55HEU_20220223_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-03-25": {
+          "id": "S2B_55HEU_20220325_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-02-18": {
+          "id": "S2A_55HEU_20220218_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-05-24": {
+          "id": "S2B_55HEU_20220524_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-05-29": {
+          "id": "S2A_55HEU_20220529_0_L2A",
+          "collection": "sentinel-2-l2a"
+        }
+      },
+      "tile": "55HEU",
+      "orbit": 30
+    },
+    {
+      "id": "VIC-14/771/507/0028/202122/00",
+      "label": "logging",
+      "source_event": "14/771/507/0028",
+      "authority": "Victoria DEECA harvested coupe records",
+      "source_url": "https://maps.ffm.vic.gov.au/arcgis/rest/services/FPSP_Disturbance/MapServer/3",
+      "verification": "Commercial harvesting polygon with recorded actual start/end and independently mapped 2020 tree cover",
+      "country": "Australia",
+      "region": "Victorian Highlands",
+      "longitude": 147.52377506250002,
+      "latitude": -37.31358356249999,
+      "event_start": "2022-01-13",
+      "event_end": "2022-02-04",
+      "source_record": {
+        "OBJECTID": 7108,
+        "LOGHISTID": "14/771/507/0028/202122/00",
+        "COUPEADD": "14/771/507/0028",
+        "STARTDATE": 1642032000000,
+        "ENDDATE": 1643932800000,
+        "SILVSYS": "CFE",
+        "HECTARES": 18.29171878
+      },
+      "firms_available": true,
+      "firms_match": null,
+      "files": [
+        "viirs-snpp_2022_Australia.csv",
+        "viirs-jpss1_2022_Australia.csv"
+      ],
+      "features": {
+        "before_ndvi": 0.7664176169878097,
+        "before_ndmi": 0.32351208014142596,
+        "before_nbr": 0.5997150997150997,
+        "after_ndvi": 0.3701456310679612,
+        "after_ndmi": -0.11529043001273381,
+        "after_nbr": 0.07600667143197523,
+        "drop_ndvi": 0.3962719859198485,
+        "drop_ndmi": 0.4388025101541598,
+        "drop_nbr": 0.5237084282831245
+      },
+      "dates": [
+        [
+          "2021-11-30",
+          "2021-12-20",
+          "2021-12-30"
+        ],
+        [
+          "2022-02-13",
+          "2022-02-23"
+        ]
+      ],
+      "scenes": {
+        "2021-12-20": {
+          "id": "S2A_T55HEU_20211220T000241_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2021-11-30": {
+          "id": "S2A_T55HEU_20211130T000240_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2021-12-30": {
+          "id": "S2A_T55HEU_20211230T000242_L2A",
+          "collection": "sentinel-2-c1-l2a"
+        },
+        "2022-02-13": {
+          "id": "S2B_55HEU_20220213_0_L2A",
+          "collection": "sentinel-2-l2a"
+        },
+        "2022-02-23": {
+          "id": "S2B_55HEU_20220223_0_L2A",
+          "collection": "sentinel-2-l2a"
+        }
+      },
+      "tile": "55HEU",
+      "orbit": 30
+    }
+  ],
+  "results": {
+    "spectral_only": {
+      "old": {
+        "event_count": 368,
+        "class_metrics": {
+          "fire": {
+            "reference_count": 23,
+            "prediction_count": 38,
+            "true_positive": 22,
+            "precision": 0.5789473684210527,
+            "recall": 0.9565217391304348,
+            "f1": 0.7213114754098361
+          },
+          "logging": {
+            "reference_count": 133,
+            "prediction_count": 166,
+            "true_positive": 49,
+            "precision": 0.29518072289156627,
+            "recall": 0.3684210526315789,
+            "f1": 0.3277591973244147
+          },
+          "natural_degradation": {
+            "reference_count": 212,
+            "prediction_count": 164,
+            "true_positive": 93,
+            "precision": 0.5670731707317073,
+            "recall": 0.4386792452830189,
+            "f1": 0.4946808510638298
+          }
+        },
+        "macro_f1": 0.514583841266027,
+        "accuracy": 0.44565217391304346
+      },
+      "augmented": {
+        "event_count": 368,
+        "class_metrics": {
+          "fire": {
+            "reference_count": 23,
+            "prediction_count": 36,
+            "true_positive": 21,
+            "precision": 0.5833333333333334,
+            "recall": 0.9130434782608695,
+            "f1": 0.711864406779661
+          },
+          "logging": {
+            "reference_count": 133,
+            "prediction_count": 160,
+            "true_positive": 48,
+            "precision": 0.3,
+            "recall": 0.3609022556390977,
+            "f1": 0.32764505119453924
+          },
+          "natural_degradation": {
+            "reference_count": 212,
+            "prediction_count": 172,
+            "true_positive": 99,
+            "precision": 0.5755813953488372,
+            "recall": 0.4669811320754717,
+            "f1": 0.515625
+          }
+        },
+        "macro_f1": 0.5183781526580667,
+        "accuracy": 0.45652173913043476
+      },
+      "folds": {
+        "Austria": {
+          "n": 2,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Belarus": {
+          "n": 1,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Belgium": {
+          "n": 3,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Czechia": {
+          "n": 34,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Finland": {
+          "n": 55,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "France": {
+          "n": 54,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Germany": {
+          "n": 191,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Hungary": {
+          "n": 5,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Ireland": {
+          "n": 5,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Italy": {
+          "n": 34,
+          "additional_rows": 23,
+          "additional_events": 13
+        },
+        "Latvia": {
+          "n": 18,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Netherlands": {
+          "n": 2,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Norway": {
+          "n": 9,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Poland": {
+          "n": 16,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Portugal": {
+          "n": 1,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Slovenia": {
+          "n": 12,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Spain": {
+          "n": 225,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Sweden": {
+          "n": 185,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Switzerland": {
+          "n": 24,
+          "additional_rows": 25,
+          "additional_events": 14
+        }
+      },
+      "features": [
+        "before_ndmi",
+        "before_nbr",
+        "after_ndmi",
+        "after_nbr",
+        "drop_ndmi",
+        "drop_nbr"
+      ],
+      "added_event_counts": {
+        "logging": 9,
+        "natural_degradation": 5
+      },
+      "added_rows": 25,
+      "bo_stonliq_fire_checks": [
+        {
+          "id": "chotqol-fire-2025",
+          "reference": "fire",
+          "old": "fire",
+          "augmented": "fire"
+        },
+        {
+          "id": "burchmulla-fire-2019",
+          "reference": "fire",
+          "old": "fire",
+          "augmented": "fire"
+        }
+      ]
+    },
+    "spectral_and_firms": {
+      "old": {
+        "event_count": 368,
+        "class_metrics": {
+          "fire": {
+            "reference_count": 23,
+            "prediction_count": 32,
+            "true_positive": 23,
+            "precision": 0.71875,
+            "recall": 1.0,
+            "f1": 0.8363636363636363
+          },
+          "logging": {
+            "reference_count": 133,
+            "prediction_count": 173,
+            "true_positive": 59,
+            "precision": 0.34104046242774566,
+            "recall": 0.44360902255639095,
+            "f1": 0.38562091503267976
+          },
+          "natural_degradation": {
+            "reference_count": 212,
+            "prediction_count": 163,
+            "true_positive": 98,
+            "precision": 0.6012269938650306,
+            "recall": 0.46226415094339623,
+            "f1": 0.5226666666666666
+          }
+        },
+        "macro_f1": 0.5815504060209943,
+        "accuracy": 0.4891304347826087
+      },
+      "augmented": {
+        "event_count": 368,
+        "class_metrics": {
+          "fire": {
+            "reference_count": 23,
+            "prediction_count": 26,
+            "true_positive": 23,
+            "precision": 0.8846153846153846,
+            "recall": 1.0,
+            "f1": 0.9387755102040817
+          },
+          "logging": {
+            "reference_count": 133,
+            "prediction_count": 169,
+            "true_positive": 65,
+            "precision": 0.38461538461538464,
+            "recall": 0.48872180451127817,
+            "f1": 0.4304635761589404
+          },
+          "natural_degradation": {
+            "reference_count": 212,
+            "prediction_count": 173,
+            "true_positive": 108,
+            "precision": 0.6242774566473989,
+            "recall": 0.5094339622641509,
+            "f1": 0.561038961038961
+          }
+        },
+        "macro_f1": 0.6434260158006609,
+        "accuracy": 0.532608695652174
+      },
+      "folds": {
+        "Austria": {
+          "n": 2,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Belarus": {
+          "n": 1,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Belgium": {
+          "n": 3,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Czechia": {
+          "n": 34,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Finland": {
+          "n": 55,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "France": {
+          "n": 54,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Germany": {
+          "n": 191,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Hungary": {
+          "n": 5,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Ireland": {
+          "n": 5,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Italy": {
+          "n": 34,
+          "additional_rows": 23,
+          "additional_events": 13
+        },
+        "Latvia": {
+          "n": 18,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Netherlands": {
+          "n": 2,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Norway": {
+          "n": 9,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Poland": {
+          "n": 16,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Portugal": {
+          "n": 1,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Slovenia": {
+          "n": 12,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Spain": {
+          "n": 225,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Sweden": {
+          "n": 185,
+          "additional_rows": 25,
+          "additional_events": 14
+        },
+        "Switzerland": {
+          "n": 24,
+          "additional_rows": 25,
+          "additional_events": 14
+        }
+      },
+      "features": [
+        "before_ndmi",
+        "before_nbr",
+        "after_ndmi",
+        "after_nbr",
+        "drop_ndmi",
+        "drop_nbr",
+        "firms_near_event"
+      ],
+      "added_event_counts": {
+        "logging": 9,
+        "natural_degradation": 5
+      },
+      "added_rows": 25,
+      "bo_stonliq_fire_checks": [
+        {
+          "id": "chotqol-fire-2025",
+          "reference": "fire",
+          "old": "fire",
+          "augmented": "fire"
+        },
+        {
+          "id": "burchmulla-fire-2019",
+          "reference": "fire",
+          "old": "fire",
+          "augmented": "fire"
+        }
+      ]
+    }
+  }
+}

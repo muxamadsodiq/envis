@@ -30,7 +30,7 @@ The crop screen covers **25 crops**. It uses FAO/IIASA GAEZ scenarios to compare
 | **Loss polygons and cause data** | [District GeoJSON](web/data/forest/district/loss.geojson) with patch ID, candidate year, area and GIS context. The [cause data](web/data/forest/context/district-cause-estimates.json) joins on patch ID and provides model class, sampling location, observation window and contributing features. |
 | **District and protected-area reporting** | [Annual district CSV](web/data/forest/district/annual.csv) and [annual area by protected boundary](web/data/forest/context/protected-area-annual.csv). Area is reported in hectares. |
 | **Accuracy and repeatability** | [Hansen agreement report](web/data/forest/district/hansen-agreement.json), [80 blinded review points](web/data/forest/district/validation-points.csv), and an [independent image review protocol](docs/reference-validation.md). The protocol defines which dated image pairs qualify for Precision, Recall and F1. |
-| **Monitoring extensions** | Recent Sentinel‑2 acquisitions, repeated-clear-observation change screening in the pilot, and [Telegram alert tooling](scripts/alerts.py). The repository also includes Sentinel‑1 pilot products and [dated optical and thermal case review](docs/firms-spectral-followup.md). |
+| **Monitoring extensions** | Recent Sentinel‑2 acquisitions, repeated-clear-observation change screening in the pilot, and [Telegram alerts](scripts/telegram_bot.py) for opted-in subscribers. The repository also includes Sentinel‑1 pilot products and [dated optical and thermal case review](docs/firms-spectral-followup.md). |
 
 The published district release covers **5,218.72 km²**. Clear observations were available for **97.20%** of the district at both the 2018 and 2025 endpoints, and **97.36%** in 2022. Candidate mapping uses a baseline tree mask, a **0.18 NDVI decline threshold**, at least two clear observations per eligible pixel, and a **0.10 ha minimum patch area**. Area and dates refer to the published method and observation coverage. [District release manifest](web/data/forest/district/manifest.json)
 
@@ -47,6 +47,10 @@ The live Bo‘stonliq map shows the published DISFOR-based release of **1,702 da
 ### Cross-continent Random Forest experiment
 
 We refit the seasonal classifier on Mac CPU using **913 European plots** and **53 additional Sentinel‑2 samples representing 47 independent events** in the United States, Australia, and New Zealand. Inputs were before, after, and change values for NDVI, NBR, and NDMI. We held out each of eight outside-Europe regions in turn and compared both models on the same 47 events. Accuracy increased from **31.9% to 48.9%** and macro F1 from **30.8% to 42.5%**. Most of the gain came from natural degradation. Both confirmed Bo‘stonliq fires were misclassified in the local check, so the live map uses the published release above. [Training and evaluation](ml/README.md#cross-continent-cause-classifier) · [Trained weights](ml/artifacts/forest-cause-cross-continent.joblib) · [Evaluation report](ml/artifacts/forest-cause-cross-continent-report.json)
+
+### Near-event Extra Trees model
+
+Adding independently sourced logging and natural-disturbance observations increased macro F1 from **58.2% to 64.3%** on the same 368 held-out DISFOR events in 19 European countries. The model uses near-event Sentinel-2 burn and moisture signals plus NASA FIRMS evidence. See the [trainer, data sources and per-class results](ml/README.md#near-event-mountain-cause-classifier), the [fitted model](ml/artifacts/forest-cause-mountain-firms.joblib) and the [evaluation report](ml/artifacts/forest-cause-mountain-report.json). The published dashboard uses the earlier Random Forest estimates.
 
 ## Data and processing
 

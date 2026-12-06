@@ -1,0 +1,17 @@
+[Unit]
+Description=E.N.V.I.S. Telegram forest alerts
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/foruzspase
+ExecStart=/usr/bin/python3 -u -m scripts.telegram_bot
+Restart=always
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target
