@@ -1,0 +1,37 @@
+{
+  "districtGeneration": "2026-12-05T21:46:17.099886+00:00",
+  "primaryQualityReady": 46,
+  "supplementalQualityReady": 59,
+  "pointSampleSha256": "20a33946f9d89977a4f3a9ad361754e8d43531cb344dbc535575765481f1fc5a",
+  "primaryManifestSha256": "860b0adc86e0b450b9b864c614da4ffd17db00111c0d7a2bd8ffdd7324409d14",
+  "sourceManifestSha256": "51731e2b742d2a8da8f50f3eb6f5bb47fdbaf514fba710d63fb1b3ee0ebb2199",
+  "alternatePlanSha256": "b8c45fb022fc8ebb88b8944dfe9d43f179ce9b50dacc9913e22f106917b71e65",
+  "supplementalManifestSha256": "ee903e526e469a8dc8e9b009e0018240504ce6e404382b6f2cbd2e9ab1aba392",
+  "catalogSha256": {
+    "2018": "16dc2ba6700c3cd26fe82ffefb0e8a5da1bb74487fbaeec0f34a96d6c4908261",
+    "2025": "9461a3e7e923bc6272e2ccaac7155f58cb9650316c022112af1c01822739a4f0"
+  },
+  "windowCounts": {
+    "passingPrimaryRetained": 262,
+    "attempted": 52,
+    "retrieved": 52,
+    "acceptedWindows": 16,
+    "noEligibleAlternate": 6
+  },
+  "additionalQualityReadyPoints": [
+    "BOS-R002",
+    "BOS-R005",
+    "BOS-R006",
+    "BOS-R012",
+    "BOS-R016",
+    "BOS-R018",
+    "BOS-R027",
+    "BOS-R046",
+    "BOS-R050",
+    "BOS-R052",
+    "BOS-R066",
+    "BOS-R075",
+    "BOS-R076"
+  ],
+  "referenceLabelsAssigned": 0
+}

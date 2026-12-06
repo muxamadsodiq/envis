@@ -1,0 +1,428 @@
+{
+  "source": "Sentinel-1A RTC VV \u00b7 Microsoft Planetary Computer",
+  "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+  "track": 78,
+  "orbit": "descending",
+  "season": "July\u2013August",
+  "displayGrid": "500 \u00d7 320 resampled pixels over the study extent",
+  "corners": [
+    [
+      69.94,
+      41.550705
+    ],
+    [
+      70.06,
+      41.550705
+    ],
+    [
+      70.06,
+      41.5
+    ],
+    [
+      69.94,
+      41.5
+    ]
+  ],
+  "bounds": [
+    [
+      69.94,
+      41.5
+    ],
+    [
+      70.06,
+      41.550705
+    ]
+  ],
+  "frames": [
+    {
+      "year": 2018,
+      "image": "data/radar/2018.webp",
+      "observations": [
+        {
+          "id": "S1A_IW_GRDH_1SDV_20180803T012139_20180803T012204_023075_02815B_rtc",
+          "date": "2018-08-03"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20180722T012139_20180722T012204_022900_027BDE_rtc",
+          "date": "2018-07-22"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20180815T012140_20180815T012205_023250_0286FE_rtc",
+          "date": "2018-08-15"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20180710T012138_20180710T012203_022725_027674_rtc",
+          "date": "2018-07-10"
+        }
+      ],
+      "coverage": 1.0,
+      "medianDb": -9.26962661743164
+    },
+    {
+      "year": 2019,
+      "image": "data/radar/2019.webp",
+      "observations": [
+        {
+          "id": "S1A_IW_GRDH_1SDV_20190729T012145_20190729T012210_028325_03334C_rtc",
+          "date": "2019-07-29"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20190810T012146_20190810T012211_028500_0338BC_rtc",
+          "date": "2019-08-10"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20190717T012144_20190717T012209_028150_032DF5_rtc",
+          "date": "2019-07-17"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20190822T012147_20190822T012212_028675_033ED3_rtc",
+          "date": "2019-08-22"
+        }
+      ],
+      "coverage": 1.0,
+      "medianDb": -9.165629386901855
+    },
+    {
+      "year": 2020,
+      "image": "data/radar/2020.webp",
+      "observations": [
+        {
+          "id": "S1A_IW_GRDH_1SDV_20200804T012152_20200804T012217_033750_03E96D_rtc",
+          "date": "2020-08-04"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20200723T012151_20200723T012216_033575_03E419_rtc",
+          "date": "2020-07-23"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20200816T012153_20200816T012218_033925_03EF77_rtc",
+          "date": "2020-08-16"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20200711T012151_20200711T012216_033400_03DEB6_rtc",
+          "date": "2020-07-11"
+        }
+      ],
+      "coverage": 1.0,
+      "medianDb": -9.183206558227539
+    },
+    {
+      "year": 2021,
+      "image": "data/radar/2021.webp",
+      "observations": [
+        {
+          "id": "S1A_IW_GRDH_1SDV_20210730T012158_20210730T012223_039000_049A02_rtc",
+          "date": "2021-07-30"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20210811T012158_20210811T012223_039175_049FB8_rtc",
+          "date": "2021-08-11"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20210718T012157_20210718T012222_038825_0494CF_rtc",
+          "date": "2021-07-18"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20210823T012159_20210823T012224_039350_04A5BC_rtc",
+          "date": "2021-08-23"
+        }
+      ],
+      "coverage": 1.0,
+      "medianDb": -9.476646423339844
+    },
+    {
+      "year": 2022,
+      "image": "data/radar/2022.webp",
+      "observations": [
+        {
+          "id": "S1A_IW_GRDH_1SDV_20220806T012204_20220806T012229_044425_054D2F_rtc",
+          "date": "2022-08-06"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20220725T012204_20220725T012229_044250_05480F_rtc",
+          "date": "2022-07-25"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20220818T012205_20220818T012230_044600_0552D9_rtc",
+          "date": "2022-08-18"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20220713T012203_20220713T012228_044075_0542D8_rtc",
+          "date": "2022-07-13"
+        }
+      ],
+      "coverage": 1.0,
+      "medianDb": -9.002659797668457
+    },
+    {
+      "year": 2023,
+      "image": "data/radar/2023.webp",
+      "observations": [
+        {
+          "id": "S1A_IW_GRDH_1SDV_20230801T012209_20230801T012234_049675_05F92F_rtc",
+          "date": "2023-08-01"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20230720T012208_20230720T012233_049500_05F3C7_rtc",
+          "date": "2023-07-20"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20230813T012209_20230813T012234_049850_05FED8_rtc",
+          "date": "2023-08-13"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20230708T012208_20230708T012233_049325_05EE70_rtc",
+          "date": "2023-07-08"
+        }
+      ],
+      "coverage": 1.0,
+      "medianDb": -9.225034713745117
+    },
+    {
+      "year": 2024,
+      "image": "data/radar/2024.webp",
+      "observations": [
+        {
+          "id": "S1A_IW_GRDH_1SDV_20240726T012206_20240726T012231_054925_06B0B5_rtc",
+          "date": "2024-07-26"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20240714T012207_20240714T012232_054750_06AA99_rtc",
+          "date": "2024-07-14"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20240819T012207_20240819T012232_055275_06BD23_rtc",
+          "date": "2024-08-19"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20240702T012207_20240702T012232_054575_06A48B_rtc",
+          "date": "2024-07-02"
+        }
+      ],
+      "coverage": 1.0,
+      "medianDb": -8.922335624694824
+    },
+    {
+      "year": 2025,
+      "image": "data/radar/2025.webp",
+      "observations": [
+        {
+          "id": "S1A_IW_GRDH_1SDV_20250802T012157_20250802T012222_060350_rtc",
+          "date": "2025-08-02"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20250721T012158_20250721T012223_060175_rtc",
+          "date": "2025-07-21"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20250814T012157_20250814T012222_060525_rtc",
+          "date": "2025-08-14"
+        },
+        {
+          "id": "S1A_IW_GRDH_1SDV_20250709T012158_20250709T012223_060000_rtc",
+          "date": "2025-07-09"
+        }
+      ],
+      "coverage": 1.0,
+      "medianDb": -9.235557556152344
+    }
+  ],
+  "change": [
+    {
+      "earlier": 2018,
+      "later": 2019,
+      "image": "data/radar/delta-2018-2019.webp",
+      "coverage": 1.0,
+      "medianDb": 0.11732912063598633
+    },
+    {
+      "earlier": 2018,
+      "later": 2020,
+      "image": "data/radar/delta-2018-2020.webp",
+      "coverage": 1.0,
+      "medianDb": 0.06672382354736328
+    },
+    {
+      "earlier": 2018,
+      "later": 2021,
+      "image": "data/radar/delta-2018-2021.webp",
+      "coverage": 1.0,
+      "medianDb": -0.2075204849243164
+    },
+    {
+      "earlier": 2018,
+      "later": 2022,
+      "image": "data/radar/delta-2018-2022.webp",
+      "coverage": 1.0,
+      "medianDb": 0.23182916641235352
+    },
+    {
+      "earlier": 2018,
+      "later": 2023,
+      "image": "data/radar/delta-2018-2023.webp",
+      "coverage": 1.0,
+      "medianDb": 0.036142587661743164
+    },
+    {
+      "earlier": 2018,
+      "later": 2024,
+      "image": "data/radar/delta-2018-2024.webp",
+      "coverage": 1.0,
+      "medianDb": 0.33724164962768555
+    },
+    {
+      "earlier": 2018,
+      "later": 2025,
+      "image": "data/radar/delta-2018-2025.webp",
+      "coverage": 1.0,
+      "medianDb": 0.020771503448486328
+    },
+    {
+      "earlier": 2019,
+      "later": 2020,
+      "image": "data/radar/delta-2019-2020.webp",
+      "coverage": 1.0,
+      "medianDb": -0.034207820892333984
+    },
+    {
+      "earlier": 2019,
+      "later": 2021,
+      "image": "data/radar/delta-2019-2021.webp",
+      "coverage": 1.0,
+      "medianDb": -0.3106992244720459
+    },
+    {
+      "earlier": 2019,
+      "later": 2022,
+      "image": "data/radar/delta-2019-2022.webp",
+      "coverage": 1.0,
+      "medianDb": 0.1314399242401123
+    },
+    {
+      "earlier": 2019,
+      "later": 2023,
+      "image": "data/radar/delta-2019-2023.webp",
+      "coverage": 1.0,
+      "medianDb": -0.07430839538574219
+    },
+    {
+      "earlier": 2019,
+      "later": 2024,
+      "image": "data/radar/delta-2019-2024.webp",
+      "coverage": 1.0,
+      "medianDb": 0.22426176071166992
+    },
+    {
+      "earlier": 2019,
+      "later": 2025,
+      "image": "data/radar/delta-2019-2025.webp",
+      "coverage": 1.0,
+      "medianDb": -0.09102201461791992
+    },
+    {
+      "earlier": 2020,
+      "later": 2021,
+      "image": "data/radar/delta-2020-2021.webp",
+      "coverage": 1.0,
+      "medianDb": -0.26313281059265137
+    },
+    {
+      "earlier": 2020,
+      "later": 2022,
+      "image": "data/radar/delta-2020-2022.webp",
+      "coverage": 1.0,
+      "medianDb": 0.16146183013916016
+    },
+    {
+      "earlier": 2020,
+      "later": 2023,
+      "image": "data/radar/delta-2020-2023.webp",
+      "coverage": 1.0,
+      "medianDb": -0.031116008758544922
+    },
+    {
+      "earlier": 2020,
+      "later": 2024,
+      "image": "data/radar/delta-2020-2024.webp",
+      "coverage": 1.0,
+      "medianDb": 0.2699699401855469
+    },
+    {
+      "earlier": 2020,
+      "later": 2025,
+      "image": "data/radar/delta-2020-2025.webp",
+      "coverage": 1.0,
+      "medianDb": -0.050220489501953125
+    },
+    {
+      "earlier": 2021,
+      "later": 2022,
+      "image": "data/radar/delta-2021-2022.webp",
+      "coverage": 1.0,
+      "medianDb": 0.44365882873535156
+    },
+    {
+      "earlier": 2021,
+      "later": 2023,
+      "image": "data/radar/delta-2021-2023.webp",
+      "coverage": 1.0,
+      "medianDb": 0.23958206176757812
+    },
+    {
+      "earlier": 2021,
+      "later": 2024,
+      "image": "data/radar/delta-2021-2024.webp",
+      "coverage": 1.0,
+      "medianDb": 0.5534729957580566
+    },
+    {
+      "earlier": 2021,
+      "later": 2025,
+      "image": "data/radar/delta-2021-2025.webp",
+      "coverage": 1.0,
+      "medianDb": 0.23029613494873047
+    },
+    {
+      "earlier": 2022,
+      "later": 2023,
+      "image": "data/radar/delta-2022-2023.webp",
+      "coverage": 1.0,
+      "medianDb": -0.19336938858032227
+    },
+    {
+      "earlier": 2022,
+      "later": 2024,
+      "image": "data/radar/delta-2022-2024.webp",
+      "coverage": 1.0,
+      "medianDb": 0.09811782836914062
+    },
+    {
+      "earlier": 2022,
+      "later": 2025,
+      "image": "data/radar/delta-2022-2025.webp",
+      "coverage": 1.0,
+      "medianDb": -0.21207094192504883
+    },
+    {
+      "earlier": 2023,
+      "later": 2024,
+      "image": "data/radar/delta-2023-2024.webp",
+      "coverage": 1.0,
+      "medianDb": 0.2975444793701172
+    },
+    {
+      "earlier": 2023,
+      "later": 2025,
+      "image": "data/radar/delta-2023-2025.webp",
+      "coverage": 1.0,
+      "medianDb": -0.013830184936523438
+    },
+    {
+      "earlier": 2024,
+      "later": 2025,
+      "image": "data/radar/delta-2024-2025.webp",
+      "coverage": 1.0,
+      "medianDb": -0.3093891143798828
+    }
+  ]
+}

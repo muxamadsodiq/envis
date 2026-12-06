@@ -1,0 +1,536 @@
+{
+  "schemaVersion": 1,
+  "year": 2024,
+  "sources": {
+    "siatIrrigation": {
+      "title": {
+        "uz": "Milliy statistika qo‘mitasi · Sug‘oriladigan ekin maydoni",
+        "en": "National Statistics Committee · Irrigated sown area"
+      },
+      "url": "https://siat.stat.uz/data/2760/?lang=en",
+      "indicator": "1.03.03.0074"
+    },
+    "siatApple": {
+      "title": {
+        "uz": "Milliy statistika qo‘mitasi · Olma hosili",
+        "en": "National Statistics Committee · Apple production"
+      },
+      "url": "https://siat.stat.uz/data/344/?lang=en",
+      "indicator": "1.03.03.0045"
+    },
+    "siatGrape": {
+      "title": {
+        "uz": "Milliy statistika qo‘mitasi · Uzum hosili",
+        "en": "National Statistics Committee · Grape production"
+      },
+      "url": "https://siat.stat.uz/data/412/?lang=en",
+      "indicator": "1.03.03.0067"
+    },
+    "siatWheat": {
+      "title": {
+        "uz": "Milliy statistika qo‘mitasi · Bug‘doy hosili",
+        "en": "National Statistics Committee · Wheat production"
+      },
+      "url": "https://siat.stat.uz/data/1458/?lang=en",
+      "indicator": "1.03.03.0010"
+    },
+    "siatSorghum": {
+      "title": {
+        "uz": "Milliy statistika qo‘mitasi · Oq jo‘xori hosili",
+        "en": "National Statistics Committee · Sorghum production"
+      },
+      "url": "https://siat.stat.uz/data/285/?lang=en",
+      "indicator": "1.03.03.0014"
+    },
+    "faoKc": {
+      "title": {
+        "uz": "FAO 56 · Ekin koeffitsiyentlari, 12-jadval",
+        "en": "FAO 56 · Crop coefficients, table 12"
+      },
+      "url": "https://www.fao.org/4/X0490E/x0490e0b.htm"
+    },
+    "faoSalinity": {
+      "title": {
+        "uz": "FAO 29 · Ekinlarning sho‘rga chidamliligi, 4–5-jadvallar",
+        "en": "FAO 29 · Crop salt tolerance, tables 4–5"
+      },
+      "url": "https://www.fao.org/4/T0234E/T0234E03.htm"
+    },
+    "faoWaterNeeds": {
+      "title": {
+        "uz": "FAO · Ekinlarning suvga talabi, 14-jadval",
+        "en": "FAO · Crop water needs, table 14"
+      },
+      "url": "https://www.fao.org/4/s2022e/s2022e07.htm"
+    },
+    "faoLandEvaluation": {
+      "title": {
+        "uz": "FAO · Sug‘orma dehqonchilik uchun yerni baholash",
+        "en": "FAO · Land evaluation for irrigated agriculture"
+      },
+      "url": "https://www.fao.org/land-water/land/land-governance-and-planning/land-resources-planning-toolbox/detail/land-evaluation-for-irrigated-agriculture/en"
+    },
+    "faoEcologicalBelts": {
+      "title": {
+        "uz": "FAO · O‘zbekistonning tabiiy mintaqalari",
+        "en": "FAO · Uzbekistan ecological belts"
+      },
+      "url": "https://www.fao.org/4/y8344e/y8344e0i.htm"
+    },
+    "uzOrchardGuides": {
+      "title": {
+        "uz": "Agrosanoat agentligi · Bog‘ va tokzorlar bo‘yicha hududiy qo‘llanmalar",
+        "en": "Agroindustry Agency · Regional guides for orchards and vineyards"
+      },
+      "url": "https://gov.uz/en/agrosanoat/pages/bog-lar-va-tokzorlarni-barpo-qilish-tavsiyanomalar",
+      "urlUz": "https://gov.uz/oz/agrosanoat/pages/bog-lar-va-tokzorlarni-barpo-qilish-tavsiyanomalar"
+    },
+    "waterSecurity": {
+      "title": {
+        "uz": "Jahon banki · O‘zbekistonda suv xavfsizligi bahosi",
+        "en": "World Bank · Uzbekistan General Water Security Assessment"
+      },
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099062424121035288"
+    },
+    "nasaNdvi": {
+      "title": {
+        "uz": "NASA · NDVI va o‘simlik qoplami",
+        "en": "NASA · NDVI and vegetation cover"
+      },
+      "url": "https://science.nasa.gov/earth/earth-observatory/measuring-vegetation-ndvi-evi/"
+    }
+  },
+  "crops": [
+    {
+      "id": "apple",
+      "name": {
+        "uz": "Olma",
+        "en": "Apple"
+      },
+      "requirement": {
+        "uz": "Nav va payvandtagga mos iqlim, chuqur va yaxshi drenajlangan tuproq hamda barqaror suv ta’minoti kerak.",
+        "en": "Match cultivar and rootstock to the local climate, deep well-drained soil, and reliable water supply."
+      },
+      "screeningCriteria": {
+        "climate": {
+          "uz": "Nav uchun qishki sovuq davri yetarlimi va bahorgi sovuq xavfi boshqariladimi?",
+          "en": "Does winter chilling meet the cultivar’s needs, and can spring frost risk be managed?"
+        },
+        "soil": {
+          "uz": "Ildiz qatlamining chuqurligi, drenaji, sho‘rligi va suv sifati payvandtagga mosmi?",
+          "en": "Do root-zone depth, drainage, salinity, and water quality suit the rootstock?"
+        },
+        "water": {
+          "uz": "Qurg‘oqchil yilda ham yosh daraxtlar va hosil davri uchun suv manbai yetarlimi?",
+          "en": "Is there reliable water for young trees and fruit development, including in dry years?"
+        },
+        "terrain": {
+          "uz": "Yer bog‘ barpo etish uchun ajratilganmi hamda nishablik, eroziya va sovuq havo to‘planishi tekshirilganmi?",
+          "en": "Is the land available for orchard use, with slope, erosion, and cold-air pooling checked?"
+        }
+      },
+      "water": {
+        "kcInitial": 0.45,
+        "kcMid": 0.95,
+        "kcEnd": 0.7,
+        "context": {
+          "uz": "Qator oralari o‘simlik bilan qoplanmagan, mavsumni sovuq yakunlaydigan bog‘ uchun namuna.",
+          "en": "Reference orchard without ground cover, with a season-ending frost."
+        },
+        "source": "faoKc"
+      },
+      "salinity": {
+        "rating": "sensitive",
+        "label": {
+          "uz": "Sho‘rga sezgir",
+          "en": "Salt-sensitive"
+        },
+        "eceThresholdDsM": null,
+        "source": "faoSalinity"
+      },
+      "productionSource": "siatApple"
+    },
+    {
+      "id": "grape",
+      "name": {
+        "uz": "Uzum",
+        "en": "Grape"
+      },
+      "requirement": {
+        "uz": "Xo‘raki uzum yoki mayiz navi uchun yetarli issiqlik, drenaj va suv sifati tekshiriladi.",
+        "en": "For table or raisin grapes, check growing-season warmth, drainage, and irrigation-water quality."
+      },
+      "screeningCriteria": {
+        "climate": {
+          "uz": "Nav pishishi uchun issiq davr yetarlimi va bahorgi sovuq xavfi baholanganmi?",
+          "en": "Is the warm season long enough for the cultivar to ripen, and has spring frost risk been assessed?"
+        },
+        "soil": {
+          "uz": "Drenaj, ildiz qatlamining sho‘rligi hamda sug‘orish suvidagi tuzlar payvandtagga mosmi?",
+          "en": "Do drainage, root-zone salinity, and irrigation-water salts suit the rootstock?"
+        },
+        "water": {
+          "uz": "Birinchi yillar va hosil rivojlanishi davrida suv ta’minoti yetarlimi?",
+          "en": "Is water reliably available during establishment and fruit development?"
+        },
+        "terrain": {
+          "uz": "Yer tokzor uchun ajratilganmi va nishablik hamda eroziyaga qarshi choralar tekshirilganmi?",
+          "en": "Is the land available for vineyard use, with slope and erosion controls checked?"
+        }
+      },
+      "water": {
+        "kcInitial": 0.3,
+        "kcMid": 0.85,
+        "kcEnd": 0.45,
+        "context": {
+          "uz": "Xo‘raki uzum yoki mayiz uchun FAO namunasi.",
+          "en": "FAO reference for table or raisin grapes."
+        },
+        "source": "faoKc"
+      },
+      "salinity": {
+        "rating": "moderately-sensitive",
+        "label": {
+          "uz": "Sho‘rga o‘rtacha sezgir",
+          "en": "Moderately salt-sensitive"
+        },
+        "eceThresholdDsM": 1.5,
+        "source": "faoSalinity"
+      },
+      "productionSource": "siatGrape"
+    },
+    {
+      "id": "wheat",
+      "name": {
+        "uz": "Kuzgi bug‘doy",
+        "en": "Winter wheat"
+      },
+      "requirement": {
+        "uz": "Kuzgi unib chiqish, qishlash va bahorgi don to‘lishi uchun mahalliy iqlim hamda namlik tekshiriladi.",
+        "en": "Check local climate and moisture for autumn establishment, overwintering, and spring grain filling."
+      },
+      "screeningCriteria": {
+        "climate": {
+          "uz": "Nav kuzda unib chiqishga, qishlashga va don to‘lishi davridagi haroratga mosmi?",
+          "en": "Does the variety fit autumn establishment, winter survival, and temperatures during grain filling?"
+        },
+        "soil": {
+          "uz": "Ekish qatlamining sho‘rligi unib chiqish uchun maqbulmi va tuproq yaxshi drenajlanganmi?",
+          "en": "Are seedbed salinity and drainage suitable for germination?"
+        },
+        "water": {
+          "uz": "Samarali yog‘in va tuproq namligi yetarlimi yoki zarur paytda qo‘shimcha sug‘orish suvi bormi?",
+          "en": "Do effective rain and soil moisture cover demand, or is supplemental irrigation available when needed?"
+        },
+        "terrain": {
+          "uz": "Yerdan ekin maydoni sifatida foydalanish mumkinmi va nishablikda eroziya oldi olinadimi?",
+          "en": "Is the land available for cropping, with erosion controlled on slopes?"
+        }
+      },
+      "water": {
+        "kcInitial": 0.4,
+        "kcMid": 1.15,
+        "kcEnd": 0.25,
+        "context": {
+          "uz": "Boshlang‘ich Kc muzlaydigan tuproq uchun 0,40, muzlamaydigan tuproq uchun 0,70. Yakuniy Kc terimdagi namlikka bog‘liq.",
+          "en": "Initial Kc is 0.40 for frozen soils and 0.70 for non-frozen soils. End-stage Kc depends on moisture at harvest."
+        },
+        "source": "faoKc",
+        "kcInitialRange": [
+          0.4,
+          0.7
+        ],
+        "kcEndRange": [
+          0.25,
+          0.4
+        ],
+        "indicativeSeasonalEtMm": [
+          450,
+          650
+        ],
+        "indicativeSource": "faoWaterNeeds"
+      },
+      "salinity": {
+        "rating": "moderately-tolerant",
+        "label": {
+          "uz": "Sho‘rga o‘rtacha chidamli",
+          "en": "Moderately salt-tolerant"
+        },
+        "eceThresholdDsM": 6.0,
+        "source": "faoSalinity"
+      },
+      "productionSource": "siatWheat",
+      "productionNote": {
+        "uz": "SIAT hajmi barcha bug‘doy turlarini qamrab oladi.",
+        "en": "The SIAT figure includes all wheat production."
+      }
+    },
+    {
+      "id": "sorghum",
+      "name": {
+        "uz": "Oq jo‘xori",
+        "en": "Grain sorghum"
+      },
+      "requirement": {
+        "uz": "Issiq mavsumda yetishtiriladigan qurg‘oqchilikka chidamli don ekini. Unib chiqish va gullash davrida namlik muhim.",
+        "en": "A drought-tolerant warm-season grain. Moisture during establishment and flowering matters."
+      },
+      "screeningCriteria": {
+        "climate": {
+          "uz": "Ekish va don pishishi uchun yetarli iliq, sovuqsiz davr bormi?",
+          "en": "Is there a warm, frost-free window long enough for planting and grain maturation?"
+        },
+        "soil": {
+          "uz": "Ildiz qatlami, drenaj va sho‘rlik tanlangan navga mosmi?",
+          "en": "Do rooting depth, drainage, and salinity fit the selected variety?"
+        },
+        "water": {
+          "uz": "Unib chiqish va gullash davrida yog‘in, tuproq namligi yoki qo‘shimcha suv yetarlimi?",
+          "en": "Will rain, stored soil moisture, or supplemental water cover establishment and flowering?"
+        },
+        "terrain": {
+          "uz": "Yer ekin uchun ajratilganmi va shamol hamda suv eroziyasi xavfi boshqariladimi?",
+          "en": "Is the land available for cropping, with wind and water erosion managed?"
+        }
+      },
+      "water": {
+        "kcInitial": 0.3,
+        "kcMid": 1.1,
+        "kcEnd": 0.55,
+        "context": {
+          "uz": "Don uchun o‘stiriladigan oq jo‘xorining mavsum o‘rtasidagi Kc oralig‘i 1,00–1,10.",
+          "en": "Midseason Kc for grain sorghum is 1.00–1.10."
+        },
+        "source": "faoKc",
+        "kcMidRange": [
+          1.0,
+          1.1
+        ],
+        "indicativeSeasonalEtMm": [
+          450,
+          650
+        ],
+        "indicativeSource": "faoWaterNeeds"
+      },
+      "salinity": {
+        "rating": "moderately-tolerant",
+        "label": {
+          "uz": "Sho‘rga o‘rtacha chidamli",
+          "en": "Moderately salt-tolerant"
+        },
+        "eceThresholdDsM": 6.8,
+        "source": "faoSalinity"
+      },
+      "productionSource": "siatSorghum"
+    }
+  ],
+  "regions": {
+    "UZ-QR": {
+      "irrigatedSownHa": 268306,
+      "productionKt": {
+        "apple": 42.7,
+        "grape": 14.4,
+        "wheat": 205.0,
+        "sorghum": 28.0
+      }
+    },
+    "UZ-AN": {
+      "irrigatedSownHa": 208462,
+      "productionKt": {
+        "apple": 291.8,
+        "grape": 83.7,
+        "wheat": 537.9,
+        "sorghum": 0.01
+      }
+    },
+    "UZ-BU": {
+      "irrigatedSownHa": 250500,
+      "productionKt": {
+        "apple": 129.7,
+        "grape": 232.4,
+        "wheat": 498.2,
+        "sorghum": 0.5
+      }
+    },
+    "UZ-JI": {
+      "irrigatedSownHa": 220156,
+      "productionKt": {
+        "apple": 65.9,
+        "grape": 33.0,
+        "wheat": 524.1,
+        "sorghum": 0.01
+      }
+    },
+    "UZ-QA": {
+      "irrigatedSownHa": 353047,
+      "productionKt": {
+        "apple": 120.0,
+        "grape": 122.1,
+        "wheat": 795.7,
+        "sorghum": 0.1
+      }
+    },
+    "UZ-NW": {
+      "irrigatedSownHa": 86542,
+      "productionKt": {
+        "apple": 50.4,
+        "grape": 90.6,
+        "wheat": 224.2,
+        "sorghum": 0.01
+      }
+    },
+    "UZ-NG": {
+      "irrigatedSownHa": 190794,
+      "productionKt": {
+        "apple": 189.8,
+        "grape": 160.8,
+        "wheat": 507.6,
+        "sorghum": 0.01
+      }
+    },
+    "UZ-SA": {
+      "irrigatedSownHa": 269728,
+      "productionKt": {
+        "apple": 245.4,
+        "grape": 663.7,
+        "wheat": 729.6,
+        "sorghum": 0.01
+      }
+    },
+    "UZ-SU": {
+      "irrigatedSownHa": 213178,
+      "productionKt": {
+        "apple": 83.2,
+        "grape": 91.1,
+        "wheat": 653.6,
+        "sorghum": 0.2
+      }
+    },
+    "UZ-SI": {
+      "irrigatedSownHa": 209601,
+      "productionKt": {
+        "apple": 23.2,
+        "grape": 15.5,
+        "wheat": 392.6,
+        "sorghum": 0.0
+      }
+    },
+    "UZ-TO": {
+      "irrigatedSownHa": 280068,
+      "productionKt": {
+        "apple": 66.8,
+        "grape": 94.9,
+        "wheat": 513.5,
+        "sorghum": 0.5
+      }
+    },
+    "UZ-FA": {
+      "irrigatedSownHa": 252588,
+      "productionKt": {
+        "apple": 95.9,
+        "grape": 189.5,
+        "wheat": 754.4,
+        "sorghum": 0.1
+      }
+    },
+    "UZ-XO": {
+      "irrigatedSownHa": 205415,
+      "productionKt": {
+        "apple": 99.1,
+        "grape": 51.5,
+        "wheat": 393.0,
+        "sorghum": 0.0
+      }
+    },
+    "UZ-TK": {
+      "irrigatedSownHa": 451,
+      "productionKt": {
+        "apple": 0.6,
+        "grape": 0.0,
+        "wheat": 0.0,
+        "sorghum": 0.0
+      }
+    }
+  },
+  "regionalEvidence": {
+    "irrigationSource": "siatIrrigation",
+    "interpretation": {
+      "uz": "Viloyat bo‘yicha hosil hajmi va sug‘orilgan ekin maydoni. Uchastka uchun mavjud suv hajmini va ekin mosligini alohida tekshiring.",
+      "en": "Regional crop production and irrigated sown area. Verify the water available to a parcel and its crop suitability separately."
+    }
+  },
+  "status": {
+    "suitable": {
+      "name": {
+        "uz": "Dastlab mos",
+        "en": "Provisionally suitable"
+      },
+      "description": {
+        "uz": "To‘rtta mezon ham kiritilgan dalillar bilan tasdiqlangan.",
+        "en": "The supplied evidence supports all four criteria."
+      }
+    },
+    "conditional": {
+      "name": {
+        "uz": "Shartli mos",
+        "en": "Conditionally suitable"
+      },
+      "description": {
+        "uz": "Barcha mezonlar baholangan. Kamida bittasi bo‘yicha qo‘shimcha chora zarur.",
+        "en": "All factors were assessed. At least one requires mitigation."
+      }
+    },
+    "unsuitable": {
+      "name": {
+        "uz": "Mos kelmaydi",
+        "en": "Unsuitable under stated conditions"
+      },
+      "description": {
+        "uz": "Kiritilgan dalillarga ko‘ra kamida bitta asosiy talab bajarilmaydi.",
+        "en": "The supplied evidence identifies at least one unmet essential requirement."
+      }
+    },
+    "unknown": {
+      "name": {
+        "uz": "Dalil yetarli emas",
+        "en": "Insufficient evidence"
+      },
+      "description": {
+        "uz": "Iqlim, tuproq, suv va yer holati bo‘yicha mahalliy dalillar kerak.",
+        "en": "Site evidence is needed for climate, soil, water, and terrain."
+      }
+    }
+  },
+  "landTypes": {
+    "desert": {
+      "name": {
+        "uz": "Cho‘l",
+        "en": "Desert"
+      },
+      "precipitationMmPerYear": [
+        100,
+        250
+      ],
+      "description": {
+        "uz": "Cho‘l mintaqasida suv manbai, sho‘rlanish, drenaj, shamol eroziyasi va yerdan foydalanish holatini tekshiring. Tabiiy cho‘l va yaylovlar ham ekranda past NDVI ko‘rsatishi mumkin.",
+        "en": "Check dependable water, salinity, drainage, wind erosion, and existing land use. Natural desert and rangeland can also have low NDVI."
+      },
+      "source": "faoEcologicalBelts"
+    },
+    "foothill": {
+      "name": {
+        "uz": "Tog‘oldi",
+        "en": "Foothill"
+      },
+      "precipitationMmPerYear": [
+        200,
+        545
+      ],
+      "description": {
+        "uz": "Adir mintaqasida nishablik va eroziya, tuproq chuqurligi, sovuq havo to‘planishi hamda quruq mavsumda suv ta’minotini tekshiring.",
+        "en": "In the adyr foothill belt, check slope and erosion, soil depth, cold-air pooling, and dry-season water availability."
+      },
+      "source": "faoEcologicalBelts"
+    }
+  }
+}

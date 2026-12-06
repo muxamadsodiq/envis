@@ -1,0 +1,309 @@
+{
+  "year": 2026,
+  "checkedAt": "2026-12-06T02:54:37.257873+00:00",
+  "season": "April–September 2026",
+  "label": "Crop activity · Bo‘stonliq",
+  "bounds": [
+    69.53718810176596,
+    41.18778681295388,
+    71.19776255760581,
+    42.2805278599388
+  ],
+  "districtBounds": [
+    69.53800894213215,
+    41.1995650623182,
+    71.2611379437369,
+    42.28817293833202
+  ],
+  "overlay": "data/crop-activity/2026-a4d0238a7aef.webp",
+  "raster": "data/crop-activity/2026-a4d0238a7aef.tif",
+  "classes": [
+    {
+      "code": 1,
+      "color": "#238448",
+      "label": "Crop activity detected",
+      "hectares": 17343.63
+    },
+    {
+      "code": 2,
+      "color": "#dfa638",
+      "label": "No seasonal crop signal detected",
+      "hectares": 2851.56
+    },
+    {
+      "code": 3,
+      "color": "#8a98a5",
+      "label": "Insufficient clear observations",
+      "hectares": 925.92
+    }
+  ],
+  "source": "Copernicus Sentinel-2 L2A via Earth Search",
+  "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a",
+  "referenceUrl": "https://esa-worldcover.org/en/data-access",
+  "referenceScenes": [
+    "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N39E069_Map.tif",
+    "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N42E069_Map.tif"
+  ],
+  "observations": [
+    {
+      "months": [
+        4,
+        5
+      ],
+      "dates": [
+        {
+          "date": "2026-04-10",
+          "scene_ids": [
+            "S2B_T42TXL_20260410T061048_L2A"
+          ]
+        },
+        {
+          "date": "2026-04-13",
+          "scene_ids": [
+            "S2B_T42TWL_20260413T062336_L2A",
+            "S2B_T42TWM_20260413T062336_L2A"
+          ]
+        },
+        {
+          "date": "2026-04-20",
+          "scene_ids": [
+            "S2B_T42TXL_20260420T060811_L2A",
+            "S2B_T42TXM_20260420T060811_L2A"
+          ]
+        },
+        {
+          "date": "2026-04-25",
+          "scene_ids": [
+            "S2C_T42TWL_20260425T061525_L2A",
+            "S2C_T42TXL_20260425T061525_L2A",
+            "S2C_T42TWM_20260425T061525_L2A"
+          ]
+        },
+        {
+          "date": "2026-04-28",
+          "scene_ids": [
+            "S2C_T42TWL_20260428T062554_L2A",
+            "S2C_T42TWM_20260428T062554_L2A"
+          ]
+        },
+        {
+          "date": "2026-05-05",
+          "scene_ids": [
+            "S2C_T42TWM_20260505T061250_L2A"
+          ]
+        },
+        {
+          "date": "2026-05-07",
+          "scene_ids": [
+            "S2A_T42TXL_20260507T061301_L2A"
+          ]
+        },
+        {
+          "date": "2026-05-13",
+          "scene_ids": [
+            "S2B_T42TWL_20260513T062447_L2A",
+            "S2B_T42TWM_20260513T062447_L2A"
+          ]
+        },
+        {
+          "date": "2026-05-15",
+          "scene_ids": [
+            "S2C_T42TWL_20260515T060742_L2A",
+            "S2C_T42TXM_20260515T060742_L2A",
+            "S2C_T42TXL_20260515T060742_L2A"
+          ]
+        },
+        {
+          "date": "2026-05-20",
+          "scene_ids": [
+            "S2B_T42TWL_20260520T061715_L2A",
+            "S2B_T42TWM_20260520T061715_L2A"
+          ]
+        },
+        {
+          "date": "2026-05-30",
+          "scene_ids": [
+            "S2B_T42TXL_20260530T061523_L2A"
+          ]
+        }
+      ]
+    },
+    {
+      "months": [
+        6,
+        7
+      ],
+      "dates": [
+        {
+          "date": "2026-06-07",
+          "scene_ids": [
+            "S2C_T42TWM_20260607T062132_L2A"
+          ]
+        },
+        {
+          "date": "2026-06-12",
+          "scene_ids": [
+            "S2B_T42TWL_20260612T062311_L2A",
+            "S2B_T42TWM_20260612T062311_L2A"
+          ]
+        },
+        {
+          "date": "2026-06-16",
+          "scene_ids": [
+            "S2A_T42TWL_20260616T061304_L2A",
+            "S2A_T42TXL_20260616T061304_L2A"
+          ]
+        },
+        {
+          "date": "2026-06-22",
+          "scene_ids": [
+            "S2B_T42TWM_20260622T062649_L2A"
+          ]
+        },
+        {
+          "date": "2026-06-24",
+          "scene_ids": [
+            "S2C_T42TXL_20260624T061701_L2A"
+          ]
+        },
+        {
+          "date": "2026-06-29",
+          "scene_ids": [
+            "S2B_T42TXL_20260629T061526_L2A"
+          ]
+        },
+        {
+          "date": "2026-07-06",
+          "scene_ids": [
+            "S2A_T42TXL_20260706T061304_L2A"
+          ]
+        },
+        {
+          "date": "2026-07-17",
+          "scene_ids": [
+            "S2C_T42TWL_20260717T062532_L2A",
+            "S2C_T42TWM_20260717T062532_L2A"
+          ]
+        },
+        {
+          "date": "2026-07-19",
+          "scene_ids": [
+            "S2A_T42TWL_20260719T062316_L2A",
+            "S2A_T42TWM_20260719T062316_L2A"
+          ]
+        },
+        {
+          "date": "2026-07-26",
+          "scene_ids": [
+            "S2A_T42TXL_20260726T061433_L2A",
+            "S2A_T42TWM_20260726T061433_L2A"
+          ]
+        },
+        {
+          "date": "2026-07-27",
+          "scene_ids": [
+            "S2C_T42TWL_20260727T062413_L2A"
+          ]
+        },
+        {
+          "date": "2026-07-29",
+          "scene_ids": [
+            "S2B_T42TXL_20260729T061004_L2A"
+          ]
+        }
+      ]
+    },
+    {
+      "months": [
+        8,
+        9
+      ],
+      "dates": [
+        {
+          "date": "2026-08-01",
+          "scene_ids": [
+            "S2B_T42TWL_20260801T062459_L2A",
+            "S2B_T42TWM_20260801T062459_L2A"
+          ]
+        },
+        {
+          "date": "2026-08-13",
+          "scene_ids": [
+            "S2C_T42TXL_20260813T061327_L2A"
+          ]
+        },
+        {
+          "date": "2026-08-18",
+          "scene_ids": [
+            "S2B_T42TXL_20260818T060920_L2A"
+          ]
+        },
+        {
+          "date": "2026-08-21",
+          "scene_ids": [
+            "S2B_T42TWL_20260821T062614_L2A",
+            "S2B_T42TWM_20260821T062614_L2A"
+          ]
+        },
+        {
+          "date": "2026-08-26",
+          "scene_ids": [
+            "S2C_T42TWL_20260826T062604_L2A"
+          ]
+        },
+        {
+          "date": "2026-08-28",
+          "scene_ids": [
+            "S2B_T42TWM_20260828T061640_L2A",
+            "S2B_T42TXL_20260828T061640_L2A"
+          ]
+        },
+        {
+          "date": "2026-09-07",
+          "scene_ids": [
+            "S2B_T42TXL_20260907T061448_L2A"
+          ]
+        },
+        {
+          "date": "2026-09-12",
+          "scene_ids": [
+            "S2C_T42TXL_20260912T060946_L2A"
+          ]
+        },
+        {
+          "date": "2026-09-15",
+          "scene_ids": [
+            "S2C_T42TWL_20260915T062558_L2A",
+            "S2C_T42TWM_20260915T062558_L2A"
+          ]
+        },
+        {
+          "date": "2026-09-17",
+          "scene_ids": [
+            "S2A_T42TWL_20260917T062312_L2A",
+            "S2A_T42TWM_20260917T062312_L2A"
+          ]
+        },
+        {
+          "date": "2026-09-22",
+          "scene_ids": [
+            "S2C_T42TWM_20260922T060949_L2A",
+            "S2C_T42TXL_20260922T060949_L2A"
+          ]
+        },
+        {
+          "date": "2026-09-25",
+          "scene_ids": [
+            "S2C_T42TWL_20260925T061825_L2A"
+          ]
+        }
+      ]
+    }
+  ],
+  "gridMeters": 30,
+  "minimumClearDatesPerPeriod": 2,
+  "minimumPeakNdvi": 0.45,
+  "minimumSeasonalNdviRange": 0.18,
+  "description": "Rule-based activity screen within ESA WorldCover 2021 cropland. Yellow indicates no qualifying seasonal NDVI signal. Land use and crop type require separate evidence.",
+  "method": "Sentinel-2 red and near-infrared 20 m overviews supply NDVI medians for April–May, June–July and August–September on a 30 m grid. Each period requires two distinct clear dates (SCL vegetation or bare ground). A seasonal signal requires peak NDVI ≥ 0.45 and a range ≥ 0.18. Transparent areas are outside the reference cropland mask."
+}

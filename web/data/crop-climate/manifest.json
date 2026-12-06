@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "source": "TerraClimate v1.1 · Climatology Lab",
+  "sourceUrl": "https://www.climatologylab.org/terraclimate.html",
+  "sourceAttribution": "John T. Abatzoglou, Katherine C. Hegewisch, Chao Yin and Dmitri A. Kalashnikov · TerraClimate v1.1",
+  "sourceLicense": "CC BY 4.0",
+  "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "method": "Mean of eight April–September totals of native TerraClimate def. Climatic water deficit is reference evapotranspiration minus modeled actual evapotranspiration. Map colors mark national grid-cell thirds and describe relative climatic water deficit. Crop irrigation requirements, allocated supply, and parcel suitability require separate evidence.",
+  "methodUz": "TerraClimate def ko‘rsatkichining 2018–2025-yillardagi sakkizta aprel–sentabr yig‘indisi o‘rtachasi. Iqlimiy suv tanqisligi — etalon evapotranspiratsiya va modellashtirilgan haqiqiy evapotranspiratsiya farqi. Ranglar mamlakat kataklarining uchta nisbiy guruhini ko‘rsatadi. Ekinning sug‘orish ehtiyoji, suv ajratmasi va uchastkaning mosligi alohida baholanadi.",
+  "yearStart": 2018,
+  "yearEnd": 2025,
+  "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sourceRequests": [
+    "https://www.reacchpna.org/thredds/ncss/grid/TERRACLIMATE_ALL/data/TerraClimate_def_2018.nc?var=def&north=46&south=36.9&west=55.8&east=73.3&time_start=2018-04-01T00%3A00%3A00Z&time_end=2018-09-30T23%3A59%3A59Z&accept=netcdf",
+    "https://www.reacchpna.org/thredds/ncss/grid/TERRACLIMATE_ALL/data/TerraClimate_def_2019.nc?var=def&north=46&south=36.9&west=55.8&east=73.3&time_start=2019-04-01T00%3A00%3A00Z&time_end=2019-09-30T23%3A59%3A59Z&accept=netcdf",
+    "https://www.reacchpna.org/thredds/ncss/grid/TERRACLIMATE_ALL/data/TerraClimate_def_2020.nc?var=def&north=46&south=36.9&west=55.8&east=73.3&time_start=2020-04-01T00%3A00%3A00Z&time_end=2020-09-30T23%3A59%3A59Z&accept=netcdf",
+    "https://www.reacchpna.org/thredds/ncss/grid/TERRACLIMATE_ALL/data/TerraClimate_def_2021.nc?var=def&north=46&south=36.9&west=55.8&east=73.3&time_start=2021-04-01T00%3A00%3A00Z&time_end=2021-09-30T23%3A59%3A59Z&accept=netcdf",
+    "https://www.reacchpna.org/thredds/ncss/grid/TERRACLIMATE_ALL/data/TerraClimate_def_2022.nc?var=def&north=46&south=36.9&west=55.8&east=73.3&time_start=2022-04-01T00%3A00%3A00Z&time_end=2022-09-30T23%3A59%3A59Z&accept=netcdf",
+    "https://www.reacchpna.org/thredds/ncss/grid/TERRACLIMATE_ALL/data/TerraClimate_def_2023.nc?var=def&north=46&south=36.9&west=55.8&east=73.3&time_start=2023-04-01T00%3A00%3A00Z&time_end=2023-09-30T23%3A59%3A59Z&accept=netcdf",
+    "https://www.reacchpna.org/thredds/ncss/grid/TERRACLIMATE_ALL/data/TerraClimate_def_2024.nc?var=def&north=46&south=36.9&west=55.8&east=73.3&time_start=2024-04-01T00%3A00%3A00Z&time_end=2024-09-30T23%3A59%3A59Z&accept=netcdf",
+    "https://www.reacchpna.org/thredds/ncss/grid/TERRACLIMATE_ALL/data/TerraClimate_def_2025.nc?var=def&north=46&south=36.9&west=55.8&east=73.3&time_start=2025-04-01T00%3A00%3A00Z&time_end=2025-09-30T23%3A59%3A59Z&accept=netcdf"
+  ],
+  "validCells": 43232,
+  "nationalRangeMm": [
+    10.9,
+    1565.7
+  ],
+  "regions": {
+    "UZ-AN": {
+      "meanMm": 731.1,
+      "validCells": 411
+    },
+    "UZ-NG": {
+      "meanMm": 657.7,
+      "validCells": 709
+    },
+    "UZ-FA": {
+      "meanMm": 843.8,
+      "validCells": 644
+    },
+    "UZ-QR": {
+      "meanMm": 1169.5,
+      "validCells": 16330
+    },
+    "UZ-XO": {
+      "meanMm": 1214.0,
+      "validCells": 651
+    },
+    "UZ-NW": {
+      "meanMm": 1231.2,
+      "validCells": 10746
+    },
+    "UZ-SU": {
+      "meanMm": 831.5,
+      "validCells": 1812
+    },
+    "UZ-SA": {
+      "meanMm": 958.7,
+      "validCells": 1565
+    },
+    "UZ-TO": {
+      "meanMm": 497.7,
+      "validCells": 1462
+    },
+    "UZ-SI": {
+      "meanMm": 980.9,
+      "validCells": 410
+    },
+    "UZ-JI": {
+      "meanMm": 827.6,
+      "validCells": 2004
+    },
+    "UZ-BU": {
+      "meanMm": 1416.1,
+      "validCells": 3760
+    },
+    "UZ-QA": {
+      "meanMm": 951.9,
+      "validCells": 2691
+    },
+    "UZ-TK": {
+      "meanMm": 614.0,
+      "validCells": 37
+    }
+  },
+  "layer": {
+    "label": "Seasonal climatic water deficit",
+    "labelUz": "Mavsumiy iqlimiy suv tanqisligi",
+    "bounds": [
+      55.799861111111966,
+      36.90419809271518,
+      73.34948350930924,
+      46.033194444333326
+    ],
+    "overlay": "data/crop-climate/water-deficit.webp",
+    "overlayCrs": "EPSG:3857",
+    "classes": [
+      {
+        "label": "Lower · < 1104.5 mm",
+        "labelUz": "Nisbatan past · < 1104.5 mm",
+        "color": "#4e8fc8",
+        "maximumExclusiveMm": 1104.5
+      },
+      {
+        "label": "Middle · 1104.5 to < 1240.1 mm",
+        "labelUz": "O‘rtacha · 1104.5 dan < 1240.1 mm",
+        "color": "#e4af50",
+        "minimumInclusiveMm": 1104.5,
+        "maximumExclusiveMm": 1240.1
+      },
+      {
+        "label": "Higher · ≥ 1240.1 mm",
+        "labelUz": "Nisbatan yuqori · ≥ 1240.1 mm",
+        "color": "#ba5549",
+        "minimumInclusiveMm": 1240.1
+      }
+    ],
+    "units": "mm",
+    "grid": {
+      "bounds": [
+        55.799861111111966,
+        36.89986111100001,
+        73.3331944444453,
+        46.03319444433333
+      ],
+      "width": 526,
+      "height": 274,
+      "values": "data/crop-climate/values.json"
+    },
+    "raster": "data/crop-climate/water-deficit.tif"
+  }
+}

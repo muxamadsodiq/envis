@@ -1,0 +1,70 @@
+[
+  {
+    "id": "chotqol-fire-2025",
+    "name": "Chotqol",
+    "date": "2025-07-31",
+    "longitude": 70.10387,
+    "latitude": 41.54375,
+    "bounds": [
+      70.09758179301116,
+      41.539043423106726,
+      70.11015820698884,
+      41.54845623433643
+    ],
+    "deltaNbr": 0.508,
+    "firms": {
+      "distance_m": 101.36,
+      "date": "2025-07-31",
+      "day_offset": 0,
+      "source": "viirs-snpp_2025_Uzbekistan.csv",
+      "longitude": 70.10471,
+      "latitude": 41.54441
+    },
+    "prediction": "fire",
+    "source": "https://gov.uz/oz/urmon/news/view/74435",
+    "before": {
+      "date": "2025-07-29",
+      "image": "chotqol-fire-2025-before.webp",
+      "scene": "S2C_T42TWM_20250729T060804_L2A"
+    },
+    "after": {
+      "date": "2025-08-03",
+      "image": "chotqol-fire-2025-after.webp",
+      "scene": "S2B_T42TWM_20250803T060638_L2A"
+    }
+  },
+  {
+    "id": "burchmulla-fire-2019",
+    "name": "Burchmulla",
+    "date": "2019-10-21",
+    "longitude": 70.00691,
+    "latitude": 41.64568,
+    "bounds": [
+      70.00062179301116,
+      41.640980849476925,
+      70.01319820698885,
+      41.65037880782061
+    ],
+    "deltaNbr": 0.312,
+    "firms": {
+      "distance_m": 180.73,
+      "date": "2019-10-21",
+      "day_offset": 0,
+      "source": "viirs-jpss1_2019_Uzbekistan.csv",
+      "longitude": 70.009,
+      "latitude": 41.64613
+    },
+    "prediction": "fire",
+    "source": "https://daryo.uz/2019/10/22/burchmullo-ormonidagi-ochiq-maydonda-yongin-sodir-boldi/",
+    "before": {
+      "date": "2019-10-19",
+      "image": "burchmulla-fire-2019-before.webp",
+      "scene": "S2A_T42TWM_20191019T061701_L2A"
+    },
+    "after": {
+      "date": "2019-10-24",
+      "image": "burchmulla-fire-2019-after.webp",
+      "scene": "S2B_T42TWM_20191024T061456_L2A"
+    }
+  }
+]

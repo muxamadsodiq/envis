@@ -1,0 +1,37 @@
+{
+  "scope": "Fixed Chimgan\u2013Chorvoq evidence target",
+  "bbox": [
+    70.0,
+    41.52,
+    70.012,
+    41.529
+  ],
+  "sourceCatalogue": "https://earth-search.aws.element84.com/v1/search",
+  "sourceCollection": "sentinel-2-c1-l2a",
+  "checkedAt": "2026-12-05T19:10:50.361684+00:00",
+  "queryEndDate": "2026-12-06",
+  "queryStartDate": "2026-11-06",
+  "status": "insufficient_clear_observation",
+  "observationDate": "2026-12-04",
+  "sceneIds": [
+    "S2C_T42TWM_20261204T062231_L2A",
+    "S2C_T42TWL_20261204T062231_L2A"
+  ],
+  "clearPixelCoveragePercent": 0.0,
+  "ndviMedian": null,
+  "gridMetres": 20,
+  "interpretation": "Single-date quality-masked NDVI in this fixed small target only; no district-wide change or forest-loss conclusion.",
+  "observationAgeDays": 2,
+  "sceneCloudPercent": [
+    99.963546,
+    99.993712
+  ],
+  "totalPixels": 2601,
+  "clearSclClasses": [
+    4,
+    5,
+    6
+  ],
+  "validPixels": 0,
+  "boundsAreaKm2": 1.0238
+}

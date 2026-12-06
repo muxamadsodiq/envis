@@ -1,0 +1,99 @@
+{
+  "scope": "Chimgan\u2013Chorvoq pilot",
+  "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "tiles": [
+    {
+      "id": "576000_4592640",
+      "bounds": [
+        69.9103255899763,
+        41.48099233015046,
+        70.00337641692506,
+        41.55093579106554
+      ],
+      "frames": {
+        "2018": {
+          "cover": "data/model/576000_4592640-2018-cover.webp"
+        },
+        "2019": {
+          "cover": "data/model/576000_4592640-2019-cover.webp",
+          "loss": "data/model/576000_4592640-2019-loss.webp"
+        },
+        "2020": {
+          "cover": "data/model/576000_4592640-2020-cover.webp",
+          "loss": "data/model/576000_4592640-2020-loss.webp"
+        },
+        "2021": {
+          "cover": "data/model/576000_4592640-2021-cover.webp",
+          "loss": "data/model/576000_4592640-2021-loss.webp"
+        },
+        "2022": {
+          "cover": "data/model/576000_4592640-2022-cover.webp",
+          "loss": "data/model/576000_4592640-2022-loss.webp"
+        },
+        "2023": {
+          "cover": "data/model/576000_4592640-2023-cover.webp",
+          "loss": "data/model/576000_4592640-2023-loss.webp"
+        },
+        "2024": {
+          "cover": "data/model/576000_4592640-2024-cover.webp",
+          "loss": "data/model/576000_4592640-2024-loss.webp"
+        },
+        "2025": {
+          "cover": "data/model/576000_4592640-2025-cover.webp",
+          "loss": "data/model/576000_4592640-2025-loss.webp"
+        }
+      }
+    },
+    {
+      "id": "583680_4592640",
+      "bounds": [
+        70.00230348615312,
+        41.48013662456245,
+        70.0954721321841,
+        41.55016917611457
+      ],
+      "frames": {
+        "2018": {
+          "cover": "data/model/583680_4592640-2018-cover.webp"
+        },
+        "2019": {
+          "cover": "data/model/583680_4592640-2019-cover.webp",
+          "loss": "data/model/583680_4592640-2019-loss.webp"
+        },
+        "2020": {
+          "cover": "data/model/583680_4592640-2020-cover.webp",
+          "loss": "data/model/583680_4592640-2020-loss.webp"
+        },
+        "2021": {
+          "cover": "data/model/583680_4592640-2021-cover.webp",
+          "loss": "data/model/583680_4592640-2021-loss.webp"
+        },
+        "2022": {
+          "cover": "data/model/583680_4592640-2022-cover.webp",
+          "loss": "data/model/583680_4592640-2022-loss.webp"
+        },
+        "2023": {
+          "cover": "data/model/583680_4592640-2023-cover.webp",
+          "loss": "data/model/583680_4592640-2023-loss.webp"
+        },
+        "2024": {
+          "cover": "data/model/583680_4592640-2024-cover.webp",
+          "loss": "data/model/583680_4592640-2024-loss.webp"
+        },
+        "2025": {
+          "cover": "data/model/583680_4592640-2025-cover.webp",
+          "loss": "data/model/583680_4592640-2025-loss.webp"
+        }
+      }
+    }
+  ]
+}

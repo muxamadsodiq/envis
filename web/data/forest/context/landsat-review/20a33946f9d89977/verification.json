@@ -1,0 +1,22 @@
+{
+  "districtGeneration": "2026-12-05T21:46:17.099886+00:00",
+  "pairedCoveragePercent": 97.2,
+  "sourceManifestSha256": "51731e2b742d2a8da8f50f3eb6f5bb47fdbaf514fba710d63fb1b3ee0ebb2199",
+  "pointSampleSha256": "20a33946f9d89977a4f3a9ad361754e8d43531cb344dbc535575765481f1fc5a",
+  "kitManifestSha256": "860b0adc86e0b450b9b864c614da4ffd17db00111c0d7a2bd8ffdd7324409d14",
+  "selectionSha256": "bb650058be344c12183f098c0701cc3c268443d8c7673791270d5aca39312613",
+  "catalogSha256": {
+    "2018": "16dc2ba6700c3cd26fe82ffefb0e8a5da1bb74487fbaeec0f34a96d6c4908261",
+    "2025": "9461a3e7e923bc6272e2ccaac7155f58cb9650316c022112af1c01822739a4f0"
+  },
+  "counts": {
+    "points": 80,
+    "expectedObservations": 320,
+    "availableObservations": 320,
+    "qualityReady": 46
+  },
+  "uniqueTierOneScenes": 11,
+  "pointLabelsAssigned": 0,
+  "qualityVerifiedFromNativeChips": true,
+  "verifiedAgainstCurrentPublicRelease": true
+}

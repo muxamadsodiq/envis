@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "status": "completed",
+  "scope": "New northern Bo‘stonliq geographic holdout",
+  "decision": "retain-published",
+  "evaluation": "Agreement with mapped weak labels",
+  "protocol": "Frozen candidates and issued thresholds evaluated on new 2 km blocks after model selection.",
+  "imagery": "July–August Sentinel-2 surface reflectance with at least two clear acquisition dates.",
+  "calibrationScope": "Weak labels on development blocks. Calibrated scores remain conditional on that data.",
+  "limitations": [
+    "The loss sample includes only pixels mapped as trees in the previous year.",
+    "One western tile accounts for 7,178 of 7,179 loss records, even though three imagery tiles were screened.",
+    "These metrics give partial Bo‘stonliq transfer evidence. Independent before-and-after review remains pending."
+  ],
+  "manualValidation": {
+    "status": "pending",
+    "reviewed": 0,
+    "minimum": 50
+  },
+  "cover": {
+    "reference": "ESA WorldCover 2021 v200 tree-cover class",
+    "referenceUrl": "https://esa-worldcover.org/en/data-access",
+    "targetYears": [
+      2021
+    ],
+    "imageryYears": [
+      2021
+    ],
+    "spatialBlocks": 64,
+    "imageryTilesScreened": 3,
+    "tilesContributingSamples": 3,
+    "disjointFromDevelopmentAndOriginalTest": true,
+    "n": 87170,
+    "published": {
+      "n": 87170,
+      "positives": 6657,
+      "negatives": 80513,
+      "tp": 4206,
+      "fp": 834,
+      "fn": 2451,
+      "tn": 79679,
+      "precision": 0.834524,
+      "recall": 0.631816,
+      "f1": 0.719159,
+      "average_precision": 0.834876,
+      "brier": 0.026974,
+      "accuracy": 0.962315
+    },
+    "retrained": {
+      "n": 87170,
+      "positives": 6657,
+      "negatives": 80513,
+      "tp": 3986,
+      "fp": 558,
+      "fn": 2671,
+      "tn": 79955,
+      "precision": 0.877201,
+      "recall": 0.598768,
+      "f1": 0.711722,
+      "average_precision": 0.855454,
+      "brier": 0.034219,
+      "accuracy": 0.962957
+    },
+    "pairedF1Difference95": [
+      -0.034694,
+      0.014104
+    ]
+  },
+  "loss": {
+    "reference": "Esri and Impact Observatory annual 10 m tree-to-non-tree transitions",
+    "referenceUrl": "https://livingatlas.arcgis.com/landcover/",
+    "targetYears": [
+      2024,
+      2025
+    ],
+    "imageryYears": [
+      2023,
+      2024,
+      2025
+    ],
+    "spatialBlocks": 18,
+    "imageryTilesScreened": 3,
+    "tilesContributingSamples": 2,
+    "disjointFromDevelopmentAndOriginalTest": true,
+    "n": 7179,
+    "published": {
+      "n": 7179,
+      "positives": 947,
+      "negatives": 6232,
+      "tp": 532,
+      "fp": 2081,
+      "fn": 415,
+      "tn": 4151,
+      "precision": 0.203597,
+      "recall": 0.561774,
+      "f1": 0.298876,
+      "average_precision": 0.265755,
+      "brier": 0.210274,
+      "accuracy": 0.652319
+    },
+    "retrained": {
+      "n": 7179,
+      "positives": 947,
+      "negatives": 6232,
+      "tp": 570,
+      "fp": 2692,
+      "fn": 377,
+      "tn": 3540,
+      "precision": 0.174739,
+      "recall": 0.601901,
+      "f1": 0.270848,
+      "average_precision": 0.206418,
+      "brier": 0.132657,
+      "accuracy": 0.572503
+    },
+    "pairedF1Difference95": [
+      -0.056777,
+      -0.002463
+    ],
+    "byYear": {
+      "2024": {
+        "published": {
+          "n": 3754,
+          "positives": 434,
+          "negatives": 3320,
+          "tp": 113,
+          "fp": 417,
+          "fn": 321,
+          "tn": 2903,
+          "precision": 0.213208,
+          "recall": 0.260369,
+          "f1": 0.23444,
+          "average_precision": 0.201371,
+          "brier": 0.19691,
+          "accuracy": 0.80341
+        },
+        "retrained": {
+          "n": 3754,
+          "positives": 434,
+          "negatives": 3320,
+          "tp": 85,
+          "fp": 431,
+          "fn": 349,
+          "tn": 2889,
+          "precision": 0.164729,
+          "recall": 0.195853,
+          "f1": 0.178947,
+          "average_precision": 0.149677,
+          "brier": 0.109201,
+          "accuracy": 0.792222
+        }
+      },
+      "2025": {
+        "published": {
+          "n": 3425,
+          "positives": 513,
+          "negatives": 2912,
+          "tp": 419,
+          "fp": 1664,
+          "fn": 94,
+          "tn": 1248,
+          "precision": 0.201152,
+          "recall": 0.816764,
+          "f1": 0.322804,
+          "average_precision": 0.323122,
+          "brier": 0.224922,
+          "accuracy": 0.486715
+        },
+        "retrained": {
+          "n": 3425,
+          "positives": 513,
+          "negatives": 2912,
+          "tp": 485,
+          "fp": 2261,
+          "fn": 28,
+          "tn": 651,
+          "precision": 0.176621,
+          "recall": 0.945419,
+          "f1": 0.297637,
+          "average_precision": 0.248044,
+          "brier": 0.158365,
+          "accuracy": 0.331679
+        }
+      }
+    },
+    "tileSupport": {
+      "western": {
+        "n": 7178,
+        "positives": 946
+      },
+      "central": {
+        "n": 1,
+        "positives": 1
+      },
+      "eastern": {
+        "n": 0,
+        "positives": 0
+      }
+    },
+    "coverGated": {
+      "published": {
+        "n": 7179,
+        "positives": 947,
+        "negatives": 6232,
+        "tp": 416,
+        "fp": 1577,
+        "fn": 531,
+        "tn": 4655,
+        "precision": 0.208731,
+        "recall": 0.439282,
+        "f1": 0.282993,
+        "average_precision": 0.228766,
+        "accuracy": 0.706366
+      },
+      "retrained": {
+        "n": 7179,
+        "positives": 947,
+        "negatives": 6232,
+        "tp": 465,
+        "fp": 2180,
+        "fn": 482,
+        "tn": 4052,
+        "precision": 0.175803,
+        "recall": 0.491024,
+        "f1": 0.258909,
+        "average_precision": 0.188604,
+        "accuracy": 0.629196
+      },
+      "pairedF1Difference95": [
+        -0.056604,
+        0.00531
+      ]
+    }
+  }
+}

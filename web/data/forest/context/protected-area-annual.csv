@@ -1,0 +1,43 @@
+year,zoneId,zone,patches,areaHa
+2019,relation/2973056,Ugam-Chatkal National Park,142,85.35
+2020,relation/2973056,Ugam-Chatkal National Park,194,72.241
+2021,relation/2973056,Ugam-Chatkal National Park,236,83.94
+2022,relation/2973056,Ugam-Chatkal National Park,146,34.03
+2023,relation/2973056,Ugam-Chatkal National Park,266,93.435
+2024,relation/2973056,Ugam-Chatkal National Park,316,118.229
+2025,relation/2973056,Ugam-Chatkal National Park,2342,792.891
+2019,relation/2973255,Ugam-Chatkal Biosphere Reserve,0,0.0
+2020,relation/2973255,Ugam-Chatkal Biosphere Reserve,1,0.15
+2021,relation/2973255,Ugam-Chatkal Biosphere Reserve,1,0.094
+2022,relation/2973255,Ugam-Chatkal Biosphere Reserve,0,0.0
+2023,relation/2973255,Ugam-Chatkal Biosphere Reserve,4,0.77
+2024,relation/2973255,Ugam-Chatkal Biosphere Reserve,1,0.293
+2025,relation/2973255,Ugam-Chatkal Biosphere Reserve,92,24.93
+2019,relation/15635713,Chatkal Biosphere Reserve,0,0.0
+2020,relation/15635713,Chatkal Biosphere Reserve,0,0.0
+2021,relation/15635713,Chatkal Biosphere Reserve,2,0.35
+2022,relation/15635713,Chatkal Biosphere Reserve,1,0.1
+2023,relation/15635713,Chatkal Biosphere Reserve,3,0.44
+2024,relation/15635713,Chatkal Biosphere Reserve,1,0.13
+2025,relation/15635713,Chatkal Biosphere Reserve,107,32.77
+2019,way/1156504287,Urungach,0,0.0
+2020,way/1156504287,Urungach,0,0.0
+2021,way/1156504287,Urungach,0,0.0
+2022,way/1156504287,Urungach,0,0.0
+2023,way/1156504287,Urungach,0,0.0
+2024,way/1156504287,Urungach,0,0.0
+2025,way/1156504287,Urungach,0,0.0
+2019,any-protected,All mapped protected areas (union),142,85.35
+2020,any-protected,All mapped protected areas (union),195,72.391
+2021,any-protected,All mapped protected areas (union),239,84.384
+2022,any-protected,All mapped protected areas (union),147,34.13
+2023,any-protected,All mapped protected areas (union),273,94.645
+2024,any-protected,All mapped protected areas (union),318,118.652
+2025,any-protected,All mapped protected areas (union),2541,850.59
+2019,outside-protected,Outside mapped protected areas,167,67.62
+2020,outside-protected,Outside mapped protected areas,183,62.46
+2021,outside-protected,Outside mapped protected areas,349,138.385
+2022,outside-protected,Outside mapped protected areas,239,81.49
+2023,outside-protected,Outside mapped protected areas,419,182.734
+2024,outside-protected,Outside mapped protected areas,507,363.009
+2025,outside-protected,Outside mapped protected areas,1847,1065.759

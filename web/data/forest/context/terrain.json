@@ -1,0 +1,92 @@
+{
+  "source": "Copernicus DEM GLO-30 Public",
+  "sourceUrl": "https://registry.opendata.aws/copernicus-dem/",
+  "attribution": "\u00a9 DLR 2010\u20132014 and \u00a9 Airbus Defence and Space 2014\u20132018, provided by the European Union and ESA.",
+  "coveragePct": 100.0,
+  "medianSlope": 28.2,
+  "steepPct": 24.33,
+  "raster": "data/forest/context/terrain-30m.tif",
+  "method": "Elevation is bilinearly reprojected to a 30 m UTM grid. Centered elevation gradients give slope and downhill aspect. Aspect is undefined on flat cells.",
+  "layers": {
+    "slope": {
+      "bounds": [
+        69.53577192798754,
+        41.18388522793713,
+        71.26477982782087,
+        42.305767931734465
+      ],
+      "overlay": "data/forest/context/slope.webp",
+      "classes": [
+        {
+          "label": "<10\u00b0",
+          "color": "#e8e5b9"
+        },
+        {
+          "label": "10\u201320\u00b0",
+          "color": "#c7cc85"
+        },
+        {
+          "label": "20\u201335\u00b0",
+          "color": "#a7a657"
+        },
+        {
+          "label": "35\u201350\u00b0",
+          "color": "#a87952"
+        },
+        {
+          "label": "\u226550\u00b0",
+          "color": "#794538"
+        }
+      ]
+    },
+    "aspect": {
+      "bounds": [
+        69.53577192798754,
+        41.18388522793713,
+        71.26477982782087,
+        42.305767931734465
+      ],
+      "overlay": "data/forest/context/aspect.webp",
+      "classes": [
+        {
+          "label": "N",
+          "color": "#2166ac"
+        },
+        {
+          "label": "NE",
+          "color": "#5298b9"
+        },
+        {
+          "label": "E",
+          "color": "#69b894"
+        },
+        {
+          "label": "SE",
+          "color": "#b1c67c"
+        },
+        {
+          "label": "S",
+          "color": "#e8c272"
+        },
+        {
+          "label": "SW",
+          "color": "#db965f"
+        },
+        {
+          "label": "W",
+          "color": "#b67182"
+        },
+        {
+          "label": "NW",
+          "color": "#805895"
+        }
+      ]
+    }
+  },
+  "tiles": [
+    "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N41_00_E069_00_DEM/Copernicus_DSM_COG_10_N41_00_E069_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N41_00_E070_00_DEM/Copernicus_DSM_COG_10_N41_00_E070_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N42_00_E070_00_DEM/Copernicus_DSM_COG_10_N42_00_E070_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N42_00_E071_00_DEM/Copernicus_DSM_COG_10_N42_00_E071_00_DEM.tif"
+  ]
+}

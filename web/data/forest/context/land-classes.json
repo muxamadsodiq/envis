@@ -1,0 +1,17 @@
+{
+  "source": "ESA WorldCover 2021 v200",
+  "year": 2021,
+  "gridMeters": 30,
+  "sourceUrl": "https://esa-worldcover.org/en/data-access",
+  "sourceScenes": [
+    "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N39E069_Map.tif",
+    "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N42E069_Map.tif"
+  ],
+  "raster": "data/forest/context/land-classes-2021-b3742f09c525.png",
+  "bounds": [
+    69.53645260543897,
+    41.184105570911775,
+    71.2644600476934,
+    42.305387323237134
+  ]
+}

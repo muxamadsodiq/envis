@@ -1,0 +1,654 @@
+{
+  "scope": "Bo‘stonliq district (cached coverage)",
+  "metric_interpretation": "Agreement with mapped weak labels on the original test blocks.",
+  "resampling_method": "95% percentile intervals, resampling whole fixed 2 km blocks or grouped 4 km cells. All samples and years in each selected cluster are retained. Replicates with undefined metrics are excluded from that metric's interval.",
+  "resampling_limit": "Existing blocks represent partial Bo‘stonliq coverage. Remaining spatial dependence and mapped-label errors are unmodelled.",
+  "draws": 5000,
+  "seed": 42,
+  "manualValidation": {
+    "status": "pending",
+    "reviewed": 0,
+    "minimum": 50
+  },
+  "cover": {
+    "reference": "ESA WorldCover 2021 v200 tree-cover class",
+    "model_sha256": "debfcf337b74cbbf7724a96f14077f5dd6b5ea51a0efb393b670e0b9f3638eb0",
+    "dataset_sha256": "893c4b5fa017b85fadfcb48bf65a3010061910083f50c59ab1238d2c792ed103",
+    "threshold": 0.6882899403572083,
+    "aggregate": {
+      "n": 106457,
+      "positives": 3881,
+      "negatives": 102576,
+      "tp": 2314,
+      "fp": 2340,
+      "fn": 1567,
+      "tn": 100236,
+      "precision": 0.497207,
+      "recall": 0.596238,
+      "f1": 0.542238,
+      "accuracy": 0.9633,
+      "average_precision": 0.565896,
+      "positive_prevalence": 0.036456,
+      "always_negative_accuracy": 0.963544,
+      "prevalence_ap_baseline": 0.036456,
+      "balanced_accuracy": 0.786713,
+      "spatial_blocks": 63,
+      "positive_blocks": 42,
+      "largest_positive_block_share": 0.166967
+    },
+    "support_by_year": {
+      "2021": {
+        "n": 106457,
+        "positives": 3881,
+        "negatives": 102576,
+        "tp": 2314,
+        "fp": 2340,
+        "fn": 1567,
+        "tn": 100236,
+        "precision": 0.497207,
+        "recall": 0.596238,
+        "f1": 0.542238,
+        "accuracy": 0.9633,
+        "average_precision": 0.565896,
+        "positive_prevalence": 0.036456,
+        "always_negative_accuracy": 0.963544,
+        "prevalence_ap_baseline": 0.036456,
+        "balanced_accuracy": 0.786713,
+        "spatial_blocks": 63,
+        "positive_blocks": 42,
+        "largest_positive_block_share": 0.166967
+      }
+    },
+    "leaving_out_year": {},
+    "leaving_out_one_2km_block_f1_range": [
+      0.509111,
+      0.553878
+    ],
+    "spatial_resampling": {
+      "2000": {
+        "spatial_blocks": 63,
+        "positive_blocks": 42,
+        "intervals": {
+          "precision": {
+            "interval": [
+              0.369885,
+              0.615195
+            ],
+            "defined_replicates": 5000
+          },
+          "recall": {
+            "interval": [
+              0.502537,
+              0.659926
+            ],
+            "defined_replicates": 5000
+          },
+          "f1": {
+            "interval": [
+              0.433441,
+              0.619912
+            ],
+            "defined_replicates": 5000
+          },
+          "balanced_accuracy": {
+            "interval": [
+              0.741384,
+              0.817581
+            ],
+            "defined_replicates": 5000
+          }
+        }
+      },
+      "4000": {
+        "spatial_blocks": 49,
+        "positive_blocks": 35,
+        "intervals": {
+          "precision": {
+            "interval": [
+              0.347736,
+              0.629228
+            ],
+            "defined_replicates": 5000
+          },
+          "recall": {
+            "interval": [
+              0.480736,
+              0.668776
+            ],
+            "defined_replicates": 5000
+          },
+          "f1": {
+            "interval": [
+              0.411962,
+              0.632026
+            ],
+            "defined_replicates": 5000
+          },
+          "balanced_accuracy": {
+            "interval": [
+              0.730765,
+              0.821553
+            ],
+            "defined_replicates": 5000
+          }
+        }
+      }
+    }
+  },
+  "loss": {
+    "reference": "Esri and Impact Observatory annual 10 m tree-to-non-tree transitions",
+    "model_sha256": "02d4b9dae45a7d027816b467863f77820a3b8523ffb8d7303cc01385dbcd36dc",
+    "dataset_sha256": "7bf42f7cfc8f3eed99996322f0caecabb52e2c7915cc5d358f06f9fc4de8fcdc",
+    "threshold": 0.45923539996147156,
+    "aggregate": {
+      "n": 3217,
+      "positives": 970,
+      "negatives": 2247,
+      "tp": 726,
+      "fp": 678,
+      "fn": 244,
+      "tn": 1569,
+      "precision": 0.517094,
+      "recall": 0.748454,
+      "f1": 0.611626,
+      "accuracy": 0.713398,
+      "average_precision": 0.672534,
+      "positive_prevalence": 0.301523,
+      "always_negative_accuracy": 0.698477,
+      "prevalence_ap_baseline": 0.301523,
+      "balanced_accuracy": 0.723359,
+      "spatial_blocks": 19,
+      "positive_blocks": 19,
+      "largest_positive_block_share": 0.389691
+    },
+    "support_by_year": {
+      "2019": {
+        "n": 359,
+        "positives": 31,
+        "negatives": 328,
+        "tp": 17,
+        "fp": 69,
+        "fn": 14,
+        "tn": 259,
+        "precision": 0.197674,
+        "recall": 0.548387,
+        "f1": 0.290598,
+        "accuracy": 0.768802,
+        "average_precision": 0.215607,
+        "positive_prevalence": 0.086351,
+        "always_negative_accuracy": 0.913649,
+        "prevalence_ap_baseline": 0.086351,
+        "balanced_accuracy": 0.66901,
+        "spatial_blocks": 10,
+        "positive_blocks": 5,
+        "largest_positive_block_share": 0.806452
+      },
+      "2020": {
+        "n": 437,
+        "positives": 102,
+        "negatives": 335,
+        "tp": 63,
+        "fp": 98,
+        "fn": 39,
+        "tn": 237,
+        "precision": 0.391304,
+        "recall": 0.617647,
+        "f1": 0.479087,
+        "accuracy": 0.686499,
+        "average_precision": 0.427963,
+        "positive_prevalence": 0.23341,
+        "always_negative_accuracy": 0.76659,
+        "prevalence_ap_baseline": 0.23341,
+        "balanced_accuracy": 0.662555,
+        "spatial_blocks": 9,
+        "positive_blocks": 9,
+        "largest_positive_block_share": 0.215686
+      },
+      "2021": {
+        "n": 394,
+        "positives": 185,
+        "negatives": 209,
+        "tp": 141,
+        "fp": 79,
+        "fn": 44,
+        "tn": 130,
+        "precision": 0.640909,
+        "recall": 0.762162,
+        "f1": 0.696296,
+        "accuracy": 0.687817,
+        "average_precision": 0.705059,
+        "positive_prevalence": 0.469543,
+        "always_negative_accuracy": 0.530457,
+        "prevalence_ap_baseline": 0.469543,
+        "balanced_accuracy": 0.692086,
+        "spatial_blocks": 6,
+        "positive_blocks": 5,
+        "largest_positive_block_share": 0.789189
+      },
+      "2022": {
+        "n": 228,
+        "positives": 0,
+        "negatives": 228,
+        "tp": 0,
+        "fp": 71,
+        "fn": 0,
+        "tn": 157,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "accuracy": 0.688596,
+        "average_precision": null,
+        "positive_prevalence": 0.0,
+        "always_negative_accuracy": 1.0,
+        "prevalence_ap_baseline": 0.0,
+        "balanced_accuracy": null,
+        "spatial_blocks": 5,
+        "positive_blocks": 0,
+        "largest_positive_block_share": null
+      },
+      "2023": {
+        "n": 504,
+        "positives": 82,
+        "negatives": 422,
+        "tp": 59,
+        "fp": 131,
+        "fn": 23,
+        "tn": 291,
+        "precision": 0.310526,
+        "recall": 0.719512,
+        "f1": 0.433824,
+        "accuracy": 0.694444,
+        "average_precision": 0.489824,
+        "positive_prevalence": 0.162698,
+        "always_negative_accuracy": 0.837302,
+        "prevalence_ap_baseline": 0.162698,
+        "balanced_accuracy": 0.704543,
+        "spatial_blocks": 11,
+        "positive_blocks": 8,
+        "largest_positive_block_share": 0.365854
+      },
+      "2024": {
+        "n": 524,
+        "positives": 75,
+        "negatives": 449,
+        "tp": 5,
+        "fp": 24,
+        "fn": 70,
+        "tn": 425,
+        "precision": 0.172414,
+        "recall": 0.066667,
+        "f1": 0.096154,
+        "accuracy": 0.820611,
+        "average_precision": 0.192536,
+        "positive_prevalence": 0.14313,
+        "always_negative_accuracy": 0.85687,
+        "prevalence_ap_baseline": 0.14313,
+        "balanced_accuracy": 0.506607,
+        "spatial_blocks": 13,
+        "positive_blocks": 7,
+        "largest_positive_block_share": 0.533333
+      },
+      "2025": {
+        "n": 771,
+        "positives": 495,
+        "negatives": 276,
+        "tp": 441,
+        "fp": 206,
+        "fn": 54,
+        "tn": 70,
+        "precision": 0.681607,
+        "recall": 0.890909,
+        "f1": 0.772329,
+        "accuracy": 0.662776,
+        "average_precision": 0.834006,
+        "positive_prevalence": 0.642023,
+        "always_negative_accuracy": 0.357977,
+        "prevalence_ap_baseline": 0.642023,
+        "balanced_accuracy": 0.572266,
+        "spatial_blocks": 16,
+        "positive_blocks": 16,
+        "largest_positive_block_share": 0.367677
+      }
+    },
+    "leaving_out_year": {
+      "2019": {
+        "n": 2858,
+        "positives": 939,
+        "precision": 0.537936,
+        "recall": 0.755059,
+        "f1": 0.628268,
+        "average_precision": 0.691672
+      },
+      "2020": {
+        "n": 2780,
+        "positives": 868,
+        "precision": 0.533387,
+        "recall": 0.763825,
+        "f1": 0.628138,
+        "average_precision": 0.695267
+      },
+      "2021": {
+        "n": 2823,
+        "positives": 785,
+        "precision": 0.494088,
+        "recall": 0.745223,
+        "f1": 0.59421,
+        "average_precision": 0.669498
+      },
+      "2022": {
+        "n": 2989,
+        "positives": 970,
+        "precision": 0.544636,
+        "recall": 0.748454,
+        "f1": 0.630482,
+        "average_precision": 0.687023
+      },
+      "2023": {
+        "n": 2713,
+        "positives": 888,
+        "precision": 0.549423,
+        "recall": 0.751126,
+        "f1": 0.634634,
+        "average_precision": 0.69388
+      },
+      "2024": {
+        "n": 2693,
+        "positives": 895,
+        "precision": 0.524364,
+        "recall": 0.805587,
+        "f1": 0.635242,
+        "average_precision": 0.701213
+      },
+      "2025": {
+        "n": 2446,
+        "positives": 475,
+        "precision": 0.376486,
+        "recall": 0.6,
+        "f1": 0.462662,
+        "average_precision": 0.453053
+      }
+    },
+    "leaving_out_one_2km_block_f1_range": [
+      0.587865,
+      0.674582
+    ],
+    "spatial_resampling": {
+      "2000": {
+        "spatial_blocks": 19,
+        "positive_blocks": 19,
+        "intervals": {
+          "precision": {
+            "interval": [
+              0.362624,
+              0.824059
+            ],
+            "defined_replicates": 5000
+          },
+          "recall": {
+            "interval": [
+              0.566216,
+              0.831302
+            ],
+            "defined_replicates": 5000
+          },
+          "f1": {
+            "interval": [
+              0.476019,
+              0.772824
+            ],
+            "defined_replicates": 5000
+          },
+          "balanced_accuracy": {
+            "interval": [
+              0.659657,
+              0.755945
+            ],
+            "defined_replicates": 5000
+          }
+        }
+      },
+      "4000": {
+        "spatial_blocks": 15,
+        "positive_blocks": 15,
+        "intervals": {
+          "precision": {
+            "interval": [
+              0.367784,
+              0.819748
+            ],
+            "defined_replicates": 5000
+          },
+          "recall": {
+            "interval": [
+              0.562793,
+              0.833076
+            ],
+            "defined_replicates": 5000
+          },
+          "f1": {
+            "interval": [
+              0.477175,
+              0.768357
+            ],
+            "defined_replicates": 5000
+          },
+          "balanced_accuracy": {
+            "interval": [
+              0.659566,
+              0.756717
+            ],
+            "defined_replicates": 5000
+          }
+        }
+      }
+    },
+    "deployed_cover_gate": {
+      "interpretation": "Thresholded diagnostic for the published cover-gated loss layer, evaluated on the same partial district weak-label test records.",
+      "cover_threshold": 0.6882899403572083,
+      "loss_threshold": 0.45923539996147156,
+      "kept_samples": 2789,
+      "kept_positives": 778,
+      "additional_false_negatives": 176,
+      "aggregate": {
+        "n": 3217,
+        "positives": 970,
+        "negatives": 2247,
+        "tp": 550,
+        "fp": 533,
+        "fn": 420,
+        "tn": 1714,
+        "precision": 0.507849,
+        "recall": 0.56701,
+        "f1": 0.535801,
+        "accuracy": 0.703761,
+        "average_precision": 0.571588,
+        "positive_prevalence": 0.301523,
+        "always_negative_accuracy": 0.698477,
+        "prevalence_ap_baseline": 0.301523,
+        "balanced_accuracy": 0.664902,
+        "spatial_blocks": 19,
+        "positive_blocks": 19,
+        "largest_positive_block_share": 0.389691
+      },
+      "support_by_year": {
+        "2019": {
+          "n": 359,
+          "positives": 31,
+          "negatives": 328,
+          "tp": 12,
+          "fp": 31,
+          "fn": 19,
+          "tn": 297,
+          "precision": 0.27907,
+          "recall": 0.387097,
+          "f1": 0.324324,
+          "accuracy": 0.860724,
+          "average_precision": 0.283876,
+          "positive_prevalence": 0.086351,
+          "always_negative_accuracy": 0.913649,
+          "prevalence_ap_baseline": 0.086351,
+          "balanced_accuracy": 0.646292,
+          "spatial_blocks": 10,
+          "positive_blocks": 5,
+          "largest_positive_block_share": 0.806452
+        },
+        "2020": {
+          "n": 437,
+          "positives": 102,
+          "negatives": 335,
+          "tp": 35,
+          "fp": 62,
+          "fn": 67,
+          "tn": 273,
+          "precision": 0.360825,
+          "recall": 0.343137,
+          "f1": 0.351759,
+          "accuracy": 0.704805,
+          "average_precision": 0.319135,
+          "positive_prevalence": 0.23341,
+          "always_negative_accuracy": 0.76659,
+          "prevalence_ap_baseline": 0.23341,
+          "balanced_accuracy": 0.579031,
+          "spatial_blocks": 9,
+          "positive_blocks": 9,
+          "largest_positive_block_share": 0.215686
+        },
+        "2021": {
+          "n": 394,
+          "positives": 185,
+          "negatives": 209,
+          "tp": 110,
+          "fp": 73,
+          "fn": 75,
+          "tn": 136,
+          "precision": 0.601093,
+          "recall": 0.594595,
+          "f1": 0.597826,
+          "accuracy": 0.624365,
+          "average_precision": 0.617623,
+          "positive_prevalence": 0.469543,
+          "always_negative_accuracy": 0.530457,
+          "prevalence_ap_baseline": 0.469543,
+          "balanced_accuracy": 0.622656,
+          "spatial_blocks": 6,
+          "positive_blocks": 5,
+          "largest_positive_block_share": 0.789189
+        },
+        "2022": {
+          "n": 228,
+          "positives": 0,
+          "negatives": 228,
+          "tp": 0,
+          "fp": 66,
+          "fn": 0,
+          "tn": 162,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "accuracy": 0.710526,
+          "average_precision": null,
+          "positive_prevalence": 0.0,
+          "always_negative_accuracy": 1.0,
+          "prevalence_ap_baseline": 0.0,
+          "balanced_accuracy": null,
+          "spatial_blocks": 5,
+          "positive_blocks": 0,
+          "largest_positive_block_share": null
+        },
+        "2023": {
+          "n": 504,
+          "positives": 82,
+          "negatives": 422,
+          "tp": 29,
+          "fp": 102,
+          "fn": 53,
+          "tn": 320,
+          "precision": 0.221374,
+          "recall": 0.353659,
+          "f1": 0.2723,
+          "accuracy": 0.69246,
+          "average_precision": 0.229798,
+          "positive_prevalence": 0.162698,
+          "always_negative_accuracy": 0.837302,
+          "prevalence_ap_baseline": 0.162698,
+          "balanced_accuracy": 0.555976,
+          "spatial_blocks": 11,
+          "positive_blocks": 8,
+          "largest_positive_block_share": 0.365854
+        },
+        "2024": {
+          "n": 524,
+          "positives": 75,
+          "negatives": 449,
+          "tp": 2,
+          "fp": 12,
+          "fn": 73,
+          "tn": 437,
+          "precision": 0.142857,
+          "recall": 0.026667,
+          "f1": 0.044944,
+          "accuracy": 0.837786,
+          "average_precision": 0.184413,
+          "positive_prevalence": 0.14313,
+          "always_negative_accuracy": 0.85687,
+          "prevalence_ap_baseline": 0.14313,
+          "balanced_accuracy": 0.49997,
+          "spatial_blocks": 13,
+          "positive_blocks": 7,
+          "largest_positive_block_share": 0.533333
+        },
+        "2025": {
+          "n": 771,
+          "positives": 495,
+          "negatives": 276,
+          "tp": 362,
+          "fp": 187,
+          "fn": 133,
+          "tn": 89,
+          "precision": 0.659381,
+          "recall": 0.731313,
+          "f1": 0.693487,
+          "accuracy": 0.584955,
+          "average_precision": 0.783634,
+          "positive_prevalence": 0.642023,
+          "always_negative_accuracy": 0.357977,
+          "prevalence_ap_baseline": 0.642023,
+          "balanced_accuracy": 0.526888,
+          "spatial_blocks": 16,
+          "positive_blocks": 16,
+          "largest_positive_block_share": 0.367677
+        }
+      },
+      "intervals_2km": {
+        "precision": {
+          "interval": [
+            0.319728,
+            0.818853
+          ],
+          "defined_replicates": 5000
+        },
+        "recall": {
+          "interval": [
+            0.378852,
+            0.650435
+          ],
+          "defined_replicates": 5000
+        },
+        "f1": {
+          "interval": [
+            0.371946,
+            0.659644
+          ],
+          "defined_replicates": 5000
+        },
+        "balanced_accuracy": {
+          "interval": [
+            0.583682,
+            0.708494
+          ],
+          "defined_replicates": 5000
+        }
+      }
+    }
+  }
+}

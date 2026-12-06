@@ -1,0 +1,16 @@
+{
+  "sourceFilesByteSizeAndSha256Verified": 24,
+  "sourceRows": 283528,
+  "hotspotCoordinatesAndUtcVerified": 1315,
+  "allPairDistancesAndTemporalRelationsVerified": 2888,
+  "maximumRoundingDifferenceMetres": 0.0004999117013539944,
+  "comparisonWindowCandidateProximityCount": 371,
+  "comparisonWindowCentroidInsideCandidateCount": 5,
+  "allCausesUnknown": true,
+  "coverageNotInferred": true,
+  "mobileOverflowAndRelativeLinksChecked": true,
+  "publicPrivacyScanPassed": true,
+  "summarySha256": "56402ee0c246d3b43dd5766b285d2f7cfa5d8b2f272abd39e85a6552f8ecf6fe",
+  "hotspotsSha256": "661217fb56ca4d7921fdcd04c81039327813f9eb3675a590b9f1fbd216345a84",
+  "reportSha256": "d93ef3a4fa8ee50d8ed7d0144bdc026ce9e832a3f9d7aa05961dc8644b211bcf"
+}

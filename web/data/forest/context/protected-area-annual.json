@@ -1,0 +1,304 @@
+{
+  "districtGeneration": "2026-12-05T21:46:17.099886+00:00",
+  "candidateSha256": "93a3d265ca93a4c8eab76829a7efdaa0883898f14624cc589c5f294650256a6b",
+  "zoneSha256": "21fbfdfb4f58767a725a476b87e6fb521c06b9564e80cf8baf803891ab16b303",
+  "source": "OpenStreetMap protected-area boundaries",
+  "sourceUrl": "https://www.openstreetmap.org/copyright",
+  "method": "Candidate area is clipped in UTM 42N. A crossing can add one patch to more than one zone. Use the union to count overlapping protected areas once. Figures include original candidates before water screening.",
+  "rows": [
+    {
+      "year": 2019,
+      "zoneId": "relation/2973056",
+      "zone": "Ugam-Chatkal National Park",
+      "patches": 142,
+      "areaHa": 85.35
+    },
+    {
+      "year": 2020,
+      "zoneId": "relation/2973056",
+      "zone": "Ugam-Chatkal National Park",
+      "patches": 194,
+      "areaHa": 72.241
+    },
+    {
+      "year": 2021,
+      "zoneId": "relation/2973056",
+      "zone": "Ugam-Chatkal National Park",
+      "patches": 236,
+      "areaHa": 83.94
+    },
+    {
+      "year": 2022,
+      "zoneId": "relation/2973056",
+      "zone": "Ugam-Chatkal National Park",
+      "patches": 146,
+      "areaHa": 34.03
+    },
+    {
+      "year": 2023,
+      "zoneId": "relation/2973056",
+      "zone": "Ugam-Chatkal National Park",
+      "patches": 266,
+      "areaHa": 93.435
+    },
+    {
+      "year": 2024,
+      "zoneId": "relation/2973056",
+      "zone": "Ugam-Chatkal National Park",
+      "patches": 316,
+      "areaHa": 118.229
+    },
+    {
+      "year": 2025,
+      "zoneId": "relation/2973056",
+      "zone": "Ugam-Chatkal National Park",
+      "patches": 2342,
+      "areaHa": 792.891
+    },
+    {
+      "year": 2019,
+      "zoneId": "relation/2973255",
+      "zone": "Ugam-Chatkal Biosphere Reserve",
+      "patches": 0,
+      "areaHa": 0.0
+    },
+    {
+      "year": 2020,
+      "zoneId": "relation/2973255",
+      "zone": "Ugam-Chatkal Biosphere Reserve",
+      "patches": 1,
+      "areaHa": 0.15
+    },
+    {
+      "year": 2021,
+      "zoneId": "relation/2973255",
+      "zone": "Ugam-Chatkal Biosphere Reserve",
+      "patches": 1,
+      "areaHa": 0.094
+    },
+    {
+      "year": 2022,
+      "zoneId": "relation/2973255",
+      "zone": "Ugam-Chatkal Biosphere Reserve",
+      "patches": 0,
+      "areaHa": 0.0
+    },
+    {
+      "year": 2023,
+      "zoneId": "relation/2973255",
+      "zone": "Ugam-Chatkal Biosphere Reserve",
+      "patches": 4,
+      "areaHa": 0.77
+    },
+    {
+      "year": 2024,
+      "zoneId": "relation/2973255",
+      "zone": "Ugam-Chatkal Biosphere Reserve",
+      "patches": 1,
+      "areaHa": 0.293
+    },
+    {
+      "year": 2025,
+      "zoneId": "relation/2973255",
+      "zone": "Ugam-Chatkal Biosphere Reserve",
+      "patches": 92,
+      "areaHa": 24.93
+    },
+    {
+      "year": 2019,
+      "zoneId": "relation/15635713",
+      "zone": "Chatkal Biosphere Reserve",
+      "patches": 0,
+      "areaHa": 0.0
+    },
+    {
+      "year": 2020,
+      "zoneId": "relation/15635713",
+      "zone": "Chatkal Biosphere Reserve",
+      "patches": 0,
+      "areaHa": 0.0
+    },
+    {
+      "year": 2021,
+      "zoneId": "relation/15635713",
+      "zone": "Chatkal Biosphere Reserve",
+      "patches": 2,
+      "areaHa": 0.35
+    },
+    {
+      "year": 2022,
+      "zoneId": "relation/15635713",
+      "zone": "Chatkal Biosphere Reserve",
+      "patches": 1,
+      "areaHa": 0.1
+    },
+    {
+      "year": 2023,
+      "zoneId": "relation/15635713",
+      "zone": "Chatkal Biosphere Reserve",
+      "patches": 3,
+      "areaHa": 0.44
+    },
+    {
+      "year": 2024,
+      "zoneId": "relation/15635713",
+      "zone": "Chatkal Biosphere Reserve",
+      "patches": 1,
+      "areaHa": 0.13
+    },
+    {
+      "year": 2025,
+      "zoneId": "relation/15635713",
+      "zone": "Chatkal Biosphere Reserve",
+      "patches": 107,
+      "areaHa": 32.77
+    },
+    {
+      "year": 2019,
+      "zoneId": "way/1156504287",
+      "zone": "Urungach",
+      "patches": 0,
+      "areaHa": 0.0
+    },
+    {
+      "year": 2020,
+      "zoneId": "way/1156504287",
+      "zone": "Urungach",
+      "patches": 0,
+      "areaHa": 0.0
+    },
+    {
+      "year": 2021,
+      "zoneId": "way/1156504287",
+      "zone": "Urungach",
+      "patches": 0,
+      "areaHa": 0.0
+    },
+    {
+      "year": 2022,
+      "zoneId": "way/1156504287",
+      "zone": "Urungach",
+      "patches": 0,
+      "areaHa": 0.0
+    },
+    {
+      "year": 2023,
+      "zoneId": "way/1156504287",
+      "zone": "Urungach",
+      "patches": 0,
+      "areaHa": 0.0
+    },
+    {
+      "year": 2024,
+      "zoneId": "way/1156504287",
+      "zone": "Urungach",
+      "patches": 0,
+      "areaHa": 0.0
+    },
+    {
+      "year": 2025,
+      "zoneId": "way/1156504287",
+      "zone": "Urungach",
+      "patches": 0,
+      "areaHa": 0.0
+    },
+    {
+      "year": 2019,
+      "zoneId": "any-protected",
+      "zone": "All mapped protected areas (union)",
+      "patches": 142,
+      "areaHa": 85.35
+    },
+    {
+      "year": 2020,
+      "zoneId": "any-protected",
+      "zone": "All mapped protected areas (union)",
+      "patches": 195,
+      "areaHa": 72.391
+    },
+    {
+      "year": 2021,
+      "zoneId": "any-protected",
+      "zone": "All mapped protected areas (union)",
+      "patches": 239,
+      "areaHa": 84.384
+    },
+    {
+      "year": 2022,
+      "zoneId": "any-protected",
+      "zone": "All mapped protected areas (union)",
+      "patches": 147,
+      "areaHa": 34.13
+    },
+    {
+      "year": 2023,
+      "zoneId": "any-protected",
+      "zone": "All mapped protected areas (union)",
+      "patches": 273,
+      "areaHa": 94.645
+    },
+    {
+      "year": 2024,
+      "zoneId": "any-protected",
+      "zone": "All mapped protected areas (union)",
+      "patches": 318,
+      "areaHa": 118.652
+    },
+    {
+      "year": 2025,
+      "zoneId": "any-protected",
+      "zone": "All mapped protected areas (union)",
+      "patches": 2541,
+      "areaHa": 850.59
+    },
+    {
+      "year": 2019,
+      "zoneId": "outside-protected",
+      "zone": "Outside mapped protected areas",
+      "patches": 167,
+      "areaHa": 67.62
+    },
+    {
+      "year": 2020,
+      "zoneId": "outside-protected",
+      "zone": "Outside mapped protected areas",
+      "patches": 183,
+      "areaHa": 62.46
+    },
+    {
+      "year": 2021,
+      "zoneId": "outside-protected",
+      "zone": "Outside mapped protected areas",
+      "patches": 349,
+      "areaHa": 138.385
+    },
+    {
+      "year": 2022,
+      "zoneId": "outside-protected",
+      "zone": "Outside mapped protected areas",
+      "patches": 239,
+      "areaHa": 81.49
+    },
+    {
+      "year": 2023,
+      "zoneId": "outside-protected",
+      "zone": "Outside mapped protected areas",
+      "patches": 419,
+      "areaHa": 182.734
+    },
+    {
+      "year": 2024,
+      "zoneId": "outside-protected",
+      "zone": "Outside mapped protected areas",
+      "patches": 507,
+      "areaHa": 363.009
+    },
+    {
+      "year": 2025,
+      "zoneId": "outside-protected",
+      "zone": "Outside mapped protected areas",
+      "patches": 1847,
+      "areaHa": 1065.759
+    }
+  ]
+}

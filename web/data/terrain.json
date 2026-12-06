@@ -1,0 +1,30 @@
+{
+  "bounds": [
+    55.99857809999998,
+    37.17721439999999,
+    73.1397362,
+    45.59011799999998
+  ],
+  "overlay": "data/terrain/terrain.webp",
+  "raster": "data/terrain/elevation.tif",
+  "tilesRead": 82,
+  "tilesRequired": 82,
+  "coverage": 1.0,
+  "classes": [
+    {
+      "name": "Low elevations \u00b7 below 500 m",
+      "color": "#cdb27d"
+    },
+    {
+      "name": "Mid elevations \u00b7 500\u20131,500 m",
+      "color": "#98af68"
+    },
+    {
+      "name": "High elevations \u00b7 above 1,500 m",
+      "color": "#587077"
+    }
+  ],
+  "source": "Copernicus DEM GLO-90 Public",
+  "sourceUrl": "https://registry.opendata.aws/copernicus-dem/",
+  "attribution": "\u00a9 DLR 2010\u20132014 and \u00a9 Airbus Defence and Space 2014\u20132018, provided by the European Union and ESA."
+}

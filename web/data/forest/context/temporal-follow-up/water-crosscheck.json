@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "generated_from": "2026-12-05T18:20:11.626424+00:00",
+  "loss_geojson_sha256": "71bfa4dc87bed4958e50dcea8f3c78ff39015af3f583f7348f2a364e82d425c5",
+  "water_raster_sha256": "88ae8d0c1c1fbcd489e53fe0fd74521be068ede3f3e35b7350936d6cdf397d0f",
+  "grid": {
+    "crs": "EPSG:32642",
+    "resolution_m": 10,
+    "width": 15360,
+    "height": 13056,
+    "affine": [
+      10.0,
+      0.0,
+      537600.0,
+      0.0,
+      -10.0,
+      4684800.0
+    ],
+    "resampling": "nearest neighbor",
+    "candidate_sampling": "Centers of 10 m model cells inside each candidate polygon"
+  },
+  "method": {
+    "screened_min_fraction": 0.9,
+    "screened_denominator": "All 10 m cell centers in the candidate, including any unobserved in either month",
+    "limitations": "Independent two-month water reference at nominal 30 m, resampled to align with the model. Mixed shore pixels and unobserved months remain uncertain. This audit does not estimate model accuracy or verify forest loss."
+  },
+  "source_report_sha256": "05e451f67310ad0885a66947928c549e6b40d12494ba575d2d60f61697d1eea9",
+  "reference": {
+    "dataset": "JRC Global Surface Water Monthly History",
+    "attribution": "Source: EC JRC/Google",
+    "official_url": "https://global-surface-water.appspot.com/download",
+    "class_url": "https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_4_MonthlyHistory",
+    "mirror_url": "https://source.coop/epoch/jrc-global-surface-water-monthly",
+    "months": [
+      "2018-07",
+      "2018-08"
+    ],
+    "native_resolution_degrees": 0.00025,
+    "native_resolution_nominal_m": 30,
+    "classification_codes": {
+      "0": "Unobserved",
+      "1": "Not water",
+      "2": "Water"
+    },
+    "sources": {
+      "2018-07": [
+        "https://data.source.coop/epoch/jrc-global-surface-water-monthly/tiles/2018/2018_07/2018_07-0000120000-0000960000.tif",
+        "https://data.source.coop/epoch/jrc-global-surface-water-monthly/tiles/2018/2018_07/2018_07-0000120000-0001000000.tif"
+      ],
+      "2018-08": [
+        "https://data.source.coop/epoch/jrc-global-surface-water-monthly/tiles/2018/2018_08/2018_08-0000120000-0000960000.tif",
+        "https://data.source.coop/epoch/jrc-global-surface-water-monthly/tiles/2018/2018_08/2018_08-0000120000-0001000000.tif"
+      ]
+    }
+  },
+  "patches": {
+    "BOS-00001": {
+      "year": 2025,
+      "candidate_area_ha": 106.55,
+      "candidate_pixels": 10655,
+      "both_months_observed_pixels": 10655,
+      "unknown_pixels": 0,
+      "both_months_water_pixels": 10653,
+      "both_months_water_ha": 106.53,
+      "both_months_water_fraction_of_candidate": 0.9998122946973252,
+      "both_months_water_fraction_of_observed": 0.9998122946973252,
+      "screened": true
+    }
+  }
+}

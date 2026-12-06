@@ -1,0 +1,814 @@
+{
+  "mode": "pilot",
+  "title": "Bo\u2018stonliq",
+  "aoi": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          70.00259661401934,
+          41.50001562321349
+        ],
+        [
+          69.94,
+          41.5
+        ],
+        [
+          69.93999964349939,
+          41.55070471312528
+        ],
+        [
+          70.00337120408207,
+          41.55016917611457
+        ],
+        [
+          70.0599995979349,
+          41.54966106894355
+        ],
+        [
+          70.06,
+          41.5
+        ],
+        [
+          70.00259661401934,
+          41.50001562321349
+        ]
+      ]
+    ]
+  },
+  "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "tiles": [
+    {
+      "id": "576000_4592640",
+      "bounds": [
+        69.9103255899763,
+        41.48099233015046,
+        70.00337641692506,
+        41.55093579106554
+      ],
+      "frames": {
+        "2018": {
+          "image": "576000_4592640-2018.png",
+          "forest_image": "576000_4592640-2018-cover.png",
+          "sources": [
+            {
+              "id": "S2B_T42TWM_20180830T061248_L2A",
+              "date": "2018-08-30",
+              "clear_pixels": 292482
+            },
+            {
+              "id": "S2A_T42TWM_20180825T061332_L2A",
+              "date": "2018-08-25",
+              "clear_pixels": 293512
+            },
+            {
+              "id": "S2A_T42TWM_20180716T061733_L2A",
+              "date": "2018-07-16",
+              "clear_pixels": 289219
+            },
+            {
+              "id": "S2B_T42TWM_20180813T062322_L2A",
+              "date": "2018-08-13",
+              "clear_pixels": 293642
+            }
+          ],
+          "clear": 0.9983993420650187
+        },
+        "2019": {
+          "image": "576000_4592640-2019.png",
+          "forest_image": "576000_4592640-2019-cover.png",
+          "sources": [
+            {
+              "id": "S2B_T42TWM_20190825T061403_L2A",
+              "date": "2019-08-25",
+              "clear_pixels": 293568
+            },
+            {
+              "id": "S2B_T42TWM_20190726T061635_L2A",
+              "date": "2019-07-26",
+              "clear_pixels": 294252
+            },
+            {
+              "id": "S2A_T42TWM_20190724T062500_L2A",
+              "date": "2019-07-24",
+              "clear_pixels": 294238
+            },
+            {
+              "id": "S2B_T42TWM_20190716T061201_L2A",
+              "date": "2019-07-16",
+              "clear_pixels": 294239
+            }
+          ],
+          "clear": 1.0
+        },
+        "2020": {
+          "image": "576000_4592640-2020.png",
+          "forest_image": "576000_4592640-2020-cover.png",
+          "sources": [
+            {
+              "id": "S2B_T42TWM_20200822T062013_L2A",
+              "date": "2020-08-22",
+              "clear_pixels": 292950
+            },
+            {
+              "id": "S2A_T42TWM_20200814T061459_L2A",
+              "date": "2020-08-14",
+              "clear_pixels": 294234
+            },
+            {
+              "id": "S2B_T42TWM_20200703T062457_L2A",
+              "date": "2020-07-03",
+              "clear_pixels": 294250
+            },
+            {
+              "id": "S2B_T42TWM_20200819T060932_L2A",
+              "date": "2020-08-19",
+              "clear_pixels": 293822
+            }
+          ],
+          "clear": 0.9999320315101918
+        },
+        "2021": {
+          "image": "576000_4592640-2021.png",
+          "forest_image": "576000_4592640-2021-cover.png",
+          "sources": [
+            {
+              "id": "S2A_T42TWM_20210819T060952_L2A",
+              "date": "2021-08-19",
+              "clear_pixels": 293946
+            },
+            {
+              "id": "S2B_T42TWM_20210725T060951_L2A",
+              "date": "2021-07-25",
+              "clear_pixels": 294254
+            },
+            {
+              "id": "S2B_T42TWM_20210708T062008_L2A",
+              "date": "2021-07-08",
+              "clear_pixels": 294250
+            },
+            {
+              "id": "S2A_T42TWM_20210723T062013_L2A",
+              "date": "2021-07-23",
+              "clear_pixels": 294198
+            }
+          ],
+          "clear": 1.0
+        },
+        "2022": {
+          "image": "576000_4592640-2022.png",
+          "forest_image": "576000_4592640-2022-cover.png",
+          "sources": [
+            {
+              "id": "S2B_42TWM_20220812_0_L2A",
+              "date": "2022-08-12",
+              "clear_pixels": 293686,
+              "collection": "sentinel-2-l2a",
+              "boa_calibration": "already-applied",
+              "sun_azimuth": 150.459868145712,
+              "sun_elevation": 60.1597236104748
+            },
+            {
+              "id": "S2A_42TWM_20220718_0_L2A",
+              "date": "2022-07-18",
+              "clear_pixels": 294246,
+              "collection": "sentinel-2-l2a",
+              "boa_calibration": "already-applied",
+              "sun_azimuth": 144.372334696566,
+              "sun_elevation": 65.5586938144433
+            },
+            {
+              "id": "S2A_42TWM_20220817_0_L2A",
+              "date": "2022-08-17",
+              "clear_pixels": 291480,
+              "collection": "sentinel-2-l2a",
+              "boa_calibration": "already-applied",
+              "sun_azimuth": 152.083017898546,
+              "sun_elevation": 58.8183435048426
+            },
+            {
+              "id": "S2B_42TWL_20220812_0_L2A",
+              "date": "2022-08-12",
+              "clear_pixels": 277806,
+              "collection": "sentinel-2-l2a",
+              "boa_calibration": "already-applied",
+              "sun_azimuth": 149.75777492519,
+              "sun_elevation": 60.9599402566369
+            }
+          ],
+          "clear": 0.9981784444731423
+        },
+        "2023": {
+          "image": "576000_4592640-2023.png",
+          "forest_image": "576000_4592640-2023-cover.png",
+          "sources": [
+            {
+              "id": "S2A_T42TWM_20230819T061638_L2A",
+              "date": "2023-08-19",
+              "clear_pixels": 293934
+            },
+            {
+              "id": "S2A_T42TWM_20230829T061638_L2A",
+              "date": "2023-08-29",
+              "clear_pixels": 291682
+            },
+            {
+              "id": "S2B_T42TWM_20230804T061337_L2A",
+              "date": "2023-08-04",
+              "clear_pixels": 294250
+            },
+            {
+              "id": "S2B_T42TWM_20230817T062540_L2A",
+              "date": "2023-08-17",
+              "clear_pixels": 292454
+            }
+          ],
+          "clear": 0.99891250416307
+        },
+        "2024": {
+          "image": "576000_4592640-2024.png",
+          "forest_image": "576000_4592640-2024-cover.png",
+          "sources": [
+            {
+              "id": "S2B_T42TWM_20240729T060748_L2A",
+              "date": "2024-07-29",
+              "clear_pixels": 294254
+            },
+            {
+              "id": "S2B_T42TWM_20240808T061636_L2A",
+              "date": "2024-08-08",
+              "clear_pixels": 294190
+            },
+            {
+              "id": "S2B_T42TWM_20240722T061655_L2A",
+              "date": "2024-07-22",
+              "clear_pixels": 294250
+            },
+            {
+              "id": "S2B_T42TWM_20240831T062356_L2A",
+              "date": "2024-08-31",
+              "clear_pixels": 290630
+            }
+          ],
+          "clear": 0.9999864063020384
+        },
+        "2025": {
+          "image": "576000_4592640-2025.png",
+          "forest_image": "576000_4592640-2025-cover.png",
+          "sources": [
+            {
+              "id": "S2B_T42TWM_20250826T062130_L2A",
+              "date": "2025-08-26",
+              "clear_pixels": 290606
+            },
+            {
+              "id": "S2A_T42TWM_20250830T061303_L2A",
+              "date": "2025-08-30",
+              "clear_pixels": 292214
+            },
+            {
+              "id": "S2B_T42TWM_20250704T060937_L2A",
+              "date": "2025-07-04",
+              "clear_pixels": 294254
+            },
+            {
+              "id": "S2C_T42TWM_20250821T062630_L2A",
+              "date": "2025-08-21",
+              "clear_pixels": 292930
+            }
+          ],
+          "clear": 0.9967511061871717
+        }
+      },
+      "forest": "576000_4592640-forest-2018.tif"
+    },
+    {
+      "id": "583680_4592640",
+      "bounds": [
+        70.00230348615312,
+        41.48013662456245,
+        70.0954721321841,
+        41.55016917611457
+      ],
+      "frames": {
+        "2018": {
+          "image": "583680_4592640-2018.png",
+          "forest_image": "583680_4592640-2018-cover.png",
+          "sources": [
+            {
+              "id": "S2B_T42TWM_20180830T061248_L2A",
+              "date": "2018-08-30",
+              "clear_pixels": 248287
+            },
+            {
+              "id": "S2A_T42TWM_20180825T061332_L2A",
+              "date": "2018-08-25",
+              "clear_pixels": 253858
+            },
+            {
+              "id": "S2A_T42TWM_20180716T061733_L2A",
+              "date": "2018-07-16",
+              "clear_pixels": 254491
+            },
+            {
+              "id": "S2A_T42TWM_20180815T060631_L2A",
+              "date": "2018-08-15",
+              "clear_pixels": 256962
+            },
+            {
+              "id": "S2B_T42TWM_20180810T061230_L2A",
+              "date": "2018-08-10",
+              "clear_pixels": 258757
+            }
+          ],
+          "clear": 0.9824717123555272
+        },
+        "2019": {
+          "image": "583680_4592640-2019.png",
+          "forest_image": "583680_4592640-2019-cover.png",
+          "sources": [
+            {
+              "id": "S2B_T42TWM_20190825T061403_L2A",
+              "date": "2019-08-25",
+              "clear_pixels": 251536,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 150.379236554565,
+              "sun_elevation": 55.701565622527
+            },
+            {
+              "id": "S2B_T42TWL_20190729T062438_L2A",
+              "date": "2019-07-29",
+              "clear_pixels": 93039,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 145.605988556199,
+              "sun_elevation": 64.3165211224174
+            },
+            {
+              "id": "S2B_T42TWM_20190726T061635_L2A",
+              "date": "2019-07-26",
+              "clear_pixels": 260934,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 141.171494178964,
+              "sun_elevation": 63.0571946517394
+            },
+            {
+              "id": "S2A_T42TWL_20190724T062500_L2A",
+              "date": "2019-07-24",
+              "clear_pixels": 101195,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 144.377065398757,
+              "sun_elevation": 65.2967857375632
+            },
+            {
+              "id": "S2B_T42TWM_20190716T061201_L2A",
+              "date": "2019-07-16",
+              "clear_pixels": 261878,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 139.18667781291,
+              "sun_elevation": 64.7650607893452
+            },
+            {
+              "id": "S2A_T42TWL_20190711T061509_L2A",
+              "date": "2019-07-11",
+              "clear_pixels": 241751,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 137.262474944938,
+              "sun_elevation": 66.1463272937027
+            }
+          ],
+          "clear": 0.9937071133516164
+        },
+        "2020": {
+          "image": "583680_4592640-2020.png",
+          "forest_image": "583680_4592640-2020-cover.png",
+          "sources": [
+            {
+              "id": "S2A_T42TWM_20200814T061459_L2A",
+              "date": "2020-08-14",
+              "clear_pixels": 257677,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 146.939729750884,
+              "sun_elevation": 58.5551476971522
+            },
+            {
+              "id": "S2B_T42TWL_20200822T062013_L2A",
+              "date": "2020-08-22",
+              "clear_pixels": 132212,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 153.217459465534,
+              "sun_elevation": 58.0494169295073
+            },
+            {
+              "id": "S2B_T42TWM_20200819T060932_L2A",
+              "date": "2020-08-19",
+              "clear_pixels": 252404,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 148.591124426,
+              "sun_elevation": 57.1985417927104
+            },
+            {
+              "id": "S2B_T42TWL_20200812T061955_L2A",
+              "date": "2020-08-12",
+              "clear_pixels": 139272,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 149.925927588109,
+              "sun_elevation": 60.838107565251704
+            },
+            {
+              "id": "S2B_T42TWM_20200829T060953_L2A",
+              "date": "2020-08-29",
+              "clear_pixels": 241222,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 151.97254944346,
+              "sun_elevation": 54.2667943783992
+            },
+            {
+              "id": "S2A_T42TWL_20200814T061459_L2A",
+              "date": "2020-08-14",
+              "clear_pixels": 243464,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 146.204108540507,
+              "sun_elevation": 59.3284218197566
+            },
+            {
+              "id": "S2A_T42TWM_20200804T061318_L2A",
+              "date": "2020-08-04",
+              "clear_pixels": 260206,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 143.784059482763,
+              "sun_elevation": 61.006846601428805
+            }
+          ],
+          "clear": 0.977385057144266
+        },
+        "2021": {
+          "image": "583680_4592640-2021.png",
+          "forest_image": "583680_4592640-2021-cover.png",
+          "sources": [
+            {
+              "id": "S2A_T42TWM_20210819T060952_L2A",
+              "date": "2021-08-19",
+              "clear_pixels": 255832,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 148.499819835516,
+              "sun_elevation": 57.2632778157405
+            },
+            {
+              "id": "S2B_T42TWL_20210817T062006_L2A",
+              "date": "2021-08-17",
+              "clear_pixels": 117067,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 151.447128396382,
+              "sun_elevation": 59.5454026820574
+            },
+            {
+              "id": "S2B_T42TWM_20210725T060951_L2A",
+              "date": "2021-07-25",
+              "clear_pixels": 261111,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 141.006925988045,
+              "sun_elevation": 63.137869691927705
+            },
+            {
+              "id": "S2B_T42TWL_20210708T062008_L2A",
+              "date": "2021-07-08",
+              "clear_pixels": 96912,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 142.000738201727,
+              "sun_elevation": 67.6633590165322
+            },
+            {
+              "id": "S2B_T42TWM_20210804T060800_L2A",
+              "date": "2021-08-04",
+              "clear_pixels": 253135,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 143.680312580668,
+              "sun_elevation": 61.0551062084314
+            },
+            {
+              "id": "S2B_T42TWM_20210814T060900_L2A",
+              "date": "2021-08-14",
+              "clear_pixels": 255815,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 146.81477989641,
+              "sun_elevation": 58.6071953190743
+            }
+          ],
+          "clear": 0.9835451824709537
+        },
+        "2022": {
+          "image": "583680_4592640-2022.png",
+          "forest_image": "583680_4592640-2022-cover.png",
+          "sources": [
+            {
+              "id": "S2B_42TWL_20220723_0_L2A",
+              "date": "2022-07-23",
+              "clear_pixels": 84350,
+              "collection": "sentinel-2-l2a",
+              "boa_calibration": "already-applied",
+              "sun_azimuth": 144.204226572963,
+              "sun_elevation": 65.429231040444
+            },
+            {
+              "id": "S2A_42TWL_20220718_0_L2A",
+              "date": "2022-07-18",
+              "clear_pixels": 92286,
+              "collection": "sentinel-2-l2a",
+              "boa_calibration": "already-applied",
+              "sun_azimuth": 143.285591852945,
+              "sun_elevation": 66.3086872670838
+            },
+            {
+              "id": "S2B_42TWM_20220720_0_L2A",
+              "date": "2022-07-20",
+              "clear_pixels": 261673,
+              "collection": "sentinel-2-l2a",
+              "boa_calibration": "already-applied",
+              "sun_azimuth": 139.892602169716,
+              "sun_elevation": 64.07673587998511
+            },
+            {
+              "id": "S2B_42TWM_20220710_0_L2A",
+              "date": "2022-07-10",
+              "clear_pixels": 262359,
+              "collection": "sentinel-2-l2a",
+              "boa_calibration": "already-applied",
+              "sun_azimuth": 138.42062072209,
+              "sun_elevation": 65.5411470353755
+            },
+            {
+              "id": "S2A_42TWM_20220715_0_L2A",
+              "date": "2022-07-15",
+              "clear_pixels": 262336,
+              "collection": "sentinel-2-l2a",
+              "boa_calibration": "already-applied",
+              "sun_azimuth": 139.095723325873,
+              "sun_elevation": 64.8788905776191
+            }
+          ],
+          "clear": 0.994621269881008
+        },
+        "2023": {
+          "image": "583680_4592640-2023.png",
+          "forest_image": "583680_4592640-2023-cover.png",
+          "sources": [
+            {
+              "id": "S2A_T42TWM_20230819T061638_L2A",
+              "date": "2023-08-19",
+              "clear_pixels": 256954,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 148.356751080238,
+              "sun_elevation": 57.4006900454024
+            },
+            {
+              "id": "S2B_T42TWL_20230817T062540_L2A",
+              "date": "2023-08-17",
+              "clear_pixels": 87588,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 151.324715916333,
+              "sun_elevation": 59.6862642641691
+            },
+            {
+              "id": "S2A_T42TWM_20230829T061638_L2A",
+              "date": "2023-08-29",
+              "clear_pixels": 250014,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 151.739555518863,
+              "sun_elevation": 54.4904335504936
+            },
+            {
+              "id": "S2A_T42TWL_20230822T062400_L2A",
+              "date": "2023-08-22",
+              "clear_pixels": 72953,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 152.988306644054,
+              "sun_elevation": 58.263558467955804
+            },
+            {
+              "id": "S2B_T42TWM_20230804T061337_L2A",
+              "date": "2023-08-04",
+              "clear_pixels": 260329,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 143.552602888769,
+              "sun_elevation": 61.1665834276984
+            },
+            {
+              "id": "S2B_T42TWM_20230715T060747_L2A",
+              "date": "2023-07-15",
+              "clear_pixels": 262207,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 139.003146152237,
+              "sun_elevation": 64.9001458195417
+            }
+          ],
+          "clear": 0.9879528583512561
+        },
+        "2024": {
+          "image": "583680_4592640-2024.png",
+          "forest_image": "583680_4592640-2024-cover.png",
+          "sources": [
+            {
+              "id": "S2B_T42TWM_20240729T060748_L2A",
+              "date": "2024-07-29",
+              "clear_pixels": 260303,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 142.070276838469,
+              "sun_elevation": 62.292508906657105
+            },
+            {
+              "id": "S2B_T42TWL_20240702T061955_L2A",
+              "date": "2024-07-02",
+              "clear_pixels": 91815,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 141.78650673442,
+              "sun_elevation": 68.258120687653
+            },
+            {
+              "id": "S2B_T42TWM_20240808T061636_L2A",
+              "date": "2024-08-08",
+              "clear_pixels": 258277,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 144.991266867558,
+              "sun_elevation": 60.0531679140337
+            },
+            {
+              "id": "S2B_T42TWL_20240831T062356_L2A",
+              "date": "2024-08-31",
+              "clear_pixels": 68879,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 156.196942475794,
+              "sun_elevation": 55.2690403541727
+            },
+            {
+              "id": "S2A_T42TWM_20240803T061621_L2A",
+              "date": "2024-08-03",
+              "clear_pixels": 260053,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 143.469316548093,
+              "sun_elevation": 61.2183746913457
+            }
+          ],
+          "clear": 0.985456945503374
+        },
+        "2025": {
+          "image": "583680_4592640-2025.png",
+          "forest_image": "583680_4592640-2025-cover.png",
+          "sources": [
+            {
+              "id": "S2A_T42TWM_20250830T061303_L2A",
+              "date": "2025-08-30",
+              "clear_pixels": 249274,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 152.303745826269,
+              "sun_elevation": 54.0340159229933
+            },
+            {
+              "id": "S2A_T42TWL_20250704T062317_L2A",
+              "date": "2025-07-04",
+              "clear_pixels": 91256,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 141.935951317167,
+              "sun_elevation": 68.1194397779265
+            },
+            {
+              "id": "S2B_T42TWM_20250704T060937_L2A",
+              "date": "2025-07-04",
+              "clear_pixels": 263195,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 138.040613225438,
+              "sun_elevation": 66.1765624623918
+            },
+            {
+              "id": "S2B_T42TWL_20250826T062130_L2A",
+              "date": "2025-08-26",
+              "clear_pixels": 102736,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 154.457781639889,
+              "sun_elevation": 56.9039851147202
+            },
+            {
+              "id": "S2C_T42TWM_20250828T061007_L2A",
+              "date": "2025-08-28",
+              "clear_pixels": 250764,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 151.662558692598,
+              "sun_elevation": 54.6545261756154
+            },
+            {
+              "id": "S2B_T42TWM_20250724T061019_L2A",
+              "date": "2025-07-24",
+              "clear_pixels": 261753,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 140.774543482746,
+              "sun_elevation": 63.3158108404158
+            },
+            {
+              "id": "S2A_T42TWL_20250810T061303_L2A",
+              "date": "2025-08-10",
+              "clear_pixels": 245477,
+              "collection": "sentinel-2-c1-l2a",
+              "sun_azimuth": 144.820471992021,
+              "sun_elevation": 60.4012970921039
+            }
+          ],
+          "clear": 0.9930964112718156
+        }
+      },
+      "forest": "583680_4592640-forest-2018.tif"
+    }
+  ],
+  "statistics": [
+    {
+      "year": 2019,
+      "district": "Bo\u2018stonliq",
+      "patches": 0,
+      "area_ha": 0
+    },
+    {
+      "year": 2020,
+      "district": "Bo\u2018stonliq",
+      "patches": 3,
+      "area_ha": 0.72
+    },
+    {
+      "year": 2021,
+      "district": "Bo\u2018stonliq",
+      "patches": 4,
+      "area_ha": 1.15
+    },
+    {
+      "year": 2022,
+      "district": "Bo\u2018stonliq",
+      "patches": 5,
+      "area_ha": 1.08
+    },
+    {
+      "year": 2023,
+      "district": "Bo\u2018stonliq",
+      "patches": 6,
+      "area_ha": 0.84
+    },
+    {
+      "year": 2024,
+      "district": "Bo\u2018stonliq",
+      "patches": 15,
+      "area_ha": 4.69
+    },
+    {
+      "year": 2025,
+      "district": "Bo\u2018stonliq",
+      "patches": 62,
+      "area_ha": 20.28
+    }
+  ],
+  "model": {
+    "n": 16000,
+    "tp": 6984,
+    "fp": 1222,
+    "fn": 1016,
+    "tn": 6778,
+    "precision": 0.8511,
+    "recall": 0.873,
+    "f1": 0.8619,
+    "reference": "ESA WorldCover 2021, weak labels",
+    "training_pixels": 16000,
+    "split": "spatial 2 km blocks with boundary buffers; class-stratified sample"
+  },
+  "hansen": [
+    {
+      "error": "CURL error: Connection timed out after 25002 milliseconds"
+    },
+    {
+      "error": "CURL error: Connection timed out after 25001 milliseconds"
+    }
+  ],
+  "missing_summers": [],
+  "area_ha": 5578.85,
+  "usable_pct_by_year": {
+    "2018": 99.09,
+    "2019": 99.7,
+    "2020": 98.93,
+    "2021": 99.22,
+    "2022": 99.65,
+    "2023": 99.37,
+    "2024": 99.31,
+    "2025": 99.5
+  },
+  "forest_raster": "forest-2018.tif",
+  "manual": {
+    "status": "pending",
+    "reviewed": 0,
+    "minimum": 50
+  },
+  "ndvi_drop": 0.18,
+  "min_area_ha": 0.1
+}

@@ -1,0 +1,41 @@
+{
+  "source": "Hansen Global Forest Change v1.13 (2019\u20132025 loss years)",
+  "scopes": {
+    "pilot": {
+      "n": 94625,
+      "tp": 10,
+      "fp": 704,
+      "fn": 1,
+      "tn": 93910,
+      "precision": 0.014,
+      "recall": 0.9091,
+      "f1": 0.0276,
+      "method": "Hansen loss years 2019\u20132025; >=50% model loss in a Hansen cell",
+      "sources": [
+        "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_lossyear_50N_060E.tif",
+        "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_lossyear_50N_070E.tif"
+      ],
+      "interpretation": "product agreement, separate from manual accuracy",
+      "scope": "pilot",
+      "paired_coverage_pct": null
+    },
+    "district": {
+      "n": 1634345,
+      "tp": 0,
+      "fp": 53522,
+      "fn": 0,
+      "tn": 1580823,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "method": "Hansen loss years 2019\u20132025; >=50% model loss in a Hansen cell",
+      "sources": [
+        "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_lossyear_50N_060E.tif",
+        "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_lossyear_50N_070E.tif"
+      ],
+      "interpretation": "product agreement, separate from manual accuracy",
+      "scope": "district_partial",
+      "paired_coverage_pct": 18.31
+    }
+  }
+}

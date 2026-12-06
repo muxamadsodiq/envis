@@ -1,0 +1,11 @@
+{
+  "sourcesVerified": 24,
+  "associationsVerified": 2583,
+  "mapCandidatesVerified": 343,
+  "centroidInsideCandidates": 3,
+  "districtGeneration": "2026-12-05T21:46:17.099886+00:00",
+  "summarySha256": "8217d340ef341da0fcbe1766eceb16234bc88ab99b39ecdeebcf1d8051ee59d9",
+  "hotspotsSha256": "0bfe6c8e18b423cd9bd5700350606465fb288801f7c7667f865eb610d3790358",
+  "accuracyPercent": null,
+  "causesAssigned": 0
+}

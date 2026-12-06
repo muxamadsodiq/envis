@@ -1,0 +1,886 @@
+{
+  "status": "completed",
+  "release_decision": "retain published weights",
+  "interpretation": "New northern Bo‘stonliq weak-label evaluation. Both training and selection were frozen first.",
+  "manualValidation": {
+    "status": "pending",
+    "reviewed": 0,
+    "minimum": 50
+  },
+  "composites": [
+    {
+      "tile": "583680_4608000",
+      "year": 2021,
+      "sha256": "98fd9e9b170809c81843683840031e7e92c36c4e72e049fc5de2d3495b9fdb98",
+      "source": "Mac collector",
+      "dates": [
+        "2021-07-25",
+        "2021-07-30",
+        "2021-08-04",
+        "2021-08-14",
+        "2021-08-19"
+      ],
+      "inside_pixels": 589824,
+      "valid_pixels": 588699,
+      "median_clear_dates": 5.0
+    },
+    {
+      "tile": "583680_4608000",
+      "year": 2023,
+      "sha256": "ded8fda9608c57968709344ab7edef2501bf0a155477c58a975d638be8743efa",
+      "source": "Mac collector",
+      "dates": [
+        "2023-07-15",
+        "2023-08-04",
+        "2023-08-19",
+        "2023-08-29"
+      ],
+      "inside_pixels": 589824,
+      "valid_pixels": 587671,
+      "median_clear_dates": 4.0
+    },
+    {
+      "tile": "583680_4608000",
+      "year": 2024,
+      "sha256": "46f5b3deedf04c3649d4f846abe9b4f6f5b3df1e73fa1b44f33647e0c3bfa1ba",
+      "source": "Mac collector",
+      "dates": [
+        "2024-07-04",
+        "2024-07-09",
+        "2024-07-24",
+        "2024-07-29",
+        "2024-08-03",
+        "2024-08-13"
+      ],
+      "inside_pixels": 589824,
+      "valid_pixels": 583920,
+      "median_clear_dates": 5.0
+    },
+    {
+      "tile": "583680_4608000",
+      "year": 2025,
+      "sha256": "7628f05d2d0fc80400e505c862bf88d8134d76dc3503f710756afbf1e58773c4",
+      "source": "Mac collector",
+      "dates": [
+        "2025-07-04",
+        "2025-07-24",
+        "2025-08-28",
+        "2025-08-30"
+      ],
+      "inside_pixels": 589824,
+      "valid_pixels": 588904,
+      "median_clear_dates": 4.0
+    },
+    {
+      "tile": "606720_4615680",
+      "year": 2021,
+      "sha256": "e1f9b7f13347884107f1709c8466b38a538db76ca815ce85169b0207edc2c8b2",
+      "source": "Mac collector",
+      "dates": [
+        "2021-07-05",
+        "2021-07-25",
+        "2021-07-30",
+        "2021-08-04",
+        "2021-08-14",
+        "2021-08-19"
+      ],
+      "inside_pixels": 589824,
+      "valid_pixels": 567268,
+      "median_clear_dates": 5.0
+    },
+    {
+      "tile": "606720_4615680",
+      "year": 2023,
+      "sha256": "6f3c67ef1ddaffd779432a2f7e9cb3c5c44ddb0925ef747e32411d4ab268f19c",
+      "source": "Mac collector",
+      "dates": [
+        "2023-07-15",
+        "2023-08-04",
+        "2023-08-14",
+        "2023-08-19",
+        "2023-08-29"
+      ],
+      "inside_pixels": 589824,
+      "valid_pixels": 564641,
+      "median_clear_dates": 4.0
+    },
+    {
+      "tile": "606720_4615680",
+      "year": 2024,
+      "sha256": "ead0eacc0d8df0a59767aedb97c8ab9a00e57e2bc4ba836fcca1d456dbb78050",
+      "source": "Ubuntu staged district composite",
+      "dates": [
+        "2024-07-04",
+        "2024-07-29",
+        "2024-08-03",
+        "2024-08-08"
+      ],
+      "inside_pixels": 589824,
+      "valid_pixels": 565532,
+      "median_clear_dates": 4.0
+    },
+    {
+      "tile": "606720_4615680",
+      "year": 2025,
+      "sha256": "d4e4f3f55c79669f360e1a8cc76f4d414f7973494b1e554f00970e2a616287e8",
+      "source": "Ubuntu staged district composite",
+      "dates": [
+        "2025-07-01",
+        "2025-07-04",
+        "2025-07-19",
+        "2025-07-21",
+        "2025-08-10"
+      ],
+      "inside_pixels": 589824,
+      "valid_pixels": 579603,
+      "median_clear_dates": 4.0
+    },
+    {
+      "tile": "614400_4623360",
+      "year": 2021,
+      "sha256": "5065e207318fad2718941bf16ad17c425c92d31eba43ab70794a51f8ee8cc06a",
+      "source": "Mac collector",
+      "dates": [
+        "2021-07-05",
+        "2021-07-15",
+        "2021-07-20",
+        "2021-07-25",
+        "2021-07-30",
+        "2021-08-04",
+        "2021-08-14",
+        "2021-08-19"
+      ],
+      "inside_pixels": 589824,
+      "valid_pixels": 570307,
+      "median_clear_dates": 5.0
+    },
+    {
+      "tile": "614400_4623360",
+      "year": 2023,
+      "sha256": "9f6369af1a113baed42ebc4271cddd09054cae15ce1988eeebae4a1893b0d042",
+      "source": "Mac collector",
+      "dates": [
+        "2023-07-10",
+        "2023-07-15",
+        "2023-07-20",
+        "2023-07-30",
+        "2023-08-04",
+        "2023-08-14",
+        "2023-08-19",
+        "2023-08-29"
+      ],
+      "inside_pixels": 589824,
+      "valid_pixels": 576871,
+      "median_clear_dates": 7.0
+    },
+    {
+      "tile": "614400_4623360",
+      "year": 2024,
+      "sha256": "c8935e3aee9c1f9bafb8d818be1dddc22d8f9f19cad79dd4099450a716d8fb33",
+      "source": "Ubuntu staged district composite",
+      "dates": [
+        "2024-07-04",
+        "2024-07-29",
+        "2024-08-03",
+        "2024-08-08"
+      ],
+      "inside_pixels": 589824,
+      "valid_pixels": 563323,
+      "median_clear_dates": 4.0
+    },
+    {
+      "tile": "614400_4623360",
+      "year": 2025,
+      "sha256": "bfa2af274f69dfe7e905a8c442a15a430e32e0e54d5638e54b23bd67314cbbe6",
+      "source": "Ubuntu staged district composite",
+      "dates": [
+        "2025-07-01",
+        "2025-07-04",
+        "2025-07-21",
+        "2025-08-10"
+      ],
+      "inside_pixels": 589824,
+      "valid_pixels": 577490,
+      "median_clear_dates": 4.0
+    }
+  ],
+  "cover": {
+    "task": "cover",
+    "scope": "Three new northern Bo‘stonliq holdout tiles",
+    "reference": "ESA WorldCover 2021 v200 tree-cover class",
+    "holdout_sha256": "30d1d4bd90ee0ed7a942e9dd11e6b6f266e6739aaf7b5b62f2b0b94d68c96907",
+    "published_sha256": "debfcf337b74cbbf7724a96f14077f5dd6b5ea51a0efb393b670e0b9f3638eb0",
+    "evaluated_at": "2026-12-05T18:59:06.385214+00:00",
+    "holdout_spatial_blocks": 64,
+    "disjoint_from_development_and_original_blocks": true,
+    "published_model_bytes": 59677,
+    "selection": {
+      "task": "cover",
+      "scope": "Partial Bo‘stonliq district development only",
+      "crs": "EPSG:32642",
+      "reference": "ESA WorldCover 2021 v200 tree-cover class",
+      "reference_key": "cover",
+      "feature_order": [
+        "B04",
+        "B08",
+        "B11",
+        "B12",
+        "B03",
+        "B02",
+        "NDVI",
+        "NBR",
+        "NDMI",
+        "NDVI_mean_50m",
+        "NDVI_standard_deviation_50m",
+        "NBR_mean_50m",
+        "NBR_standard_deviation_50m",
+        "NDMI_mean_50m",
+        "NDMI_standard_deviation_50m"
+      ],
+      "development_years": [
+        2021
+      ],
+      "development_sha256": "17582ddf4da5a0683d88519a29e31e61f106c39b5b29c75d605e4bf352c73d17",
+      "frozen_at": "2026-12-05T18:52:04.253067+00:00",
+      "selection_rule": "Maximize AP on selection blocks, then F1 and smaller feature/leaf counts. The operating threshold maximizes F1 on those same selection blocks.",
+      "calibration_method": "Unweighted sigmoid fit on spatial blocks disjoint from fitting and selection blocks",
+      "seed": 20261206,
+      "candidates": {
+        "spectral-15": {
+          "parameters": {
+            "max_iter": 120,
+            "max_leaf_nodes": 15,
+            "learning_rate": 0.07,
+            "l2_regularization": 2,
+            "early_stopping": false,
+            "random_state": 20261206
+          },
+          "n_features": 9,
+          "validation": {
+            "n": 51231,
+            "positives": 1925,
+            "negatives": 49306,
+            "tp": 1049,
+            "fp": 1471,
+            "fn": 876,
+            "tn": 47835,
+            "precision": 0.41627,
+            "recall": 0.544935,
+            "f1": 0.471991,
+            "accuracy": 0.954188,
+            "average_precision": 0.458936,
+            "brier": 0.02675,
+            "prevalence_only_brier": 0.036163,
+            "mean_score": 0.04606,
+            "weak_label_prevalence": 0.037575,
+            "calibration_error_10_bins": 0.008485
+          },
+          "raw_validation_brier": 0.047589,
+          "model_fit_seconds": 0.534,
+          "sigmoid_slope": 1.1706954453750715,
+          "threshold": 0.291359965721252
+        },
+        "texture-15": {
+          "parameters": {
+            "max_iter": 120,
+            "max_leaf_nodes": 15,
+            "learning_rate": 0.07,
+            "l2_regularization": 2,
+            "early_stopping": false,
+            "random_state": 20261206
+          },
+          "n_features": 15,
+          "validation": {
+            "n": 51231,
+            "positives": 1925,
+            "negatives": 49306,
+            "tp": 1094,
+            "fp": 1208,
+            "fn": 831,
+            "tn": 48098,
+            "precision": 0.475239,
+            "recall": 0.568312,
+            "f1": 0.517625,
+            "accuracy": 0.9602,
+            "average_precision": 0.512794,
+            "brier": 0.024761,
+            "prevalence_only_brier": 0.036163,
+            "mean_score": 0.042777,
+            "weak_label_prevalence": 0.037575,
+            "calibration_error_10_bins": 0.005723
+          },
+          "raw_validation_brier": 0.041485,
+          "model_fit_seconds": 0.621,
+          "sigmoid_slope": 1.1743811150067478,
+          "threshold": 0.3044816033583202
+        },
+        "texture-31": {
+          "parameters": {
+            "max_iter": 150,
+            "max_leaf_nodes": 31,
+            "learning_rate": 0.06,
+            "l2_regularization": 3,
+            "early_stopping": false,
+            "random_state": 20261206
+          },
+          "n_features": 15,
+          "validation": {
+            "n": 51231,
+            "positives": 1925,
+            "negatives": 49306,
+            "tp": 1107,
+            "fp": 1132,
+            "fn": 818,
+            "tn": 48174,
+            "precision": 0.494417,
+            "recall": 0.575065,
+            "f1": 0.5317,
+            "accuracy": 0.961937,
+            "average_precision": 0.540257,
+            "brier": 0.024058,
+            "prevalence_only_brier": 0.036163,
+            "mean_score": 0.042082,
+            "weak_label_prevalence": 0.037575,
+            "calibration_error_10_bins": 0.005528
+          },
+          "raw_validation_brier": 0.039233,
+          "model_fit_seconds": 0.876,
+          "sigmoid_slope": 1.1381899416115338,
+          "threshold": 0.31301285703899023
+        }
+      },
+      "winner": "texture-31",
+      "chosen_model_sha256": "727f06117e4f4a9bbeb2c4095bbbf1546ff9ce489fab190c97178837881c6e66",
+      "chosen_model_bytes": 259753
+    },
+    "holdout_tiles": 3,
+    "holdout_scene_ids": {
+      "2021": [
+        "S2A_T42TWM_20210730T060635_L2A",
+        "S2A_T42TWM_20210819T060952_L2A",
+        "S2A_T42TXM_20210720T060953_L2A",
+        "S2A_T42TXM_20210730T060635_L2A",
+        "S2A_T42TXM_20210819T060952_L2A",
+        "S2B_T42TWM_20210725T060951_L2A",
+        "S2B_T42TWM_20210804T060800_L2A",
+        "S2B_T42TWM_20210814T060900_L2A",
+        "S2B_T42TXM_20210705T060756_L2A",
+        "S2B_T42TXM_20210715T060952_L2A",
+        "S2B_T42TXM_20210725T060951_L2A",
+        "S2B_T42TXM_20210804T060800_L2A",
+        "S2B_T42TXM_20210814T060900_L2A"
+      ]
+    },
+    "aggregate": {
+      "candidate": {
+        "n": 87170,
+        "positives": 6657,
+        "negatives": 80513,
+        "tp": 3986,
+        "fp": 558,
+        "fn": 2671,
+        "tn": 79955,
+        "precision": 0.877201,
+        "recall": 0.598768,
+        "f1": 0.711722,
+        "accuracy": 0.962957,
+        "average_precision": 0.855454,
+        "brier": 0.034219,
+        "prevalence_only_brier": 0.070536,
+        "mean_score": 0.040313,
+        "weak_label_prevalence": 0.076368,
+        "calibration_error_10_bins": 0.036055
+      },
+      "published": {
+        "n": 87170,
+        "positives": 6657,
+        "negatives": 80513,
+        "tp": 4206,
+        "fp": 834,
+        "fn": 2451,
+        "tn": 79679,
+        "precision": 0.834524,
+        "recall": 0.631816,
+        "f1": 0.719159,
+        "accuracy": 0.962315,
+        "average_precision": 0.834876,
+        "brier": 0.026974,
+        "prevalence_only_brier": 0.070536,
+        "mean_score": 0.090119,
+        "weak_label_prevalence": 0.076368,
+        "calibration_error_10_bins": 0.013982
+      }
+    },
+    "candidate_unadjusted_brier": 0.024903,
+    "holdout_model_seconds": {
+      "candidate": 0.1169,
+      "published": 0.0093
+    },
+    "paired_f1_difference_2km_percentile_interval": {
+      "spatial_blocks": 64,
+      "defined_replicates": 5000,
+      "interval": [
+        -0.034694,
+        0.014104
+      ]
+    },
+    "by_year": {
+      "2021": {
+        "candidate": {
+          "n": 87170,
+          "positives": 6657,
+          "negatives": 80513,
+          "tp": 3986,
+          "fp": 558,
+          "fn": 2671,
+          "tn": 79955,
+          "precision": 0.877201,
+          "recall": 0.598768,
+          "f1": 0.711722,
+          "accuracy": 0.962957,
+          "average_precision": 0.855454,
+          "brier": 0.034219,
+          "prevalence_only_brier": 0.070536,
+          "mean_score": 0.040313,
+          "weak_label_prevalence": 0.076368,
+          "calibration_error_10_bins": 0.036055
+        },
+        "published": {
+          "n": 87170,
+          "positives": 6657,
+          "negatives": 80513,
+          "tp": 4206,
+          "fp": 834,
+          "fn": 2451,
+          "tn": 79679,
+          "precision": 0.834524,
+          "recall": 0.631816,
+          "f1": 0.719159,
+          "accuracy": 0.962315,
+          "average_precision": 0.834876,
+          "brier": 0.026974,
+          "prevalence_only_brier": 0.070536,
+          "mean_score": 0.090119,
+          "weak_label_prevalence": 0.076368,
+          "calibration_error_10_bins": 0.013982
+        }
+      }
+    },
+    "interpretation": "External agreement with mapped weak labels, conditional on the declared target sampling. Calibration and absolute metrics do not establish independent forest-loss accuracy."
+  },
+  "loss": {
+    "task": "loss",
+    "scope": "Three new northern Bo‘stonliq holdout tiles",
+    "reference": "Esri and Impact Observatory annual 10 m tree-to-non-tree transitions",
+    "holdout_sha256": "6b0ca1750cb8b9b717c91a8870035734dfe21a55504411c3074c8c89b323580d",
+    "published_sha256": "02d4b9dae45a7d027816b467863f77820a3b8523ffb8d7303cc01385dbcd36dc",
+    "evaluated_at": "2026-12-05T19:03:04.534797+00:00",
+    "holdout_spatial_blocks": 18,
+    "disjoint_from_development_and_original_blocks": true,
+    "published_model_bytes": 86255,
+    "selection": {
+      "task": "loss",
+      "scope": "Partial Bo‘stonliq district development 2019–2023",
+      "crs": "EPSG:32642",
+      "reference": "Esri and Impact Observatory annual 10 m tree-to-non-tree transitions",
+      "reference_key": "impact",
+      "feature_order": [
+        "before_B04",
+        "before_B08",
+        "before_B11",
+        "before_B12",
+        "before_B03",
+        "before_B02",
+        "before_NDVI",
+        "before_NBR",
+        "before_NDMI",
+        "after_B04",
+        "after_B08",
+        "after_B11",
+        "after_B12",
+        "after_B03",
+        "after_B02",
+        "after_NDVI",
+        "after_NBR",
+        "after_NDMI",
+        "delta_B04",
+        "delta_B08",
+        "delta_B11",
+        "delta_B12",
+        "delta_B03",
+        "delta_B02",
+        "delta_NDVI",
+        "delta_NBR",
+        "delta_NDMI",
+        "before_NDVI_mean_50m",
+        "before_NDVI_standard_deviation_50m",
+        "before_NBR_mean_50m",
+        "before_NBR_standard_deviation_50m",
+        "before_NDMI_mean_50m",
+        "before_NDMI_standard_deviation_50m",
+        "after_NDVI_mean_50m",
+        "after_NDVI_standard_deviation_50m",
+        "after_NBR_mean_50m",
+        "after_NBR_standard_deviation_50m",
+        "after_NDMI_mean_50m",
+        "after_NDMI_standard_deviation_50m",
+        "delta_NDVI_mean_50m",
+        "delta_NDVI_standard_deviation_50m",
+        "delta_NBR_mean_50m",
+        "delta_NBR_standard_deviation_50m",
+        "delta_NDMI_mean_50m",
+        "delta_NDMI_standard_deviation_50m"
+      ],
+      "development_years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "development_sha256": "b8e47172d0ea1f049c74811de229217c4afacad0ec26da7e8dc64b6d59d9db1d",
+      "frozen_at": "2026-12-05T18:52:25.736855+00:00",
+      "selection_rule": "Maximize AP on selection blocks, then F1 and smaller feature/leaf counts. The operating threshold maximizes F1 on those same selection blocks.",
+      "calibration_method": "Unweighted sigmoid fit on spatial blocks disjoint from fitting and selection blocks",
+      "seed": 20261206,
+      "candidates": {
+        "spectral-15": {
+          "parameters": {
+            "max_iter": 120,
+            "max_leaf_nodes": 15,
+            "learning_rate": 0.07,
+            "l2_regularization": 2,
+            "early_stopping": false,
+            "random_state": 20261206
+          },
+          "n_features": 27,
+          "validation": {
+            "n": 441,
+            "positives": 140,
+            "negatives": 301,
+            "tp": 126,
+            "fp": 200,
+            "fn": 14,
+            "tn": 101,
+            "precision": 0.386503,
+            "recall": 0.9,
+            "f1": 0.540773,
+            "accuracy": 0.514739,
+            "average_precision": 0.363793,
+            "brier": 0.214571,
+            "prevalence_only_brier": 0.216679,
+            "mean_score": 0.340568,
+            "weak_label_prevalence": 0.31746,
+            "calibration_error_10_bins": 0.052552
+          },
+          "raw_validation_brier": 0.232019,
+          "model_fit_seconds": 0.928,
+          "sigmoid_slope": 0.4839496385954899,
+          "threshold": 0.2637021366863772
+        },
+        "texture-15": {
+          "parameters": {
+            "max_iter": 120,
+            "max_leaf_nodes": 15,
+            "learning_rate": 0.07,
+            "l2_regularization": 2,
+            "early_stopping": false,
+            "random_state": 20261206
+          },
+          "n_features": 45,
+          "validation": {
+            "n": 441,
+            "positives": 140,
+            "negatives": 301,
+            "tp": 134,
+            "fp": 242,
+            "fn": 6,
+            "tn": 59,
+            "precision": 0.356383,
+            "recall": 0.957143,
+            "f1": 0.51938,
+            "accuracy": 0.437642,
+            "average_precision": 0.350764,
+            "brier": 0.223685,
+            "prevalence_only_brier": 0.216679,
+            "mean_score": 0.376653,
+            "weak_label_prevalence": 0.31746,
+            "calibration_error_10_bins": 0.078952
+          },
+          "raw_validation_brier": 0.23839,
+          "model_fit_seconds": 1.501,
+          "sigmoid_slope": 0.6416569861785328,
+          "threshold": 0.21090852932274012
+        },
+        "texture-31": {
+          "parameters": {
+            "max_iter": 150,
+            "max_leaf_nodes": 31,
+            "learning_rate": 0.06,
+            "l2_regularization": 3,
+            "early_stopping": false,
+            "random_state": 20261206
+          },
+          "n_features": 45,
+          "validation": {
+            "n": 441,
+            "positives": 140,
+            "negatives": 301,
+            "tp": 130,
+            "fp": 232,
+            "fn": 10,
+            "tn": 69,
+            "precision": 0.359116,
+            "recall": 0.928571,
+            "f1": 0.517928,
+            "accuracy": 0.451247,
+            "average_precision": 0.335035,
+            "brier": 0.229319,
+            "prevalence_only_brier": 0.216679,
+            "mean_score": 0.372843,
+            "weak_label_prevalence": 0.31746,
+            "calibration_error_10_bins": 0.081546
+          },
+          "raw_validation_brier": 0.251535,
+          "model_fit_seconds": 1.568,
+          "sigmoid_slope": 0.5580308575937365,
+          "threshold": 0.224950700585733
+        }
+      },
+      "winner": "spectral-15",
+      "chosen_model_sha256": "d8e8aa2ceb872d742dc7c0b82822e3b727833c81f57f7d97515b526e309ff0ef",
+      "chosen_model_bytes": 113103
+    },
+    "holdout_tiles": 2,
+    "holdout_scene_ids": {
+      "2023": [
+        "S2A_T42TWM_20230819T061638_L2A",
+        "S2A_T42TWM_20230829T061638_L2A",
+        "S2B_T42TWM_20230715T060747_L2A",
+        "S2B_T42TWM_20230804T061337_L2A"
+      ],
+      "2024": [
+        "S2A_T42TWM_20240704T061513_L2A",
+        "S2A_T42TWM_20240724T060632_L2A",
+        "S2A_T42TWM_20240803T061621_L2A",
+        "S2A_T42TWM_20240813T060918_L2A",
+        "S2A_T42TXM_20240704T061513_L2A",
+        "S2A_T42TXM_20240803T061621_L2A",
+        "S2B_T42TWM_20240709T060951_L2A",
+        "S2B_T42TWM_20240729T060748_L2A",
+        "S2B_T42TWM_20240808T061636_L2A",
+        "S2B_T42TXM_20240729T060748_L2A",
+        "S2B_T42TXM_20240808T061636_L2A"
+      ],
+      "2025": [
+        "S2A_T42TWM_20250701T061306_L2A",
+        "S2A_T42TWM_20250721T061308_L2A",
+        "S2A_T42TWM_20250830T061303_L2A",
+        "S2A_T42TXM_20250701T061306_L2A",
+        "S2A_T42TXM_20250721T061308_L2A",
+        "S2A_T42TXM_20250810T061303_L2A",
+        "S2B_T42TWM_20250704T060937_L2A",
+        "S2B_T42TWM_20250724T061019_L2A",
+        "S2B_T42TXM_20250704T060937_L2A",
+        "S2C_T42TWM_20250719T061012_L2A",
+        "S2C_T42TWM_20250828T061007_L2A"
+      ]
+    },
+    "aggregate": {
+      "candidate": {
+        "n": 7179,
+        "positives": 947,
+        "negatives": 6232,
+        "tp": 570,
+        "fp": 2692,
+        "fn": 377,
+        "tn": 3540,
+        "precision": 0.174739,
+        "recall": 0.601901,
+        "f1": 0.270848,
+        "accuracy": 0.572503,
+        "average_precision": 0.206418,
+        "brier": 0.132657,
+        "prevalence_only_brier": 0.114512,
+        "mean_score": 0.265307,
+        "weak_label_prevalence": 0.131913,
+        "calibration_error_10_bins": 0.133473
+      },
+      "published": {
+        "n": 7179,
+        "positives": 947,
+        "negatives": 6232,
+        "tp": 532,
+        "fp": 2081,
+        "fn": 415,
+        "tn": 4151,
+        "precision": 0.203597,
+        "recall": 0.561774,
+        "f1": 0.298876,
+        "accuracy": 0.652319,
+        "average_precision": 0.265755,
+        "brier": 0.210274,
+        "prevalence_only_brier": 0.114512,
+        "mean_score": 0.448629,
+        "weak_label_prevalence": 0.131913,
+        "calibration_error_10_bins": 0.316717
+      }
+    },
+    "candidate_unadjusted_brier": 0.13898,
+    "holdout_model_seconds": {
+      "candidate": 0.0258,
+      "published": 0.0009
+    },
+    "paired_f1_difference_2km_percentile_interval": {
+      "spatial_blocks": 18,
+      "defined_replicates": 5000,
+      "interval": [
+        -0.056777,
+        -0.002463
+      ]
+    },
+    "by_year": {
+      "2024": {
+        "candidate": {
+          "n": 3754,
+          "positives": 434,
+          "negatives": 3320,
+          "tp": 85,
+          "fp": 431,
+          "fn": 349,
+          "tn": 2889,
+          "precision": 0.164729,
+          "recall": 0.195853,
+          "f1": 0.178947,
+          "accuracy": 0.792222,
+          "average_precision": 0.149677,
+          "brier": 0.109201,
+          "prevalence_only_brier": 0.102244,
+          "mean_score": 0.19697,
+          "weak_label_prevalence": 0.11561,
+          "calibration_error_10_bins": 0.08136
+        },
+        "published": {
+          "n": 3754,
+          "positives": 434,
+          "negatives": 3320,
+          "tp": 113,
+          "fp": 417,
+          "fn": 321,
+          "tn": 2903,
+          "precision": 0.213208,
+          "recall": 0.260369,
+          "f1": 0.23444,
+          "accuracy": 0.80341,
+          "average_precision": 0.201371,
+          "brier": 0.19691,
+          "prevalence_only_brier": 0.102244,
+          "mean_score": 0.427432,
+          "weak_label_prevalence": 0.11561,
+          "calibration_error_10_bins": 0.312019
+        }
+      },
+      "2025": {
+        "candidate": {
+          "n": 3425,
+          "positives": 513,
+          "negatives": 2912,
+          "tp": 485,
+          "fp": 2261,
+          "fn": 28,
+          "tn": 651,
+          "precision": 0.176621,
+          "recall": 0.945419,
+          "f1": 0.297637,
+          "accuracy": 0.331679,
+          "average_precision": 0.248044,
+          "brier": 0.158365,
+          "prevalence_only_brier": 0.127347,
+          "mean_score": 0.340208,
+          "weak_label_prevalence": 0.149781,
+          "calibration_error_10_bins": 0.190591
+        },
+        "published": {
+          "n": 3425,
+          "positives": 513,
+          "negatives": 2912,
+          "tp": 419,
+          "fp": 1664,
+          "fn": 94,
+          "tn": 1248,
+          "precision": 0.201152,
+          "recall": 0.816764,
+          "f1": 0.322804,
+          "accuracy": 0.486715,
+          "average_precision": 0.323122,
+          "brier": 0.224922,
+          "prevalence_only_brier": 0.127347,
+          "mean_score": 0.471862,
+          "weak_label_prevalence": 0.149781,
+          "calibration_error_10_bins": 0.322081
+        }
+      }
+    },
+    "interpretation": "External agreement with mapped weak labels, conditional on the declared target sampling. Calibration and absolute metrics do not establish independent forest-loss accuracy.",
+    "cover_gated_comparison": {
+      "candidate": {
+        "kept": 6045,
+        "kept_positives": 783,
+        "metrics": {
+          "n": 7179,
+          "positives": 947,
+          "negatives": 6232,
+          "tp": 465,
+          "fp": 2180,
+          "fn": 482,
+          "tn": 4052,
+          "precision": 0.175803,
+          "recall": 0.491024,
+          "f1": 0.258909,
+          "accuracy": 0.629196,
+          "average_precision": 0.188604
+        }
+      },
+      "published": {
+        "kept": 6285,
+        "kept_positives": 792,
+        "metrics": {
+          "n": 7179,
+          "positives": 947,
+          "negatives": 6232,
+          "tp": 416,
+          "fp": 1577,
+          "fn": 531,
+          "tn": 4655,
+          "precision": 0.208731,
+          "recall": 0.439282,
+          "f1": 0.282993,
+          "accuracy": 0.706366,
+          "average_precision": 0.228766
+        }
+      },
+      "paired_f1_difference_2km_percentile_interval": {
+        "spatial_blocks": 18,
+        "defined_replicates": 5000,
+        "interval": [
+          -0.056604,
+          0.00531
+        ]
+      }
+    },
+    "holdout_tile_support": {
+      "western": {
+        "n": 7178,
+        "positives": 946
+      },
+      "central": {
+        "n": 1,
+        "positives": 1
+      },
+      "eastern": {
+        "n": 0,
+        "positives": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "evaluatedAt": "2026-12-05T20:05:24.481832+00:00",
+  "scope": "Bo‘stonliq district-wide sampling frame, fixed holdout geography",
+  "reference": "Esri and Impact Observatory annual 10 m tree-to-non-tree transitions",
+  "spatialBlocks": 94,
+  "evaluatedTiles": 16,
+  "candidateTrainingYears": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "testYears": [
+    2024,
+    2025
+  ],
+  "n": 15061,
+  "published": {
+    "n": 15061,
+    "positives": 3972,
+    "tp": 2828,
+    "fp": 4912,
+    "fn": 1144,
+    "tn": 6177,
+    "precision": 0.365375,
+    "recall": 0.711984,
+    "f1": 0.482923,
+    "average_precision": 0.520697,
+    "brier": 0.223304
+  },
+  "retrained": {
+    "n": 15061,
+    "positives": 3972,
+    "tp": 1220,
+    "fp": 1610,
+    "fn": 2752,
+    "tn": 9479,
+    "precision": 0.431095,
+    "recall": 0.30715,
+    "f1": 0.358718,
+    "average_precision": 0.389072,
+    "brier": 0.193902
+  },
+  "annual": {
+    "2024": {
+      "published": {
+        "n": 7356,
+        "positives": 1241,
+        "tp": 607,
+        "fp": 1978,
+        "fn": 634,
+        "tn": 4137,
+        "precision": 0.234816,
+        "recall": 0.489122,
+        "f1": 0.317303,
+        "average_precision": 0.274737,
+        "brier": 0.214754
+      },
+      "retrained": {
+        "n": 7356,
+        "positives": 1241,
+        "tp": 453,
+        "fp": 1119,
+        "fn": 788,
+        "tn": 4996,
+        "precision": 0.288168,
+        "recall": 0.365028,
+        "f1": 0.322076,
+        "average_precision": 0.250407,
+        "brier": 0.134815
+      }
+    },
+    "2025": {
+      "published": {
+        "n": 7705,
+        "positives": 2731,
+        "tp": 2221,
+        "fp": 2934,
+        "fn": 510,
+        "tn": 2040,
+        "precision": 0.430844,
+        "recall": 0.813255,
+        "f1": 0.563277,
+        "average_precision": 0.606897,
+        "brier": 0.231466
+      },
+      "retrained": {
+        "n": 7705,
+        "positives": 2731,
+        "tp": 767,
+        "fp": 491,
+        "fn": 1964,
+        "tn": 4483,
+        "precision": 0.609698,
+        "recall": 0.28085,
+        "f1": 0.384558,
+        "average_precision": 0.553817,
+        "brier": 0.250313
+      }
+    }
+  },
+  "pairedF1Interval": {
+    "spatial_blocks": 94,
+    "defined_replicates": 5000,
+    "interval": [
+      -0.216334,
+      -0.058311
+    ]
+  },
+  "publishedTrainingExposure": {
+    "training": {
+      "2019": 1723,
+      "2020": 2014,
+      "2021": 1904,
+      "2022": 1424,
+      "2023": 2146,
+      "2024": 2264,
+      "2025": 2835
+    },
+    "validation": {
+      "2019": 245,
+      "2020": 299,
+      "2021": 267,
+      "2022": 223,
+      "2023": 421,
+      "2024": 369,
+      "2025": 669
+    }
+  },
+  "fixedIssuedCoverGate": {
+    "passed": 12135,
+    "passedPositives": 2441,
+    "aggregate": {
+      "candidate": {
+        "n": 15061,
+        "positives": 3972,
+        "negatives": 11089,
+        "tp": 628,
+        "fp": 1263,
+        "fn": 3344,
+        "tn": 9826,
+        "precision": 0.332099,
+        "recall": 0.158107,
+        "f1": 0.214225,
+        "accuracy": 0.694111,
+        "average_precision": 0.276242,
+        "brier": 0.228219,
+        "prevalence_only_brier": 0.194175,
+        "mean_score": 0.128645,
+        "weak_label_prevalence": 0.263728,
+        "calibration_error_10_bins": 0.136155
+      },
+      "published": {
+        "n": 15061,
+        "positives": 3972,
+        "negatives": 11089,
+        "tp": 1429,
+        "fp": 3819,
+        "fn": 2543,
+        "tn": 7270,
+        "precision": 0.272294,
+        "recall": 0.359768,
+        "f1": 0.309978,
+        "accuracy": 0.577584,
+        "average_precision": 0.304783,
+        "brier": 0.279398,
+        "prevalence_only_brier": 0.194175,
+        "mean_score": 0.366708,
+        "weak_label_prevalence": 0.263728,
+        "calibration_error_10_bins": 0.306287
+      }
+    },
+    "pairedF1Difference": {
+      "spatial_blocks": 94,
+      "defined_replicates": 5000,
+      "interval": [
+        -0.156264,
+        -0.05142
+      ]
+    }
+  },
+  "splitSha256": "e979d1e7e5a58cc136925a5ec60d80de5678ed9a4c4b0ea754ee4dcfb1cb399e",
+  "holdoutSha256": "429203c0f158ea88c67b9cc6c0d809a0d33c7fc6fea8300570c100d3d47fe6dc",
+  "publishedModelSha256": "02d4b9dae45a7d027816b467863f77820a3b8523ffb8d7303cc01385dbcd36dc",
+  "decision": "retain_issued",
+  "interpretation": "An experimental loss model comparison on spatially independent mapped tree transitions. The issued model saw 2024–2025 labels in other locations. The retrained candidate used earlier years for fitting. The district candidate map uses NDVI differencing with a baseline tree mask."
+}

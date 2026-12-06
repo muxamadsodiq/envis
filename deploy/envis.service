@@ -1,0 +1,15 @@
+[Unit]
+Description=E.N.V.I.S land observatory
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/foruzspase
+ExecStart=/usr/bin/python3 /home/ubuntu/foruzspase/deploy/serve.py --host 127.0.0.1 --port 8765
+Restart=always
+RestartSec=2
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

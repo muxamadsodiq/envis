@@ -1,0 +1,27 @@
+{
+  "n": 8636975,
+  "tp": 231,
+  "fp": 54310,
+  "fn": 295,
+  "tn": 8582139,
+  "precision": 0.0042,
+  "recall": 0.4392,
+  "f1": 0.0084,
+  "product": "Hansen Global Forest Change v1.13",
+  "dataset": "https://developers.google.com/earth-engine/datasets/catalog/UMD_hansen_global_forest_change_2025_v1_13",
+  "sources": [
+    "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_lossyear_50N_060E.tif",
+    "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_datamask_50N_060E.tif",
+    "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_lossyear_50N_070E.tif",
+    "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_datamask_50N_070E.tif"
+  ],
+  "comparison_years": [
+    2019,
+    2025
+  ],
+  "grid": "Native Hansen WGS84 cells, nominal ~28 m",
+  "method": "Area-weighted aggregation of 10 m candidates. Include mapped land cells with ≥98% paired Sentinel-2 coverage. Flag Sentinel-2 loss when candidates cover ≥50% of the valid cell.",
+  "interpretation": "Product agreement between NDVI loss candidates and Landsat stand-replacement loss. Manual interpretation scores are reported separately.",
+  "sentinel2_coverage_threshold": 0.98,
+  "candidate_area_fraction_threshold": 0.5
+}

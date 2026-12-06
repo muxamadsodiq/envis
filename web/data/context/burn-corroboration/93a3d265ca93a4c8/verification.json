@@ -1,0 +1,35 @@
+{
+  "districtGeneration": "2026-12-05T21:46:17.099886+00:00",
+  "candidateCountVerified": 7547,
+  "cachedProductArrayHashesVerified": 78,
+  "nativeCellQaDatesAndUncertaintyVerified": 10,
+  "allCandidateSameYearPositiveAreaOverlapsVerified": true,
+  "counts": {
+    "unknown": 7531,
+    "overlap_only": 16
+  },
+  "overlapCandidateIds": [
+    "BOS-00317",
+    "BOS-00427",
+    "BOS-00456",
+    "BOS-01002",
+    "BOS-01087",
+    "BOS-01760",
+    "BOS-01988",
+    "BOS-02143",
+    "BOS-02299",
+    "BOS-02385",
+    "BOS-02958",
+    "BOS-02959",
+    "BOS-03301",
+    "BOS-04106",
+    "BOS-04695",
+    "BOS-05476"
+  ],
+  "causesAssigned": 0,
+  "currentTemporalEvidenceMissingForAll16": true,
+  "summarySha256": "6d5e9c8ea9298db22545eaa04cddc1e88b5f9ad2d238922a8b3d0a1d106bc358",
+  "burnCellsSha256": "02cf45e45e63a91a966fcd8da4d1359d92fa15de6f0444423e469c4d3715185e",
+  "candidateSha256": "93a3d265ca93a4c8eab76829a7efdaa0883898f14624cc589c5f294650256a6b",
+  "manifestSha256": "51731e2b742d2a8da8f50f3eb6f5bb47fdbaf514fba710d63fb1b3ee0ebb2199"
+}

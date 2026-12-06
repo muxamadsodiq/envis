@@ -1,0 +1,26 @@
+{
+  "raster": "worldcover-2021.tif",
+  "title": "2021 tree-cover reference",
+  "source": "ESA WorldCover 2021 v200",
+  "year": 2021,
+  "annotation": "ESA WorldCover class 10 (tree cover), resampled to the district 10 m UTM grid",
+  "area_ha": 521871.64,
+  "tree_cover_ha": 38445.63,
+  "district_area_ha": 521871.64,
+  "coverage_pct": 100.0,
+  "citation": "https://doi.org/10.5281/zenodo.7254221",
+  "attribution": "\u00a9 ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+  "license": "CC BY 4.0",
+  "sources": [
+    "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N39E069_Map.tif",
+    "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N42E069_Map.tif"
+  ],
+  "bounds": [
+    69.44801786582316,
+    41.11671075112495,
+    71.31938826570095,
+    42.3145311105555
+  ],
+  "overlay": "data/forest/worldcover-preview.webp",
+  "download": "data/forest/district/worldcover-2021.tif"
+}

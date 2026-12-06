@@ -1,0 +1,31 @@
+{
+  "source": "Uzbekistan Ministry of Agriculture · State Register of Agricultural Crops Recommended for Planting",
+  "sourceUz": "O‘zbekiston Respublikasi Qishloq xo‘jaligi vazirligi · Ekish uchun tavsiya etilgan qishloq xo‘jaligi ekinlari davlat reyestri",
+  "sourceUrl": "https://api-portal.gov.uz/uploads/32a7fedc-96b6-370b-2536-0778ca7e5b0d_media_.pdf",
+  "year": 2024,
+  "regionCodePage": 98,
+  "meaning": "The register lists these regions as recommended for cultivation of the named cultivar. This is regional cultivar guidance. Parcel conditions and irrigation supply require separate checks.",
+  "meaningUz": "Reyestrda ushbu navni ekish uchun tavsiya etilgan hududlar keltirilgan. Tavsiyalar viloyat miqyosida berilgan. Uchastka sharoiti va sug‘orish suvi alohida tekshiriladi.",
+  "records": [
+    {
+      "id": "afrosiabi",
+      "crop": "apple",
+      "cultivar": "Afrosiabi",
+      "rootstock": null,
+      "regions": ["UZ-AN", "UZ-SA", "UZ-SU"],
+      "registryRegionCodes": [2, 8, 9],
+      "registryId": "6007333",
+      "page": 60
+    },
+    {
+      "id": "gala-m-ix",
+      "crop": "apple",
+      "cultivar": "Gala",
+      "rootstock": "M-IX",
+      "regions": ["UZ-SA"],
+      "registryRegionCodes": [8],
+      "registryId": "2011036",
+      "page": 68
+    }
+  ]
+}

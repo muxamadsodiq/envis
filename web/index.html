@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11261e">
+  <title>E.N.V.I.S · Uzbekistan Land Observatory</title>
+  <link rel="stylesheet" href="vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="dashboard.css?v=envis-loss-red-20261206">
+  <script src="vendor/maplibre-gl.js" defer></script>
+  <script src="dashboard.js?v=envis-inspection-20261206" type="module"></script>
+</head>
+<body>
+<a class="skip-link" href="#controls">Skip to observations</a>
+<header class="app-header">
+  <div class="brand"><span id="brand-icon" aria-hidden="true">E</span><span>E.N.V.I.S</span></div>
+  <span class="brand-subtitle">Uzbekistan Land Observatory</span>
+  <div class="header-meta">Uzspace · Challenge 4</div>
+</header>
+<main class="workspace">
+  <aside class="panel" aria-label="Observation controls">
+    <nav class="tabs" aria-label="Map products">
+      <button class="tab" type="button" data-view="vegetation" aria-pressed="false">NDVI</button>
+      <button class="tab" type="button" data-view="forest" aria-pressed="true">Forest loss</button>
+      <button class="tab" type="button" data-view="crops" aria-pressed="false">Crop screening</button>
+      <button class="tab" type="button" data-view="outlook" aria-pressed="false" hidden>NDVI outlook</button>
+    </nav>
+    <div id="controls" class="controls" tabindex="-1">
+      <p class="eyebrow" id="scope">Chimgan–Chorvoq pilot</p>
+      <h1 class="section-title" id="heading">Forest loss</h1>
+      <p class="intro" id="description">Compare summer satellite observations and inspect areas flagged for review.</p>
+      <section id="comparison-controls">
+        <label class="field" id="forest-area-field" hidden><span>Forest study area</span><select id="forest-area"></select></label>
+        <label class="field" id="frequency-field" hidden><span>Period</span><select id="frequency"></select></label>
+        <div class="grid-two" id="paired-date-fields">
+          <label class="field"><span>Earlier</span><select id="earlier" disabled></select></label>
+          <label class="field"><span>Later</span><select id="later" disabled></select></label>
+        </div>
+        <label class="field" id="forest-display"><span>Map layer</span><select id="forest-layer"><option value="image">True color</option><option value="forest_image">Forest cover</option></select></label>
+        <label class="field" id="forest-event-field" hidden><span>Dated fire cases</span><select id="forest-event"></select></label>
+        <div id="cause-examples" class="field" hidden>
+          <span>Cause examples</span>
+          <button class="candidate-focus" type="button" data-cause-example="fire">Fire</button>
+          <button class="candidate-focus" type="button" data-cause-example="logging">Logging</button>
+          <button class="candidate-focus" type="button" data-cause-example="natural_degradation">Natural change</button>
+        </div>
+        <label class="field" id="acquisition-field" hidden><span>Acquisition date</span><select id="acquisition-date"></select></label>
+        <label id="forest-context-field" hidden><input type="checkbox" id="show-forest-context"> Roads and protected areas</label>
+        <label id="forest-water-field" hidden><input type="checkbox" id="show-water-candidates"> Include candidates on baseline water</label>
+        <label id="delta-field" hidden><input type="checkbox" id="show-delta"> Show paired change</label>
+      </section>
+      <div id="crop-controls" hidden></div>
+      <div class="grid-two" id="outlook-controls" hidden>
+        <label class="field"><span>Outlook month</span><select id="outlook-month"></select></label>
+        <label class="field"><span>Area</span><select id="outlook-area"></select></label>
+      </div>
+      <section class="metric-grid" id="metrics" aria-label="Summary"></section>
+      <p class="status" id="evidence" role="status">Loading observations…</p>
+      <button class="candidate-focus" id="focus-candidate" type="button" hidden>Focus largest candidate</button>
+      <section id="trend" class="trend" hidden><p id="trend-label"></p><canvas id="trend-chart" width="330" height="66" role="img"></canvas></section>
+      <section id="details" class="map-details" hidden></section>
+      <section class="exports" id="exports" aria-label="Data downloads"></section>
+      <details class="method" id="method"><summary>Sources and methods</summary><div id="method-body"></div></details>
+    </div>
+  </aside>
+  <section class="map-stage" aria-label="Map comparison">
+    <div id="map"></div>
+    <div id="map-right" aria-hidden="true" inert></div>
+    <div class="map-top"><span class="map-badge" id="map-badge">Forest loss candidates</span><button class="map-counter" id="reset-map" type="button">Fit area</button></div>
+    <span class="year-stamp year-left" id="stamp-earlier"></span>
+    <span class="year-stamp year-right" id="stamp-later"></span>
+    <div id="split-rule"><span id="split-handle" role="slider" tabindex="0"
+      aria-label="Swipe map divider" aria-valuemin="5" aria-valuemax="95" aria-valuenow="50">↔</span></div>
+    <div class="map-bottom">
+      <div class="map-key" id="map-key"></div>
+      <div class="timeline" id="timeline">
+        <label class="timeline-tools"><span>Swipe to compare</span><input type="range" id="swipe" min="5" max="95" value="50" aria-label="Map comparison divider"></label>
+      </div>
+    </div>
+    <p id="map-status" role="status" hidden></p>
+  </section>
+</main>
+</body>
+</html>
