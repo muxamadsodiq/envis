@@ -4,7 +4,7 @@
 
 **UZSPACE Hackathon 2026 · Challenge 4 · Deforestation Detection**
 
-[Live dashboard](https://space.muhammadsodiq.com/) · [Bo‘stonliq forest comparison](https://space.muhammadsodiq.com/?view=forest&area=district&before=2018&after=2025) · [Crop and water demo](https://space.muhammadsodiq.com/?view=crops&crop=wheat&layer=budget&maxwater=350&minoutput=3000) · [Pitch deck (PowerPoint)](docs/presentation/E.N.V.I.S.-Pitch.pptx)
+[Live dashboard](https://space.muhammadsodiq.com/) · [Bo‘stonliq forest comparison](https://space.muhammadsodiq.com/?view=forest&area=district&before=2018&after=2025) · [Crop and water demo](https://space.muhammadsodiq.com/?view=crops&crop=wheat&layer=budget&maxwater=350&minoutput=3000) · [Pitch deck (PowerPoint)](docs/presentation/E.N.V.I.S.-Pitch.pptx) · [MVP video (YouTube)](https://youtu.be/-6Im79d_H30)
 
 ## Why this matters
 
