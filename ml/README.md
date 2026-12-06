@@ -1,5 +1,7 @@
 # Sentinel-2 forest-change baseline
 
+For the trained cause classifiers and cross-continent results, see [Cross-continent cause classifier](#cross-continent-cause-classifier).
+
 The CPU baseline trains a tree-cover classifier and an adjacent-summer tree-change classifier. Both use calibrated Sentinel-2 July–August reflectance from the existing Bo‘stonliq cache. The feature bands are B04, B08, B11, B12, B03 and B02. NDVI, NBR and NDMI are calculated from those bands. The loss classifier uses before, after and after-minus-before features for each pair.
 
 The cover target is class 10 in ESA WorldCover 2021 v200. The loss target is a tree-to-non-tree class transition between annual 10 m Esri/Impact Observatory maps. Stable-tree pixels form the negative class. Cloud and unclassified pixels are excluded. Both references use Sentinel-2, so held-out scores measure agreement with mapped weak labels. The loss scores apply to pixels mapped as trees before the change. Annual classification and seasonal differences can produce apparent changes. Validation of permanent loss and causes requires independent imagery review.
@@ -116,3 +118,21 @@ The challenge's Hansen cross-check and independent 50-point Precision, Recall an
 ```sh
 ml/.venv/bin/python -m ml.audit_holdout
 ```
+
+## Cross-continent cause classifier
+
+The seasonal Random Forest scores `fire`, `logging` and `natural_degradation`. It uses each of NDVI, NBR and NDMI before and after the event, plus the three differences. The model uses 120 trees with maximum depth 9. The training dataset adds 53 accepted samples in 47 outside-Europe events to 913 [DISFOR](https://huggingface.co/datasets/JR-DIGITAL/DISFOR) plots. Multiple sample points from one event share its training weight and get one evaluation vote.
+
+The European-only baseline and combined model were tested on the same 47 reference events. Each fold held out an entire region and removed outside-Europe training events within 100 km of a test point. The outside-Europe training weight was tuned using spatial splits within the training folds. After evaluation, the published artifact was fitted on all accepted samples. [Trainer](fit_cross_continent.py) · [Model artifact](artifacts/forest-cause-cross-continent.joblib) · [Fold predictions and per-class metrics](artifacts/forest-cause-cross-continent-report.json)
+
+| Class | Reference events | Precision | Recall | F1 |
+| --- | ---: | ---: | ---: | ---: |
+| Fire | 11 | 25.0% | 27.3% | 26.1% |
+| Logging | 13 | 40.0% | 30.8% | 34.8% |
+| Natural degradation | 23 | 64.0% | 69.6% | 66.7% |
+
+The new model correctly classified 23 of 47 test events, up from 15 of 47 for the baseline. These results measure agreement with the mapped reference events in this sample. The reference areas can include other changes within a satellite pixel. In the Bo‘stonliq check, the two known fires both received the natural-degradation class. The dashboard serves separate DISFOR-based district predictions, including a dated workflow with FIRMS evidence. [Dashboard cause data](../web/data/forest/context/district-cause-estimates.json)
+
+Training sources include the US [MTBS wildfire perimeters](https://mtbs.gov/product-descriptions), [completed US Forest Service timber harvests](https://services1.arcgis.com/gGHDlz6USftL5Pau/ArcGIS/rest/services/StaticSnapshotForMobile_PastTimberHarvestActivityUSFS/FeatureServer/0), and [US Forest Service forest-damage surveys](https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InsectandDiseaseSurvey_01/MapServer/1). Australian records come from [NSW Fire History](https://portal.spatial.nsw.gov.au/server/rest/services/Hosted/NSWFireHistory/FeatureServer/0) and Victoria’s [Harvested Logging Coupes](https://discover.data.vic.gov.au/dataset/harvested-logging-coupes-one-layer-per-logging-season). The New Zealand points are mapped landslides from [Cyclone Gabrielle](https://doi.org/10.17605/OSF.IO/QBMD9).
+
+To refit the model, prepare the European seasonal table with `python -m ml.prepare_cause_data DISFOR_DIRECTORY`. Pair the outside-Europe source records with Sentinel‑2 Level-2A measurements from the local summers bracketing each event. Each input point needs at least two clear dates per window. Use `ml.cause_features.event_features` to build the nine values. Pass each collection as a JSON array of `ready` records carrying `site`, `features`, and `dates`. Run `python -m ml.fit_cross_continent --help` for inputs and output options. The published artifact used scikit-learn 1.9.1, joblib 1.6.0 and NumPy 2.5.5.
